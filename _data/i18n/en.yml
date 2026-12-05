@@ -200,6 +200,7 @@ cta:
 footer:
   privacy: Privacy
   support: Support
+  more_by: "More from {developer}"
   language: Language
   copyright: "© {year} {developer}"
   trademark: "Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc."

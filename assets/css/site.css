@@ -215,36 +215,15 @@ button { font: inherit; color: inherit; }
 .phone__screen { width: 100%; height: 100%; border-radius: 42px; overflow: hidden; background: #000; }
 .phone__screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 
-/* Glossy dice in real 3D */
-.cube-wrap { --cs: 84px; position: absolute; width: var(--cs); height: var(--cs); perspective: 900px; animation: float 7s ease-in-out infinite alternate; z-index: 2; }
+/* Glossy dice in real 3D (drawn by assets/js/dice3d.js) */
+.cube-wrap { --cs: 84px; position: absolute; width: var(--cs); height: var(--cs); animation: float 7s ease-in-out infinite alternate; z-index: 2; }
 .cube-wrap--a { --cs: 92px; top: 6%; inset-inline-start: 2%; animation-delay: -2s; }
 .cube-wrap--b { --cs: 74px; top: 40%; inset-inline-end: 0%; animation-duration: 8s; }
 .cube-wrap--c { --cs: 108px; bottom: 4%; inset-inline-start: 10%; animation-delay: -4s; animation-duration: 9s; }
-.cube { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; animation: tumble 26s linear infinite; }
-.cube-wrap--b .cube { animation-duration: 32s; animation-direction: reverse; }
-.cube-wrap--c .cube { animation-duration: 38s; }
-.cube__face, .cube__core { position: absolute; inset: 0; backface-visibility: hidden; }
-.cube__face { border-radius: 21%; background: var(--face); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .12), inset 0 -6px 14px rgb(0 0 0 / .25); }
-.cube__face::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(80% 60% at 28% 18%, rgb(255 255 255 / .42), transparent 55%); }
-.cube__core { background: var(--core); backface-visibility: visible; border-radius: 4%; }
-.cube__face--front  { transform: translateZ(calc(var(--cs) / 2)); }
-.cube__face--back   { transform: rotateY(180deg) translateZ(calc(var(--cs) / 2)); filter: brightness(.7); }
-.cube__face--right  { transform: rotateY(90deg) translateZ(calc(var(--cs) / 2)); filter: brightness(.82); }
-.cube__face--left   { transform: rotateY(-90deg) translateZ(calc(var(--cs) / 2)); filter: brightness(.9); }
-.cube__face--top    { transform: rotateX(90deg) translateZ(calc(var(--cs) / 2)); filter: brightness(1.12); }
-.cube__face--bottom { transform: rotateX(-90deg) translateZ(calc(var(--cs) / 2)); filter: brightness(.6); }
-.cube__core--x { transform: rotateY(90deg) scale(.93); }
-.cube__core--y { transform: rotateX(90deg) scale(.93); }
-.cube__core--z { transform: scale(.93); }
-.cube--red   { --face: linear-gradient(140deg, #FF6A5C, #E0262B 45%, #A8151A); --core: #A8151A; }
-.cube--green { --face: linear-gradient(140deg, #5BE08A, #1AA64A 45%, #0E7434); --core: #0E7434; }
-.cube--blue  { --face: linear-gradient(140deg, #6C9CFF, #2463E0 45%, #1543A6); --core: #1543A6; }
-.cube .pip { --p: 17%; }
+.die3d { position: absolute; left: 50%; top: 50%; width: 175%; height: 175%; translate: -50% -50%; pointer-events: none; filter: drop-shadow(0 14px 18px rgb(0 0 0 / .45)); }
+.cube-wrap .die--fallback { --s: 100%; width: 100%; height: 100%; rotate: -12deg; }
+.cube-wrap.has-3d .die--fallback { display: none; }
 .cube-shadow { position: absolute; inset-inline: 10%; bottom: -38%; height: 22%; border-radius: 50%; background: radial-gradient(closest-side, rgb(0 0 0 / .55), transparent); filter: blur(4px); animation: shadow 7s ease-in-out infinite alternate; animation-delay: inherit; animation-duration: inherit; }
-@keyframes tumble {
-  from { transform: rotateX(-24deg) rotateY(30deg) rotateZ(8deg); }
-  to   { transform: rotateX(336deg) rotateY(390deg) rotateZ(368deg); }
-}
 @keyframes float { from { translate: 0 -10px; } to { translate: 0 14px; } }
 @keyframes shadow { from { opacity: .5; scale: .8; } to { opacity: .9; scale: 1; } }
 

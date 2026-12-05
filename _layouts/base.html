@@ -88,6 +88,7 @@ layout: null
       <nav class="footer__links" aria-label="{{ t.footer.support }}">
         <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
         <a href="{{ base }}/support/">{{ t.footer.support }}</a>
+        <a href="{{ site.app.developer_url }}">{{ t.footer.more_by }}</a>
         {%- assign enabled_langs = site.data.languages | where: "enabled", true -%}
         {%- if enabled_langs.size > 1 %}
         <label class="lang">
@@ -101,11 +102,14 @@ layout: null
         </label>
         {%- endif %}
       </nav>
-      <p class="footer__legal">{{ t.footer.copyright | replace: ph_year, year }}<br>{{ t.footer.trademark }}</p>
+      <p class="footer__legal">{%- capture dev_link -%}<a href="{{ site.app.developer_url }}">{{ site.app.developer }}</a>{%- endcapture -%}{{ t.footer.copyright | replace: ph_year, year | replace: ph_dev, dev_link }}<br>{{ t.footer.trademark }}</p>
     </div>
   </footer>
 
   <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
+  {%- if page.key == 'home' %}
+  <script src="/assets/js/dice3d.js?v={{ site.time | date: '%s' }}" defer></script>
+  {%- endif %}
 </body>
 </html>
 {%- endcapture -%}

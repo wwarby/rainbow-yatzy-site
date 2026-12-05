@@ -1,20 +1,9 @@
-{%- comment -%} A glossy die in real CSS 3D, for the hero. include.c: red | green | blue | ivory, include.class: position/animation class {%- endcomment -%}
-<div class="cube-wrap {{ include.class }}" aria-hidden="true">
-  <div class="cube cube--{{ include.c }}">
-    <span class="cube__core cube__core--x"></span><span class="cube__core cube__core--y"></span><span class="cube__core cube__core--z"></span>
-    {%- assign faces = "front:1,back:6,right:3,left:4,top:2,bottom:5" | split: "," -%}
-    {%- for f in faces -%}
-      {%- assign fv = f | split: ":" -%}
-      {%- case fv[1] -%}
-        {%- when '1' -%}{%- assign pips = 'c' -%}
-        {%- when '2' -%}{%- assign pips = 'tl br' -%}
-        {%- when '3' -%}{%- assign pips = 'tl c br' -%}
-        {%- when '4' -%}{%- assign pips = 'tl tr bl br' -%}
-        {%- when '5' -%}{%- assign pips = 'tl tr c bl br' -%}
-        {%- else -%}{%- assign pips = 'tl tr ml mr bl br' -%}
-      {%- endcase %}
-    <span class="cube__face cube__face--{{ fv[0] }}">{% assign ps = pips | split: ' ' %}{% for p in ps %}<i class="pip pip--{{ p }}"></i>{% endfor %}</span>
-    {%- endfor %}
-  </div>
+{%- comment -%}
+  A glossy die in real 3D for the hero. assets/js/dice3d.js draws it with WebGL;
+  the flat die inside is what shows if WebGL isn't available.
+  include.c: red | green | blue, include.v: face shown by the fallback, include.class: position class
+{%- endcomment -%}
+<div class="cube-wrap {{ include.class }}" data-die3d="{{ include.c }}" aria-hidden="true">
+  {% include die.html v=include.v c=include.c class="die--fallback" %}
   <span class="cube-shadow"></span>
 </div>
