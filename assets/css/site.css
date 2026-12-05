@@ -184,6 +184,8 @@ button { font: inherit; color: inherit; }
 .nav__links a:hover, .nav__links a.is-active { color: var(--ivory); }
 .nav__cta { margin-inline-start: 6px; }
 .page-privacy .nav__cta, .page-support .nav__cta, .page-404 .nav__cta { margin-inline-start: auto; }
+.page-privacy .lang--nav, .page-support .lang--nav, .page-404 .lang--nav { margin-inline-start: auto; }
+.page-privacy .lang--nav + .nav__cta, .page-support .lang--nav + .nav__cta { margin-inline-start: 6px; }
 @media (max-width: 920px) { .nav__links { display: none; } .nav__cta { margin-inline-start: auto; } }
 @media (max-width: 420px) { .brand__name { font-size: .8rem; letter-spacing: .18em; } }
 
@@ -562,6 +564,10 @@ button { font: inherit; color: inherit; }
 .footer__links a:hover { color: var(--ivory); }
 .footer__legal { grid-column: 1 / -1; color: var(--text-3); font-size: .78rem; line-height: 1.6; }
 .lang { position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 10px; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--hairline); }
+.lang--nav { margin-inline-start: 6px; padding: 5px 10px; }
+.lang--nav select { max-width: 9.5em; text-overflow: ellipsis; }
+@media (max-width: 920px) { .lang--nav { margin-inline-start: auto; } .lang--nav + .nav__cta { margin-inline-start: 0; } }
+@media (max-width: 480px) { .lang--nav select { max-width: 5.2em; } .nav__inner:has(.lang--nav) .brand__name { display: none; } }
 .lang select { appearance: none; border: 0; background: transparent; color: inherit; font: inherit; font-size: .9rem; cursor: pointer; padding-inline-end: 4px; }
 .lang option { background: var(--leather); color: var(--ivory); }
 @media (max-width: 640px) { .footer__inner { grid-template-columns: 1fr; } }

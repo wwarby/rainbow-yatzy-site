@@ -4,8 +4,8 @@ layout: null
 {%- comment -%}
   Every page: <head>, navigation and footer. Text comes from
   _data/i18n/<page.lang>.yml. After rendering, the placeholders {app},
-  {price}, {free_players}, {free_games} and {year} are swapped for the
-  values in _config.yml, so renaming the game or changing the price is a
+  {free_players}, {free_games} and {year} are swapped for the
+  values in _config.yml, so renaming the game or changing a limit is a
   one-line change there.
 {%- endcomment -%}
 {%- include i18n.html -%}
@@ -21,6 +21,7 @@ layout: null
   <meta name="author" content="{{ site.app.developer }}">
   <meta name="theme-color" content="#140D0A">
   <meta name="color-scheme" content="dark">
+  {%- unless page.noindex %}{% include lang-detect.html %}{% endunless %}
   {%- if site.store.app_id %}
   <meta name="apple-itunes-app" content="app-id={{ site.store.app_id }}">
   {%- endif %}
@@ -68,7 +69,8 @@ layout: null
         <a href="#faq">{{ t.nav.faq }}</a>
       </nav>
       {%- endif %}
-      <a class="btn btn--bone btn--sm nav__cta" href="{% if page.key == 'home' %}#get{% else %}{{ base }}/#get{% endif %}">{{ t.nav.get }}</a>
+      {% include lang-menu.html class="lang--nav" %}
+      <a class="btn btn--bone btn--sm nav__cta" href="{{ site.store.url }}" rel="noopener" data-store-link>{{ t.nav.get }}</a>
     </div>
   </header>
 
@@ -89,18 +91,7 @@ layout: null
         <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
         <a href="{{ base }}/support/">{{ t.footer.support }}</a>
         <a href="{{ site.app.developer_url }}">{{ t.footer.more_by }}</a>
-        {%- assign enabled_langs = site.data.languages | where: "enabled", true -%}
-        {%- if enabled_langs.size > 1 %}
-        <label class="lang">
-          <span class="visually-hidden">{{ t.footer.language }}</span>
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-          <select data-lang-menu>
-            {%- for l in enabled_langs %}
-            <option value="{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}" lang="{{ l.hreflang }}"{% if l.code == page.lang %} selected{% endif %}>{{ l.name }}</option>
-            {%- endfor %}
-          </select>
-        </label>
-        {%- endif %}
+        {% include lang-menu.html %}
       </nav>
       <p class="footer__legal">{%- capture dev_link -%}<a href="{{ site.app.developer_url }}">{{ site.app.developer }}</a>{%- endcapture -%}{{ t.footer.copyright | replace: ph_year, year | replace: ph_dev, dev_link }}<br>{{ t.footer.trademark }}</p>
     </div>
@@ -113,5 +104,4 @@ layout: null
 </body>
 </html>
 {%- endcapture -%}
-{%- assign price = site.store.currency_symbol | append: site.store.price -%}
-{{ html | replace: ph_app, site.app.name | replace: ph_price, price | replace: ph_players, site.free.players | replace: ph_games, site.free.games_per_day | replace: ph_dev, site.app.developer | replace: ph_support, support_url }}
+{{ html | replace: ph_app, site.app.name | replace: ph_players, site.free.players | replace: ph_games, site.free.games_per_day | replace: ph_dev, site.app.developer | replace: ph_support, support_url }}

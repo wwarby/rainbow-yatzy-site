@@ -62,4 +62,3 @@
 - { code: zh-Hans, hreflang: zh-Hans, slug: zh-hans,  name: 简体中文,            dir: ltr }
 - { code: zh-Hant, hreflang: zh-Hant, slug: zh-hant,  name: 繁體中文（台灣）,     dir: ltr }
 - { code: zh-HK,   hreflang: zh-HK,   slug: zh-hk,    name: 繁體中文（香港）,     dir: ltr }
-- { code: en-US,   hreflang: en-US,   slug: en-us,    name: English (US),       dir: ltr }

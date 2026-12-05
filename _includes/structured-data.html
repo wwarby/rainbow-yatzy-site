@@ -12,13 +12,19 @@
   "image": "{{ site.url }}/assets/img/og.png",
   "inLanguage": {{ enabled_langs | jsonify }},
   "author": { "@type": "Person", "name": "{{ site.app.developer }}" },
-  {%- if site.store.url %}
   "downloadUrl": "{{ site.store.url }}",
   "installUrl": "{{ site.store.url }}",
-  {%- endif %}
-  "offers": [
-    { "@type": "Offer", "name": "{{ t.pricing.free_name }}", "price": "0", "priceCurrency": "{{ site.store.currency }}" },
-    { "@type": "Offer", "name": "{{ t.pricing.full_name }}", "price": "{{ site.store.price }}", "priceCurrency": "{{ site.store.currency }}" }
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{ site.store.currency }}" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in t.faq.items %}
+    { "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
   ]
 }
 </script>

@@ -15,14 +15,12 @@ app:
   support_email:               # e.g. support@wwarby.com. The support page hides the email link while empty.
   launched: 2026
 
-# App Store details. Leave store.url empty until the app is live: the page then
-# says "Coming soon to the App Store" instead of showing Apple's badge.
+# App Store details. The download buttons link to store.url: update it (and
+# app_id, which turns on Safari's Smart App Banner) once the app is live.
 store:
-  url:                         # e.g. https://apps.apple.com/app/id0000000000
-  app_id:                      # numeric Apple ID, also used for the Smart App Banner
-  price: "4.99"                # one-off unlock, shown as {price}
+  url: https://apps.apple.com/app/id0000000000   # placeholder until release
+  app_id:                      # numeric Apple ID
   currency: USD
-  currency_symbol: "$"
 
 # The free tier, shown as {free_players} and {free_games}.
 free:

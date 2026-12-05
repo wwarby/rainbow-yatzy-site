@@ -14,8 +14,14 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  var menu = document.querySelector('[data-lang-menu]');
-  if (menu) menu.addEventListener('change', function () { window.location.href = menu.value; });
+  // Language menus: remember the choice so automatic language detection never overrides it.
+  document.querySelectorAll('[data-lang-menu]').forEach(function (menu) {
+    menu.addEventListener('change', function () {
+      var opt = menu.options[menu.selectedIndex];
+      try { localStorage.setItem('lang', opt.getAttribute('data-code')); } catch (e) { /* private mode */ }
+      window.location.href = menu.value;
+    });
+  });
 
   if ('IntersectionObserver' in window) {
     var revealables = document.querySelectorAll('.section__head, .mode, .combo, .feature, .plan, .promise, .qa, .closing__tray, .board__card, .board__table');

@@ -1,17 +1,17 @@
 # English (British spelling). Every other language file mirrors these keys.
 # Placeholders, filled in at build time from _config.yml so they never need translating:
 #   {app}           the product name
-#   {price}         the unlock price with its currency symbol, e.g. $4.99
 #   {free_players}  most players in a free game
 #   {free_games}    free games per day
 # Text inside <em>, <strong> and <br> is allowed and kept as markup.
 
 meta:
   locale: en_GB
-  title: "{app} · The five-dice game, on a luxury games table"
-  description: "Glossy lacquered dice on a walnut-and-felt table, a leather scorebook with gold numerals, and a colourful twist on the classic five-dice game. Free to play on iPhone. {price} unlocks everything, once."
+  # Search results show about 60 characters of the title and 155 of the description.
+  title: "{app}: Free Yatzy Dice Game for iPhone"
+  description: "Play Yatzy on iPhone with real 3D dice. Classic rules plus Rainbow mode with red, green and blue dice. Play the computer or friends. Free, offline, no ads."
   og_title: "{app} · Five dice. Three colours. One perfect roll."
-  og_description: "The classic five-dice game on a luxury games table, with a colourful twist. Free on iPhone, no ads, {price} once for everything."
+  og_description: "The classic Yatzy dice game on a luxury games table, with a colourful twist. Free on iPhone, no ads, one payment unlocks everything."
   og_image_alt: "Red, green and blue dice on a walnut and felt games table, beside a leather scorebook"
 
 nav:
@@ -23,27 +23,27 @@ nav:
   features: Details
   pricing: Pricing
   faq: FAQ
-  get: Get the app
+  get: Download
   menu: Menu
   close: Close
 
 store:
-  coming_soon: Coming soon to the App Store
   badge_alt: Download on the App Store
   platform: For iPhone
+  language: Language
 
 hero:
-  eyebrow: The five-dice game, made beautiful
+  eyebrow: The Yatzy dice game, made beautiful
   tagline: Five dice. Three colours. One perfect roll.
-  lede: "Glossy lacquered dice tumble across a walnut tray lined with felt. Scores are written in gold in a leather scorebook. Play the classic game, or switch to <em>Rainbow</em>, where every die also lands red, green or blue."
-  free_note: "Free to play · {price} once unlocks everything"
+  lede: "Yatzy for iPhone, played on a luxury games table. Glossy lacquered dice tumble across walnut and felt, and your scores are written in gold in a leather scorebook. Play classic Yatzy, or switch to <em>Rainbow</em>, where every die also lands red, green or blue."
+  free_note: "Free to play · One purchase unlocks everything"
   screenshot_alt: "A game in progress: the scorebook at the top, dice on the felt in the middle, and two dice kept in the rack"
   scroll: Try a turn
 
 demo:
   eyebrow: Try a turn
   title: Roll right here
-  intro: "This is a game of Rainbow, played on this page. Roll up to three times, tap any dice you want to keep, then pick a box on the scorecard. Every box shows what your dice would score."
+  intro: "This is a real game of Rainbow Yatzy, played right on this page. Roll up to three times, tap any dice you want to keep, then pick a box on the scorecard. Every box shows what your dice would score."
   felt_hint: Tap Roll to throw the dice
   keep_hint: Tap dice to keep them
   kept: Kept
@@ -94,10 +94,10 @@ demo:
 
 modes:
   eyebrow: Two ways to play
-  title: The game you know, and one you'll love
+  title: Classic Yatzy, and a colourful new way to play
   classic_name: Classic
   classic_meta: 5 ivory dice · 13 rounds
-  classic_body: "The game everyone knows. Roll up to three times, keep what you like, and fill thirteen boxes with straights, full houses and five of a kind. Make 63 in the top row for a 35-point bonus."
+  classic_body: "The dice game everyone knows. Roll up to three times, keep what you like, and fill thirteen boxes with straights, full houses and five of a kind. Make 63 in the top row for a 35-point bonus."
   rainbow_name: Rainbow
   rainbow_meta: 3 colours · 18 rounds
   rainbow_body: "Every die also lands red, green or blue, at random, on every throw. That adds a third row to the scorecard, and a second thing to chase on every turn: the numbers, the colours, or both."
@@ -105,7 +105,7 @@ modes:
 rainbow:
   eyebrow: Rainbow mode
   title: A whole new row to fill
-  intro: "Rainbow keeps every box from the classic game and adds six more. A roll that's useless for numbers might be perfect for colour, so there's always something worth going for."
+  intro: "Rainbow mode keeps every box from classic Yatzy and adds six more. A roll that's useless for numbers might be perfect for colour, so there's always something worth going for."
   colours_title: Red, green and blue
   colours_body: "Add up the dice of one colour. Three greens showing 6, 5 and 4 score 15 in Green."
   colour_full_title: Colour full house
@@ -145,8 +145,8 @@ features:
 
 pricing:
   eyebrow: Pricing
-  title: Free to play. Yours for life for {price}.
-  intro: "Try every part of the game for free. If it becomes a habit, unlock it once and it's yours, on all your devices, for good."
+  title: Free to play. Unlock it once, keep it for life.
+  intro: "Try every part of the game for free. If it becomes a habit, unlock it with a single purchase and it's yours, on all your devices, for good."
   free_name: Free
   free_price: "Free"
   free_caption: To try it out
@@ -156,7 +156,8 @@ pricing:
     - "{free_games} games a day"
     - Every feature, sound and celebration
   full_name: Full game
-  full_caption: One payment, for life
+  full_price: Pay once
+  full_caption: A single in-app purchase. Yours for life.
   full_items:
     - Everything in Free
     - Up to 4 players, people or computer
@@ -168,7 +169,7 @@ pricing:
     - No ads. Not now, not ever.
     - No subscriptions or annual plans.
     - No coins, gems, energy or loot boxes.
-  price_note: "Prices are in US dollars. The App Store shows the price in your currency."
+  price_note: "The App Store shows the price in your own currency before you buy."
 
 faq:
   eyebrow: Questions
@@ -176,18 +177,22 @@ faq:
   items:
     - q: Is it really free?
       a: "Yes. The free version has both game modes and every feature. It's limited to {free_players} players and {free_games} games a day. There are no ads in either version."
-    - q: What does {price} get me?
-      a: "Unlimited games and up to four players, for as long as you have the app. It's a single in-app purchase, not a subscription, and future updates are included."
+    - q: What does the full game unlock?
+      a: "Unlimited games and up to four players, for as long as you have the app. It's a single in-app purchase, not a subscription, and future updates are included. The App Store shows the price in your currency."
+    - q: How do you play Yatzy?
+      a: "Each turn you roll five dice up to three times, keeping any you like between rolls. Then you score the dice in one empty box on the scorecard, such as a full house, a straight or Yatzy (five of a kind). After every box is filled, the highest total wins."
+    - q: What's the difference between classic Yatzy and Rainbow?
+      a: "Classic is the familiar 13-round game with five ivory dice. In Rainbow, each die also lands red, green or blue, and six extra boxes score colours: Red, Green, Blue, Colour full house and Colour flush. A game lasts 18 rounds."
     - q: I bought it on another iPhone. Do I pay again?
       a: "No. Open {app} while signed in with the same Apple Account and tap Restore purchase. Your unlock comes straight back."
     - q: How do the rainbow dice work?
       a: "In Rainbow mode, every die lands red, green or blue at random on every throw, with an equal chance of each. The colour has nothing to do with the number, so a red 6 is just as likely as a blue 6."
     - q: Can I play against the computer?
       a: "Yes. Any seat can be a person or a computer player, so you can play alone against the computer, with friends, or both. The computer picks the move with the best expected score."
-    - q: Does it need an internet connection?
-      a: "No. {app} plays entirely offline, and you don't need an account."
+    - q: Can I play offline?
+      a: "Yes. {app} plays entirely offline, and you don't need an account."
     - q: Which devices does it run on?
-      a: "iPhone with iOS 18 or later."
+      a: "iPhone with iOS 18 or later. There's no Android version."
     - q: What data do you collect?
       a: "Very little, and nothing that identifies you: anonymous crash reports so we can fix bugs, and anonymous counts of things like games played so we can improve the game. There are no ads and no tracking."
       link: privacy
@@ -195,7 +200,7 @@ faq:
 
 cta:
   title: Pull up a chair
-  body: "Your table's ready. Download {app} for free and see how long it takes to roll your first colour flush."
+  body: "Your table's ready. Download {app} for free on iPhone and see how long it takes to roll your first colour flush."
 
 footer:
   privacy: Privacy
@@ -244,7 +249,7 @@ privacy:
 
 support:
   title: Support
-  meta_description: "Help with {app}: restoring your purchase, the rules of both game modes, and how to get in touch."
+  meta_description: "Help with {app}: how to play Yatzy and Rainbow mode, restoring your purchase, and how to get in touch."
   intro: "Something not working, or a question about the rules? Most answers are below. If yours isn't, get in touch and we'll reply as soon as we can."
   contact_title: Get in touch
   contact_body: "Email us and tell us which iPhone and iOS version you're using. A screenshot helps too."
