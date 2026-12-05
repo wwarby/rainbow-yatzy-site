@@ -1,0 +1,43 @@
+# Rainbow Yatzy marketing site, served by GitHub Pages at rainbow-yatzy.wwarby.com.
+# GitHub Pages builds this with Jekyll on every push to main. Local preview:
+#   bundle install && bundle exec jekyll serve
+
+url: https://rainbow-yatzy.wwarby.com
+
+# The product name appears in every language through the {app} placeholder,
+# so renaming the game is a one-line change here (plus the CNAME if the domain moves).
+app:
+  name: Rainbow Yatzy
+  monogram: RY                 # the seal embossed in the felt
+  developer: William Warby
+  bundle_id: com.wwarby.rainbow-yatzy
+  support_email:               # e.g. support@wwarby.com. The support page hides the email link while empty.
+  launched: 2026
+
+# App Store details. Leave store.url empty until the app is live: the page then
+# says "Coming soon to the App Store" instead of showing Apple's badge.
+store:
+  url:                         # e.g. https://apps.apple.com/app/id0000000000
+  app_id:                      # numeric Apple ID, also used for the Smart App Banner
+  price: "4.99"                # one-off unlock, shown as {price}
+  currency: USD
+  currency_symbol: "$"
+
+# The free tier, shown as {free_players} and {free_games}.
+free:
+  players: 2
+  games_per_day: 2
+
+# Languages live in _data/languages.yml and their text in _data/i18n/<code>.yml.
+default_lang: en
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+
+defaults:
+  - scope: { path: "" }
+    values: { lang: en }

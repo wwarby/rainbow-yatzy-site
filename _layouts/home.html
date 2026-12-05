@@ -1,0 +1,287 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="lamp" aria-hidden="true"></div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow eyebrow--rule">{{ t.hero.eyebrow }}</p>
+          <h1 class="wordmark wordmark--hero"><span class="rainbow-rule" aria-hidden="true"></span>{app}</h1>
+          <p class="hero__tagline">{{ t.hero.tagline }}</p>
+          <p class="hero__lede">{{ t.hero.lede }}</p>
+          <div class="hero__actions" id="get">
+            {% include store-button.html %}
+            <a class="btn btn--ghost" href="#play">{{ t.hero.scroll }} <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero__note">{{ t.hero.free_note }} · {{ t.store.platform }}</p>
+        </div>
+
+        <div class="hero__stage" aria-hidden="false">
+          <div class="phone" data-tilt>
+            <div class="phone__screen">
+              {%- assign shot = '/assets/img/screens/game-en' -%}
+              {%- assign localised = '/assets/img/screens/game-' | append: page.lang | append: '.webp' -%}
+              {%- for f in site.static_files -%}{%- if f.path == localised -%}{%- assign shot = '/assets/img/screens/game-' | append: page.lang -%}{%- endif -%}{%- endfor %}
+              <picture>
+                <source srcset="{{ shot }}.webp" type="image/webp">
+                <img src="{{ shot }}.jpg" width="581" height="1259" alt="{{ t.hero.screenshot_alt }}" fetchpriority="high">
+              </picture>
+            </div>
+          </div>
+          {% include cube.html c="red" class="cube-wrap--a" %}
+          {% include cube.html c="green" class="cube-wrap--b" %}
+          {% include cube.html c="blue" class="cube-wrap--c" %}
+        </div>
+      </div>
+    </section>
+
+    <!-- Playable demo: the app's game screen, rebuilt for the web -->
+    <section class="section demo" id="play" aria-labelledby="demo-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.demo.eyebrow }}</p>
+          <h2 class="section__title" id="demo-title">{{ t.demo.title }}</h2>
+          <p class="section__intro">{{ t.demo.intro }}</p>
+        </header>
+
+        <div class="board" data-demo>
+          <div class="board__card leather" data-card>
+            <div class="board__status">
+              <span class="board__round"><span class="smallcaps">{{ t.demo.round }}</span> <b data-round>1</b> <span class="smallcaps">{{ t.demo.of }} 18</span></span>
+              <span class="board__total"><span class="smallcaps">{{ t.demo.total }}</span> <b class="num" data-total>0</b></span>
+            </div>
+            <div class="grid" role="group" aria-label="{{ t.demo.title }}">
+              {%- assign cats = "ones,twos,threes,fours,fives,sixes" | split: "," -%}
+              {%- for c in cats %}{% assign cat = t.demo.categories[c] %}
+              <button class="tile tile--upper" type="button" data-cat="{{ c }}" title="{{ cat.rule }}" aria-label="{{ cat.name }}">
+                {% include die.html v=forloop.index c="ink" class="die--glyph" %}
+                <span class="tile__score num" data-score></span>
+              </button>
+              {%- endfor %}
+              <div class="bonus" aria-live="polite">
+                <span class="smallcaps">{{ t.demo.upper_bonus }}</span>
+                <span class="bonus__track"><span class="bonus__fill" data-bonus-fill></span></span>
+                <span class="bonus__value num"><b data-upper>0</b> / 63</span>
+                <span class="bonus__chip" data-bonus-chip>+35</span>
+              </div>
+              {%- assign cats = "three_kind,four_kind,full_house,small_straight,large_straight,chance,yatzy,red,green,blue,colour_full,flush" | split: "," -%}
+              {%- for c in cats %}{% assign cat = t.demo.categories[c] %}
+              <button class="tile tile--{{ c | replace: '_', '-' }}" type="button" data-cat="{{ c }}" title="{{ cat.rule }}" aria-label="{{ cat.name }}">
+                <span class="tile__label">{{ cat.short }}</span>
+                <span class="tile__score num" data-score></span>
+              </button>
+              {%- endfor %}
+            </div>
+          </div>
+
+          <div class="board__table">
+            <div class="tray">
+              <span class="tray__plate"><span class="smallcaps">{{ t.demo.round }} <b data-round>1</b> {{ t.demo.of }} 18</span></span>
+              <div class="felt" data-felt>
+                <span class="felt__seal" aria-hidden="true"><span>{{ site.app.monogram }}</span></span>
+                <span class="felt__hint smallcaps" data-hint>{{ t.demo.felt_hint }}</span>
+              </div>
+              <span class="tray__plate tray__plate--kept"><span class="smallcaps">{{ t.demo.kept }} · <b data-kept-count>0</b></span></span>
+              <div class="rack" data-rack>
+                <span class="rack__slot"></span><span class="rack__slot"></span><span class="rack__slot"></span><span class="rack__slot"></span><span class="rack__slot"></span>
+              </div>
+              <div class="dice-layer" data-dice aria-live="polite"></div>
+            </div>
+            <div class="board__actions">
+              <button class="btn btn--bone btn--action" type="button" data-roll>
+                <span class="btn__label" data-roll-label>{{ t.demo.roll }}</span>
+                <span class="rolls" aria-hidden="true"><i></i><i></i><i></i></span>
+              </button>
+              <button class="btn btn--bone btn--action btn--score" type="button" data-score-btn hidden>
+                <span class="btn__stack"><span class="smallcaps">{{ t.demo.score_in }}</span><span data-score-name></span></span>
+                <span class="num btn__num" data-score-pts></span>
+              </button>
+            </div>
+            <p class="board__msg" data-msg aria-live="polite"></p>
+          </div>
+
+          <div class="gameover" data-gameover hidden>
+            <div class="gameover__card leather">
+              <p class="eyebrow">{{ t.demo.game_over_title }}</p>
+              <p class="gameover__score num" data-final></p>
+              <p class="gameover__body" data-final-body></p>
+              <div class="gameover__actions">
+                <button class="btn btn--ghost" type="button" data-new-game>{{ t.demo.new_game }}</button>
+                <a class="btn btn--bone" href="#get">{{ t.nav.get }}</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <script type="application/json" id="demo-text">{{ t.demo | jsonify }}</script>
+      </div>
+    </section>
+
+    <!-- Modes -->
+    <section class="section modes" aria-labelledby="modes-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.modes.eyebrow }}</p>
+          <h2 class="section__title" id="modes-title">{{ t.modes.title }}</h2>
+        </header>
+        <div class="modes__grid">
+          <article class="mode">
+            <div class="mode__dice">
+              {% include die.html v=6 c="ivory" %}{% include die.html v=5 c="ivory" %}{% include die.html v=6 c="ivory" %}
+            </div>
+            <h3 class="mode__name">{{ t.modes.classic_name }}</h3>
+            <p class="mode__meta smallcaps">{{ t.modes.classic_meta }}</p>
+            <p>{{ t.modes.classic_body }}</p>
+          </article>
+          <article class="mode mode--rainbow">
+            <div class="mode__dice">
+              {% include die.html v=5 c="red" %}{% include die.html v=5 c="green" %}{% include die.html v=5 c="blue" %}
+            </div>
+            <h3 class="mode__name">{{ t.modes.rainbow_name }}</h3>
+            <p class="mode__meta smallcaps">{{ t.modes.rainbow_meta }}</p>
+            <p>{{ t.modes.rainbow_body }}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rainbow scoring -->
+    <section class="section rainbow" id="rainbow" aria-labelledby="rainbow-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.rainbow.eyebrow }}</p>
+          <h2 class="section__title" id="rainbow-title">{{ t.rainbow.title }}</h2>
+          <p class="section__intro">{{ t.rainbow.intro }}</p>
+        </header>
+        <div class="combos">
+          <article class="combo">
+            <div class="combo__roll">
+              {% include die.html v=6 c="green" %}{% include die.html v=2 c="red" %}{% include die.html v=5 c="green" %}{% include die.html v=3 c="blue" %}{% include die.html v=4 c="green" %}
+            </div>
+            <div class="combo__text">
+              <h3>{{ t.rainbow.colours_title }}</h3>
+              <p>{{ t.rainbow.colours_body }}</p>
+            </div>
+            <span class="score-chip"><span class="smallcaps">{{ t.demo.categories.green.short }}</span><b class="num">15</b></span>
+          </article>
+          <article class="combo">
+            <div class="combo__roll">
+              {% include die.html v=1 c="red" %}{% include die.html v=4 c="blue" %}{% include die.html v=6 c="red" %}{% include die.html v=2 c="blue" %}{% include die.html v=3 c="red" %}
+            </div>
+            <div class="combo__text">
+              <h3>{{ t.rainbow.colour_full_title }}</h3>
+              <p>{{ t.rainbow.colour_full_body }}</p>
+            </div>
+            <span class="score-chip"><span class="smallcaps">{{ t.demo.categories.colour_full.short }}</span><b class="num">15</b></span>
+          </article>
+          <article class="combo combo--flush">
+            <div class="combo__roll">
+              {% include die.html v=4 c="blue" %}{% include die.html v=4 c="blue" %}{% include die.html v=4 c="blue" %}{% include die.html v=4 c="blue" %}{% include die.html v=4 c="blue" %}
+            </div>
+            <div class="combo__text">
+              <h3>{{ t.rainbow.flush_title }}</h3>
+              <p>{{ t.rainbow.flush_body }}</p>
+            </div>
+            <span class="score-chip"><span class="smallcaps">{{ t.demo.categories.flush.short }}</span><b class="num">35</b></span>
+          </article>
+        </div>
+        <p class="rainbow__note"><span class="rainbow-dot" aria-hidden="true"></span>{{ t.rainbow.odds_note }}</p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.features.eyebrow }}</p>
+          <h2 class="section__title" id="features-title">{{ t.features.title }}</h2>
+        </header>
+        <ul class="features__grid">
+          {%- for f in t.features.items %}
+          <li class="feature">
+            <span class="feature__icon">{% include icon.html name=f.icon %}</span>
+            <h3>{{ f.title }}</h3>
+            <p>{{ f.body }}</p>
+          </li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.pricing.eyebrow }}</p>
+          <h2 class="section__title" id="pricing-title">{{ t.pricing.title }}</h2>
+          <p class="section__intro">{{ t.pricing.intro }}</p>
+        </header>
+        <div class="plans">
+          <article class="plan">
+            <h3 class="plan__name smallcaps">{{ t.pricing.free_name }}</h3>
+            <p class="plan__price plan__price--word">{{ t.pricing.free_price }}</p>
+            <p class="plan__caption">{{ t.pricing.free_caption }}</p>
+            <ul class="plan__list">
+              {%- for i in t.pricing.free_items %}
+              <li>{% include icon.html name="check" %}<span>{{ i }}</span></li>
+              {%- endfor %}
+            </ul>
+          </article>
+          <article class="plan plan--full leather">
+            <h3 class="plan__name smallcaps">{{ t.pricing.full_name }}</h3>
+            <p class="plan__price"><span class="num gold">{price}</span></p>
+            <p class="plan__caption">{{ t.pricing.full_caption }}</p>
+            <ul class="plan__list">
+              {%- for i in t.pricing.full_items %}
+              <li>{% include icon.html name="check" %}<span>{{ i }}</span></li>
+              {%- endfor %}
+            </ul>
+          </article>
+        </div>
+        <div class="promise">
+          <p class="promise__title smallcaps">{{ t.pricing.promise_title }}</p>
+          <ul>
+            {%- assign picons = "noads,once,gems" | split: "," -%}
+            {%- for i in t.pricing.promise_items %}
+            {%- assign pic = picons[forloop.index0] %}
+            <li>{% include icon.html name=pic %}<span>{{ i }}</span></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        <p class="pricing__note">{{ t.pricing.price_note }}</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap wrap--narrow">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.faq.eyebrow }}</p>
+          <h2 class="section__title" id="faq-title">{{ t.faq.title }}</h2>
+        </header>
+        <div class="faq__list">
+          {%- for item in t.faq.items %}
+          <details class="qa">
+            <summary><span>{{ item.q }}</span><span class="qa__toggle" aria-hidden="true"></span></summary>
+            <p>{{ item.a }}{% if item.link == 'privacy' %} <a href="{{ base }}/privacy/">{{ item.link_text }}</a>{% endif %}</p>
+          </details>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="section closing" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="closing__tray">
+          <div class="closing__felt">
+            {% include die.html v=5 c="red" class="die--lg" %}{% include die.html v=3 c="green" class="die--lg" %}{% include die.html v=6 c="blue" class="die--lg" %}{% include die.html v=1 c="red" class="die--lg" %}{% include die.html v=4 c="blue" class="die--lg" %}
+          </div>
+        </div>
+        <h2 class="closing__title" id="cta-title">{{ t.cta.title }}</h2>
+        <p class="closing__body">{{ t.cta.body }}</p>
+        <div class="closing__actions">{% include store-button.html %}</div>
+        <p class="hero__note">{{ t.hero.free_note }}</p>
+      </div>
+    </section>

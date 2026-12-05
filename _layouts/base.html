@@ -1,0 +1,113 @@
+---
+layout: null
+---
+{%- comment -%}
+  Every page: <head>, navigation and footer. Text comes from
+  _data/i18n/<page.lang>.yml. After rendering, the placeholders {app},
+  {price}, {free_players}, {free_games} and {year} are swapped for the
+  values in _config.yml, so renaming the game or changing the price is a
+  one-line change there.
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- capture html -%}
+<!doctype html>
+<html lang="{{ lang.hreflang }}" dir="{{ lang.dir | default: 'ltr' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% if page.key == 'home' %}{{ t.meta.title }}{% else %}{{ page_title }} · {app}{% endif %}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow, max-image-preview:large{% endif %}">
+  <meta name="author" content="{{ site.app.developer }}">
+  <meta name="theme-color" content="#140D0A">
+  <meta name="color-scheme" content="dark">
+  {%- if site.store.app_id %}
+  <meta name="apple-itunes-app" content="app-id={{ site.store.app_id }}">
+  {%- endif %}
+  <link rel="canonical" href="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  {%- unless page.noindex -%}
+  {%- for l in site.data.languages -%}{%- if l.enabled %}
+  <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}">
+  {%- endif -%}{%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ page.path_suffix }}">
+  {%- endunless %}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{app}">
+  <meta property="og:locale" content="{{ t.meta.locale }}">
+  <meta property="og:title" content="{% if page.key == 'home' %}{{ t.meta.og_title }}{% else %}{{ page_title }} · {app}{% endif %}">
+  <meta property="og:description" content="{% if page.key == 'home' %}{{ t.meta.og_description }}{% else %}{{ page_desc }}{% endif %}">
+  <meta property="og:url" content="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ t.meta.og_image_alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+  {%- if page.key == 'home' %}{% include structured-data.html %}{% endif %}
+</head>
+<body class="page-{{ page.key }}">
+  <a class="skip" href="#main">{{ t.nav.skip }}</a>
+
+  <header class="nav" data-nav>
+    <div class="wrap nav__inner">
+      <a class="brand" href="{{ base }}/" aria-label="{{ t.nav.home }}">
+        {% include mark.html size=30 %}
+        <span class="brand__name">{app}</span>
+      </a>
+      {%- if page.key == 'home' %}
+      <nav class="nav__links" id="nav-links" aria-label="{{ t.nav.sections }}">
+        <a href="#play">{{ t.nav.play }}</a>
+        <a href="#rainbow">{{ t.nav.rainbow }}</a>
+        <a href="#features">{{ t.nav.features }}</a>
+        <a href="#pricing">{{ t.nav.pricing }}</a>
+        <a href="#faq">{{ t.nav.faq }}</a>
+      </nav>
+      {%- endif %}
+      <a class="btn btn--bone btn--sm nav__cta" href="{% if page.key == 'home' %}#get{% else %}{{ base }}/#get{% endif %}">{{ t.nav.get }}</a>
+    </div>
+  </header>
+
+  <main id="main">
+{{ content }}
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        {% include mark.html size=40 %}
+        <div>
+          <div class="wordmark wordmark--sm">{app}</div>
+          <p class="footer__tag">{{ t.hero.tagline }}</p>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="{{ t.footer.support }}">
+        <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
+        <a href="{{ base }}/support/">{{ t.footer.support }}</a>
+        {%- assign enabled_langs = site.data.languages | where: "enabled", true -%}
+        {%- if enabled_langs.size > 1 %}
+        <label class="lang">
+          <span class="visually-hidden">{{ t.footer.language }}</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <select data-lang-menu>
+            {%- for l in enabled_langs %}
+            <option value="{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}" lang="{{ l.hreflang }}"{% if l.code == page.lang %} selected{% endif %}>{{ l.name }}</option>
+            {%- endfor %}
+          </select>
+        </label>
+        {%- endif %}
+      </nav>
+      <p class="footer__legal">{{ t.footer.copyright | replace: ph_year, year }}<br>{{ t.footer.trademark }}</p>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>
+{%- endcapture -%}
+{%- assign price = site.store.currency_symbol | append: site.store.price -%}
+{{ html | replace: ph_app, site.app.name | replace: ph_price, price | replace: ph_players, site.free.players | replace: ph_games, site.free.games_per_day | replace: ph_dev, site.app.developer | replace: ph_support, support_url }}

@@ -1,0 +1,65 @@
+# Rainbow Yatzy website
+
+The marketing site for the Rainbow Yatzy iPhone game, live at
+[rainbow-yatzy.wwarby.com](https://rainbow-yatzy.wwarby.com).
+
+It's a plain Jekyll site that GitHub Pages builds on every push to `main`, the same setup as
+[pacemaker.wwarby.com](https://github.com/wwarby/pacemaker-site). There are no build tools or
+dependencies to install: edit, commit, push.
+
+```
+bundle install && bundle exec jekyll serve      # optional local preview at http://localhost:4000
+```
+
+## Where things are
+
+| What | Where |
+| --- | --- |
+| Product name, price, free-tier limits, App Store link | `_config.yml` |
+| Every word on the site, per language | `_data/i18n/<code>.yml` |
+| The list of languages and which are switched on | `_data/languages.yml` |
+| Page structure | `_layouts/home.html` (landing page), `_layouts/page.html` (privacy, support), `_layouts/base.html` (head, nav, footer) |
+| Styles and the playable demo | `assets/css/site.css`, `assets/js/site.js` |
+| Social card and icons | `assets/img/og.png`, `favicon.svg`, `favicon.png`, `apple-touch-icon.png` (sources in `scripts/`) |
+
+## Common changes
+
+**Rename the game.** Change `app.name` (and `app.monogram`, the initials on the felt) in
+`_config.yml`. Text uses the `{app}` placeholder, so every language follows. Then regenerate
+`assets/img/og.png` from `scripts/og.html`, and update `CNAME` if the domain changes.
+
+**Go live on the App Store.** Set `store.url` and `store.app_id` in `_config.yml`. The "coming
+soon" plaque turns into Apple's badge, and Safari on iPhone shows a Smart App Banner.
+
+**Change the price or the free tier.** `store.price`, `free.players` and `free.games_per_day` in
+`_config.yml` (shown wherever the text says `{price}`, `{free_players}` or `{free_games}`).
+
+**Support email.** Set `app.support_email`. The support page shows a contact button once it's set.
+
+**Screenshots.** The hero phone shows `assets/img/screens/game-<lang>.webp` (with a `.jpg`
+fallback), 581×1259 or any 1179×2556-shaped image.
+
+## Adding a language
+
+1. `scripts/new-language.sh fr` creates `fr/`, `fr/privacy/` and `fr/support/` and copies
+   `en.yml` to `_data/i18n/fr.yml`.
+2. Translate `_data/i18n/fr.yml`. Keep the keys, the `{placeholders}` and any `<em>`/`<strong>` tags.
+3. Optionally add `assets/img/badges/app-store-fr.svg` (Apple's localised badge, from
+   [Apple's marketing tools](https://toolbox.marketingtools.apple.com/en-us/app-store/)) and
+   localised screenshots. English versions are used until then.
+4. Set `enabled: true` for the language in `_data/languages.yml`. The footer gets a language menu,
+   and `hreflang` links and the sitemap pick it up automatically. Right-to-left languages
+   (Arabic, Hebrew, Persian, Urdu) are laid out right to left.
+
+## Hosting
+
+GitHub Pages serves the `main` branch at the custom domain in `CNAME`. DNS for wwarby.com is on
+Cloudflare: `rainbow-yatzy` is a CNAME to `wwarby.github.io`, DNS only (not proxied), so GitHub
+can issue the HTTPS certificate.
+
+## Credits
+
+Fonts: [Jost](https://github.com/indestructible-type/Jost), [Inter](https://rsms.me/inter/) and
+[Fraunces](https://github.com/undercasetype/Fraunces), all under the SIL Open Font License, self-hosted.
+App Store badge © Apple Inc., used under Apple's
+[marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/).

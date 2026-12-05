@@ -1,0 +1,262 @@
+# English (British spelling). Every other language file mirrors these keys.
+# Placeholders, filled in at build time from _config.yml so they never need translating:
+#   {app}           the product name
+#   {price}         the unlock price with its currency symbol, e.g. $4.99
+#   {free_players}  most players in a free game
+#   {free_games}    free games per day
+# Text inside <em>, <strong> and <br> is allowed and kept as markup.
+
+meta:
+  locale: en_GB
+  title: "{app} · The five-dice game, on a luxury games table"
+  description: "Glossy lacquered dice on a walnut-and-felt table, a leather scorebook with gold numerals, and a colourful twist on the classic five-dice game. Free to play on iPhone. {price} unlocks everything, once."
+  og_title: "{app} · Five dice. Three colours. One perfect roll."
+  og_description: "The classic five-dice game on a luxury games table, with a colourful twist. Free on iPhone, no ads, {price} once for everything."
+  og_image_alt: "Red, green and blue dice on a walnut and felt games table, beside a leather scorebook"
+
+nav:
+  skip: Skip to content
+  home: "{app} home"
+  sections: Sections
+  play: How it plays
+  rainbow: Rainbow mode
+  features: Details
+  pricing: Pricing
+  faq: FAQ
+  get: Get the app
+  menu: Menu
+  close: Close
+
+store:
+  coming_soon: Coming soon to the App Store
+  badge_alt: Download on the App Store
+  platform: For iPhone
+
+hero:
+  eyebrow: The five-dice game, made beautiful
+  tagline: Five dice. Three colours. One perfect roll.
+  lede: "Glossy lacquered dice tumble across a walnut tray lined with felt. Scores are written in gold in a leather scorebook. Play the classic game, or switch to <em>Rainbow</em>, where every die also lands red, green or blue."
+  free_note: "Free to play · {price} once unlocks everything"
+  screenshot_alt: "A game in progress: the scorebook at the top, dice on the felt in the middle, and two dice kept in the rack"
+  scroll: Try a turn
+
+demo:
+  eyebrow: Try a turn
+  title: Roll right here
+  intro: "This is a game of Rainbow, played on this page. Roll up to three times, tap any dice you want to keep, then pick a box on the scorecard. Every box shows what your dice would score."
+  felt_hint: Tap Roll to throw the dice
+  keep_hint: Tap dice to keep them
+  kept: Kept
+  roll: Roll
+  roll_again: Roll again
+  rolls_left_3: 3 rolls left
+  rolls_left_2: 2 rolls left
+  rolls_left_1: 1 roll left
+  rolls_left_0: No rolls left
+  pick_box: Now pick a box to score
+  score_in: Score in
+  round: Round
+  of: of
+  upper_bonus: Upper bonus
+  total: Total
+  new_game: New game
+  game_over_title: Game over
+  game_over_body: "You scored {score}. The app keeps your best games, plays you against a computer opponent and lets up to four people take turns."
+  turn_cta: "Enjoying it? The full game has real 3D dice, sound, a computer opponent and pass-and-play for up to four."
+  dice_label: "Die {n}: {value}, {colour}"
+  kept_label: kept
+  colour_red: red
+  colour_green: green
+  colour_blue: blue
+  score_label: "{name}: {score} points"
+  scored_label: "{name}: scored {score}"
+  bonus_yatzy: "Yatzy bonus +100"
+  # The scorecard, in the app's order. short = the label in the compact card.
+  categories:
+    ones:      { short: "1s",      name: Ones,              rule: "Add up the ones." }
+    twos:      { short: "2s",      name: Twos,              rule: "Add up the twos." }
+    threes:    { short: "3s",      name: Threes,            rule: "Add up the threes." }
+    fours:     { short: "4s",      name: Fours,             rule: "Add up the fours." }
+    fives:     { short: "5s",      name: Fives,             rule: "Add up the fives." }
+    sixes:     { short: "6s",      name: Sixes,             rule: "Add up the sixes." }
+    three_kind: { short: "3 kind", name: Three of a kind,   rule: "Three dice the same. Scores all five dice." }
+    four_kind: { short: "4 kind",  name: Four of a kind,    rule: "Four dice the same. Scores all five dice." }
+    full_house: { short: "Full",   name: Full house,        rule: "Three of one number and two of another. 25 points." }
+    small_straight: { short: "Sm str", name: Small straight, rule: "Four numbers in a row. 30 points." }
+    large_straight: { short: "Lg str", name: Large straight, rule: "Five numbers in a row. 40 points." }
+    chance:    { short: "Chance",  name: Chance,            rule: "Anything at all. Scores all five dice." }
+    yatzy:     { short: "Yatzy",   name: Yatzy,             rule: "All five dice the same number. 50 points." }
+    red:       { short: "Red",     name: Red,               rule: "Add up the red dice." }
+    green:     { short: "Green",   name: Green,             rule: "Add up the green dice." }
+    blue:      { short: "Blue",    name: Blue,              rule: "Add up the blue dice." }
+    colour_full: { short: "Full",  name: Colour full house, rule: "Three dice of one colour and two of another. 15 points." }
+    flush:     { short: "Flush",   name: Colour flush,      rule: "All five dice the same colour. 35 points." }
+
+modes:
+  eyebrow: Two ways to play
+  title: The game you know, and one you'll love
+  classic_name: Classic
+  classic_meta: 5 ivory dice · 13 rounds
+  classic_body: "The game everyone knows. Roll up to three times, keep what you like, and fill thirteen boxes with straights, full houses and five of a kind. Make 63 in the top row for a 35-point bonus."
+  rainbow_name: Rainbow
+  rainbow_meta: 3 colours · 18 rounds
+  rainbow_body: "Every die also lands red, green or blue, at random, on every throw. That adds a third row to the scorecard, and a second thing to chase on every turn: the numbers, the colours, or both."
+
+rainbow:
+  eyebrow: Rainbow mode
+  title: A whole new row to fill
+  intro: "Rainbow keeps every box from the classic game and adds six more. A roll that's useless for numbers might be perfect for colour, so there's always something worth going for."
+  colours_title: Red, green and blue
+  colours_body: "Add up the dice of one colour. Three greens showing 6, 5 and 4 score 15 in Green."
+  colour_full_title: Colour full house
+  colour_full_body: "Three dice of one colour and two of another. Worth 15."
+  flush_title: Colour flush
+  flush_body: "All five dice the same colour. Worth 35, and it sets off a celebration."
+  odds_note: "Each die is red, green or blue with an equal chance, whatever number it shows."
+
+features:
+  eyebrow: In the details
+  title: Made like a proper games table
+  items:
+    - icon: physics
+      title: Real dice, real physics
+      body: "The dice are thrown, bounce off the rails, knock into each other and settle. The face that lands on top is the one you score."
+    - icon: flick
+      title: Flick to throw
+      body: "Flick up on the table to throw, or tap Roll. Tap a die to keep it in the rack, and tap it again to put it back."
+    - icon: sound
+      title: Sound you can feel
+      body: "Every clack and felt thump is made to match what each die hit and how hard, with haptics to match. There are no recorded loops."
+    - icon: scorebook
+      title: A scorebook that thinks ahead
+      body: "Every open box shows what your dice would score right now, in gold. Pick a box, then tap again to confirm. Press and hold any box for its rule."
+    - icon: opponent
+      title: A sharp computer opponent
+      body: "The computer works out the odds on every throw and every box, and you can watch it keep dice and choose scores as it plays. It's a worthy rival."
+    - icon: friends
+      title: Pass and play
+      body: "Up to four players on one phone, any mix of people and computer players. {app} remembers your names and keeps a running tally of wins."
+    - icon: offline
+      title: Plays anywhere
+      body: "No account, no sign-in and no connection needed. Your game is saved as you go, so you can pick it up later."
+    - icon: languages
+      title: Speaks your language
+      body: "Every word in the game is translated into 60 languages, so everyone round the table can play in their own."
+
+pricing:
+  eyebrow: Pricing
+  title: Free to play. Yours for life for {price}.
+  intro: "Try every part of the game for free. If it becomes a habit, unlock it once and it's yours, on all your devices, for good."
+  free_name: Free
+  free_price: "Free"
+  free_caption: To try it out
+  free_items:
+    - Classic and Rainbow modes
+    - "Up to {free_players} players, against the computer or a friend"
+    - "{free_games} games a day"
+    - Every feature, sound and celebration
+  full_name: Full game
+  full_caption: One payment, for life
+  full_items:
+    - Everything in Free
+    - Up to 4 players, people or computer
+    - Unlimited games, every day
+    - Every future update included
+  full_cta: Unlock in the app
+  promise_title: Our promise
+  promise_items:
+    - No ads. Not now, not ever.
+    - No subscriptions or annual plans.
+    - No coins, gems, energy or loot boxes.
+  price_note: "Prices are in US dollars. The App Store shows the price in your currency."
+
+faq:
+  eyebrow: Questions
+  title: Good to know
+  items:
+    - q: Is it really free?
+      a: "Yes. The free version has both game modes and every feature. It's limited to {free_players} players and {free_games} games a day. There are no ads in either version."
+    - q: What does {price} get me?
+      a: "Unlimited games and up to four players, for as long as you have the app. It's a single in-app purchase, not a subscription, and future updates are included."
+    - q: I bought it on another iPhone. Do I pay again?
+      a: "No. Open {app} while signed in with the same Apple Account and tap Restore purchase. Your unlock comes straight back."
+    - q: How do the rainbow dice work?
+      a: "In Rainbow mode, every die lands red, green or blue at random on every throw, with an equal chance of each. The colour has nothing to do with the number, so a red 6 is just as likely as a blue 6."
+    - q: Can I play against the computer?
+      a: "Yes. Any seat can be a person or a computer player, so you can play alone against the computer, with friends, or both. The computer picks the move with the best expected score."
+    - q: Does it need an internet connection?
+      a: "No. {app} plays entirely offline, and you don't need an account."
+    - q: Which devices does it run on?
+      a: "iPhone with iOS 18 or later."
+    - q: What data do you collect?
+      a: "Very little, and nothing that identifies you. If the app crashes it can send an anonymous crash report so we can fix it. There are no ads and no tracking."
+      link: privacy
+      link_text: Read the privacy policy
+
+cta:
+  title: Pull up a chair
+  body: "Your table's ready. Download {app} for free and see how long it takes to roll your first colour flush."
+
+footer:
+  privacy: Privacy
+  support: Support
+  language: Language
+  copyright: "© {year} {developer}"
+  trademark: "Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc."
+
+privacy:
+  title: Privacy policy
+  meta_description: "How {app} handles your data: no account, no ads, no tracking, and anonymous crash reports only."
+  updated: "Last updated: {date}"
+  body: |
+    <p><strong>The short version:</strong> {app} has no accounts, no ads and no tracking. Your games stay on your device. If the app crashes, it may send an anonymous crash report so we can fix the problem.</p>
+
+    <h2>Who we are</h2>
+    <p>{app} is made by {developer}, an independent developer in the United Kingdom, who is the data controller for the little data described here.</p>
+
+    <h2>What stays on your device</h2>
+    <p>Your games in progress, player names, scores, win tallies and settings are stored on your iPhone only. We never see them.</p>
+
+    <h2>Crash and error reports</h2>
+    <p>If {app} crashes or hits an error, it sends a report to our error-monitoring service, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). A report contains technical details only: what went wrong in the code, the app version, your iPhone model, iOS version and language. It doesn't include your name, player names, your Apple Account, your location or an advertising identifier. We use these reports only to find and fix bugs, and they are kept for no more than 90 days.</p>
+
+    <h2>Usage statistics</h2>
+    <p>We may count anonymous events, such as a game being started or finished, to learn which parts of the game people enjoy. These counts aren't linked to you or to your device, aren't used for advertising and aren't shared with anyone else.</p>
+
+    <h2>Purchases</h2>
+    <p>The full-game unlock is handled entirely by Apple through the App Store. We never see your payment details. Apple tells the app only whether the unlock has been bought.</p>
+
+    <h2>What we never do</h2>
+    <p>We don't show ads, sell data, use advertising identifiers, track you across other apps or websites, or ask for your contacts, photos, location, camera or microphone.</p>
+
+    <h2>Children</h2>
+    <p>{app} is suitable for all ages and collects no personal information from anyone, including children.</p>
+
+    <h2>This website</h2>
+    <p>This site sets no cookies and uses no trackers. It is hosted on GitHub Pages, which keeps standard server logs, such as IP addresses, for security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+    <h2>Your rights</h2>
+    <p>Because we hold nothing that identifies you, there is usually nothing for us to show, correct or delete. If you have any question about your data, contact us using the details on our <a href="{support_url}">support page</a>. If you are in the UK or EU you can also complain to your data protection authority.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we'll update it here and change the date at the top.</p>
+
+support:
+  title: Support
+  meta_description: "Help with {app}: restoring your purchase, the rules of both game modes, and how to get in touch."
+  intro: "Something not working, or a question about the rules? Most answers are below. If yours isn't, get in touch and we'll reply as soon as we can."
+  contact_title: Get in touch
+  contact_body: "Email us and tell us which iPhone and iOS version you're using. A screenshot helps too."
+  contact_cta: Email support
+  contact_pending: "A support email address will be added here before launch."
+  restore_title: Restoring your purchase
+  restore_body: "On a new or reset iPhone, open {app}, open the menu and tap Restore purchase. Make sure you're signed in with the Apple Account you bought it with."
+  rules_title: The rules
+  rules_body: "Each turn, roll up to three times. Between rolls, keep any dice you like and roll the rest. Then score your dice in one empty box, even if that means a zero. When every box is full, the highest total wins. Score 63 or more in the top row for a 35-point bonus, and every extra Yatzy after your first 50 is worth 100 more."
+  rules_rainbow: "Rainbow mode adds Red, Green, Blue, Colour full house and Colour flush. In the app, press and hold any box for its rule."
+  back: "Back to {app}"
+
+notfound:
+  title: Nothing here
+  body: "This page rolled off the table."
+  back: "Back to {app}"

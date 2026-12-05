@@ -1,0 +1,14 @@
+{%- comment -%}
+  A lacquered die drawn in CSS, matching the app's 2D dice.
+  include.v: 1-6, include.c: red | green | blue | ivory, include.class: extra classes
+{%- endcomment -%}
+{%- case include.v -%}
+  {%- when 0 -%}{%- assign pips = '' -%}
+  {%- when 1 -%}{%- assign pips = 'c' -%}
+  {%- when 2 -%}{%- assign pips = 'tl br' -%}
+  {%- when 3 -%}{%- assign pips = 'tl c br' -%}
+  {%- when 4 -%}{%- assign pips = 'tl tr bl br' -%}
+  {%- when 5 -%}{%- assign pips = 'tl tr c bl br' -%}
+  {%- else -%}{%- assign pips = 'tl tr ml mr bl br' -%}
+{%- endcase -%}
+<span class="die die--{{ include.c | default: 'ivory' }} {{ include.class }}" data-v="{{ include.v }}" aria-hidden="true">{% assign ps = pips | split: ' ' %}{% for p in ps %}<i class="pip pip--{{ p }}"></i>{% endfor %}</span>

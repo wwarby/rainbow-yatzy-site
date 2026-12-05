@@ -1,0 +1,24 @@
+{%- assign enabled_langs = site.data.languages | where: "enabled", true | map: "hreflang" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "{app}",
+  "description": {{ t.meta.description | jsonify }},
+  "applicationCategory": "GameApplication",
+  "applicationSubCategory": "Dice game",
+  "operatingSystem": "iOS 18.0 or later",
+  "url": "{{ site.url }}{{ base }}/",
+  "image": "{{ site.url }}/assets/img/og.png",
+  "inLanguage": {{ enabled_langs | jsonify }},
+  "author": { "@type": "Person", "name": "{{ site.app.developer }}" },
+  {%- if site.store.url %}
+  "downloadUrl": "{{ site.store.url }}",
+  "installUrl": "{{ site.store.url }}",
+  {%- endif %}
+  "offers": [
+    { "@type": "Offer", "name": "{{ t.pricing.free_name }}", "price": "0", "priceCurrency": "{{ site.store.currency }}" },
+    { "@type": "Offer", "name": "{{ t.pricing.full_name }}", "price": "{{ site.store.price }}", "priceCurrency": "{{ site.store.currency }}" }
+  ]
+}
+</script>
