@@ -177,7 +177,7 @@ faq:
     - q: Apa bedanya Yatzy klasik dan Pelangi?
       a: "Klasik adalah permainan 13 ronde yang sudah akrab dengan lima dadu gading. Di mode Pelangi, setiap dadu juga jatuh berwarna merah, hijau, atau biru, dan ada lima kotak tambahan untuk skor warna: Merah, Hijau, Biru, Color Full House, dan Color Yatzy. Satu permainan berlangsung 18 ronde."
     - q: Saya sudah membelinya di iPhone lain. Apakah harus bayar lagi?
-      a: "Tidak. Buka {app} saat masuk dengan Akun Apple yang sama, lalu ketuk Pulihkan Pembelian. Akses penuhmu langsung kembali."
+      a: "Tidak. Buka {app} saat masuk dengan Akun Apple yang sama, lalu ketuk Pulihkan pembelian. Akses penuhmu langsung kembali."
     - q: Bagaimana cara kerja dadu pelangi?
       a: "Di mode Pelangi, setiap dadu jatuh berwarna merah, hijau, atau biru secara acak di setiap lemparan, dengan peluang yang sama untuk tiap warna. Warna tidak ada hubungannya dengan angka, jadi 6 merah sama mungkinnya dengan 6 biru."
     - q: Bisakah main melawan komputer?
@@ -249,7 +249,7 @@ support:
   contact_cta: Email dukungan
   contact_pending: "Alamat email dukungan akan ditambahkan di sini sebelum peluncuran."
   restore_title: Memulihkan pembelianmu
-  restore_body: "Di iPhone baru atau yang telah direset, buka {app}, buka menu, lalu ketuk Pulihkan Pembelian. Pastikan kamu sudah masuk dengan Akun Apple yang dipakai untuk membelinya."
+  restore_body: "Di iPhone baru atau yang telah direset, buka {app}, buka menu, lalu ketuk Pulihkan pembelian. Pastikan kamu sudah masuk dengan Akun Apple yang dipakai untuk membelinya."
   rules_title: Aturan main
   rules_body: "Di setiap giliran, lempar hingga tiga kali. Di antara lemparan, simpan dadu yang kamu mau dan lempar sisanya. Lalu catat dadumu di satu kotak kosong, meski hasilnya nol. Setelah semua kotak terisi, total tertinggi yang menang. Kumpulkan 63 atau lebih di baris atas untuk bonus 35 poin, dan setiap Yatzy tambahan setelah Yatzy pertamamu yang bernilai 50 memberi 100 poin lagi."
   rules_rainbow: "Mode Pelangi menambahkan Merah, Hijau, Biru, Color Full House, dan Color Yatzy. Di aplikasi, tekan lama kotak mana pun untuk melihat aturannya."

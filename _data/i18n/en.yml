@@ -90,7 +90,7 @@ demo:
     green:     { short: "Green",   name: Green,             rule: "Add up the green dice." }
     blue:      { short: "Blue",    name: Blue,              rule: "Add up the blue dice." }
     colour_full: { short: "Full",  name: Colour full house, rule: "Three dice of one colour and two of another. 15 points." }
-    flush:     { short: "Flush",   name: Colour flush,      rule: "All five dice the same colour. 35 points." }
+    flush:     { short: "Flush",   name: Colour Yatzy,      rule: "All five dice the same colour. 35 points." }
 
 modes:
   eyebrow: Two ways to play
@@ -110,7 +110,7 @@ rainbow:
   colours_body: "Add up the dice of one colour. Three greens showing 6, 5 and 4 score 15 in Green."
   colour_full_title: Colour full house
   colour_full_body: "Three dice of one colour and two of another. Worth 15."
-  flush_title: Colour flush
+  flush_title: Colour Yatzy
   flush_body: "All five dice the same colour. Worth 35, and it sets off a celebration."
   odds_note: "Each die is red, green or blue with an equal chance, whatever number it shows."
 
@@ -182,7 +182,7 @@ faq:
     - q: How do you play Yatzy?
       a: "Each turn you roll five dice up to three times, keeping any you like between rolls. Then you score the dice in one empty box on the scorecard, such as a full house, a straight or Yatzy (five of a kind). After every box is filled, the highest total wins."
     - q: What's the difference between classic Yatzy and Rainbow?
-      a: "Classic is the familiar 13-round game with five ivory dice. In Rainbow, each die also lands red, green or blue, and five extra boxes score colours: Red, Green, Blue, Colour full house and Colour flush. A game lasts 18 rounds."
+      a: "Classic is the familiar 13-round game with five ivory dice. In Rainbow, each die also lands red, green or blue, and five extra boxes score colours: Red, Green, Blue, Colour full house and Colour Yatzy. A game lasts 18 rounds."
     - q: I bought it on another iPhone. Do I pay again?
       a: "No. Open {app} while signed in with the same Apple Account and tap Restore purchase. Your unlock comes straight back."
     - q: How do the rainbow dice work?
@@ -200,7 +200,7 @@ faq:
 
 cta:
   title: Pull up a chair
-  body: "Your table's ready. Download {app} for free on iPhone and see how long it takes to roll your first colour flush."
+  body: "Your table's ready. Download {app} for free on iPhone and see how long it takes to roll your first Colour Yatzy."
 
 footer:
   privacy: Privacy
@@ -259,7 +259,7 @@ support:
   restore_body: "On a new or reset iPhone, open {app}, open the menu and tap Restore purchase. Make sure you're signed in with the Apple Account you bought it with."
   rules_title: The rules
   rules_body: "Each turn, roll up to three times. Between rolls, keep any dice you like and roll the rest. Then score your dice in one empty box, even if that means a zero. When every box is full, the highest total wins. Score 63 or more in the top row for a 35-point bonus, and every extra Yatzy after your first 50 is worth 100 more."
-  rules_rainbow: "Rainbow mode adds Red, Green, Blue, Colour full house and Colour flush. In the app, press and hold any box for its rule."
+  rules_rainbow: "Rainbow mode adds Red, Green, Blue, Colour full house and Colour Yatzy. In the app, press and hold any box for its rule."
   back: "Back to {app}"
 
 notfound:

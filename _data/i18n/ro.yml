@@ -66,17 +66,17 @@ demo:
   scored_label: "{name}: notat {score}"
   bonus_yatzy: "Bonus Yatzy +100"
   categories:
-    ones:      { short: "1",        name: "Unari",            rule: "Adună toți de unu." }
-    twos:      { short: "2",        name: "Dublari",          rule: "Adună toți de doi." }
-    threes:    { short: "3",        name: "Triplari",         rule: "Adună toți de trei." }
-    fours:     { short: "4",        name: "Cvartet",          rule: "Adună toți de patru." }
-    fives:     { short: "5",        name: "Chintă",           rule: "Adună toți de cinci." }
-    sixes:     { short: "6",        name: "Sextet",           rule: "Adună toți de șase." }
+    ones:      { short: "1",        name: "Unu",              rule: "Adună toți de unu." }
+    twos:      { short: "2",        name: "Doi",              rule: "Adună toți de doi." }
+    threes:    { short: "3",        name: "Trei",             rule: "Adună toți de trei." }
+    fours:     { short: "4",        name: "Patru",            rule: "Adună toți de patru." }
+    fives:     { short: "5",        name: "Cinci",            rule: "Adună toți de cinci." }
+    sixes:     { short: "6",        name: "Șase",             rule: "Adună toți de șase." }
     three_kind: { short: "3 egale", name: "3 de același fel", rule: "Trei zaruri la fel. Se notează totalul celor cinci zaruri." }
     four_kind: { short: "4 egale",  name: "4 de același fel", rule: "Patru zaruri la fel. Se notează totalul celor cinci zaruri." }
     full_house: { short: "Full H.", name: "Full house",       rule: "Trei de un număr și două de altul. 25 de puncte." }
-    small_straight: { short: "S. mică", name: "Suită mică",   rule: "Patru numere consecutive. 30 de puncte." }
-    large_straight: { short: "S. mare", name: "Suită mare",   rule: "Cinci numere consecutive. 40 de puncte." }
+    small_straight: { short: "Chintă m.", name: "Chintă mică",   rule: "Patru numere consecutive. 30 de puncte." }
+    large_straight: { short: "Chintă M.", name: "Chintă mare",   rule: "Cinci numere consecutive. 40 de puncte." }
     chance:    { short: "Șansă",    name: "Șansă",            rule: "Orice merge. Se notează totalul celor cinci zaruri." }
     yatzy:     { short: "Yatzy",    name: "Yatzy",            rule: "Toate cele cinci zaruri cu același număr. 50 de puncte." }
     red:       { short: "Roșu",     name: "Roșu",             rule: "Adună zarurile roșii." }
@@ -90,7 +90,7 @@ modes:
   title: "Yatzy clasic și un mod nou de joc, plin de culoare"
   classic_name: "Clasic"
   classic_meta: "5 zaruri ivoriu · 13 runde"
-  classic_body: "Jocul de zaruri pe care îl știe toată lumea. Aruncă de cel mult trei ori, păstrează ce-ți place și completează treisprezece căsuțe cu suite, full house-uri și cinci zaruri la fel. Fă 63 pe rândul de sus pentru un bonus de 35 de puncte."
+  classic_body: "Jocul de zaruri pe care îl știe toată lumea. Aruncă de cel mult trei ori, păstrează ce-ți place și completează treisprezece căsuțe cu chinte, full house-uri și cinci zaruri la fel. Fă 63 pe rândul de sus pentru un bonus de 35 de puncte."
   rainbow_name: "Curcubeu"
   rainbow_meta: "3 culori · 18 runde"
   rainbow_body: "La fiecare aruncare, fiecare zar cade și roșu, verde sau albastru, la întâmplare. Asta adaugă un al treilea rând în foaia de scor și un al doilea obiectiv la fiecare tură: numerele, culorile sau amândouă."
@@ -173,7 +173,7 @@ faq:
     - q: "Ce deblochează jocul complet?"
       a: "Jocuri nelimitate și până la patru jucători, cât timp ai aplicația. Este o singură achiziție în aplicație, nu un abonament, iar actualizările viitoare sunt incluse. App Store îți arată prețul în moneda ta."
     - q: "Cum se joacă Yatzy?"
-      a: "La fiecare tură arunci cinci zaruri de cel mult trei ori și păstrezi între aruncări pe care le vrei. Apoi notezi zarurile într-o căsuță goală din foaia de scor, de exemplu full house, suită sau Yatzy (cinci zaruri la fel). După ce toate căsuțele sunt completate, câștigă totalul cel mai mare."
+      a: "La fiecare tură arunci cinci zaruri de cel mult trei ori și păstrezi între aruncări pe care le vrei. Apoi notezi zarurile într-o căsuță goală din foaia de scor, de exemplu full house, chintă sau Yatzy (cinci zaruri la fel). După ce toate căsuțele sunt completate, câștigă totalul cel mai mare."
     - q: "Care este diferența dintre Yatzy clasic și Curcubeu?"
       a: "Clasic este jocul cunoscut, de 13 runde, cu cinci zaruri ivoriu. În Curcubeu, fiecare zar cade și roșu, verde sau albastru, iar cinci căsuțe în plus punctează culorile: Roșu, Verde, Albastru, Full house colorat și Yatzy colorat. Un joc durează 18 runde."
     - q: "L-am cumpărat pe alt iPhone. Trebuie să plătesc din nou?"

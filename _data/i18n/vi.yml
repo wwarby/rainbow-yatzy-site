@@ -38,10 +38,10 @@ demo:
   eyebrow: Thử một lượt
   title: Tung ngay tại đây
   intro: "Đây là một ván Rainbow Yatzy thật, chơi ngay trên trang này. Tung tối đa ba lần, chạm vào những viên xúc xắc bạn muốn giữ, rồi chọn một ô trên bảng điểm. Mỗi ô đều cho thấy số điểm bạn sẽ được với các viên xúc xắc hiện tại."
-  felt_hint: Chạm Tung để gieo xúc xắc
+  felt_hint: Chạm Gieo để tung xúc xắc
   keep_hint: Chạm vào xúc xắc để giữ lại
   kept: Đã giữ
-  roll: Tung
+  roll: Gieo
   roll_again: Tung lại
   rolls_left_3: Còn 3 lượt tung
   rolls_left_2: Còn 2 lượt tung
@@ -116,7 +116,7 @@ features:
       body: "Xúc xắc được tung ra, nảy vào thành bàn, va vào nhau rồi dừng lại. Mặt nào ngửa lên trên là mặt bạn được tính điểm."
     - icon: flick
       title: Vuốt để tung
-      body: "Vuốt lên trên mặt bàn để tung, hoặc chạm Tung. Chạm vào một viên để giữ nó trên giá, chạm lần nữa để trả nó về."
+      body: "Vuốt lên trên mặt bàn để tung, hoặc chạm Gieo. Chạm vào một viên để giữ nó trên giá, chạm lần nữa để trả nó về."
     - icon: sound
       title: Âm thanh chạm đến cảm giác
       body: "Mỗi tiếng lách cách, mỗi tiếng rơi trên nỉ đều được tạo ra theo đúng thứ mà từng viên xúc xắc va vào và lực va mạnh hay nhẹ, kèm phản hồi rung tương ứng. Không có đoạn âm thanh thu sẵn lặp đi lặp lại."

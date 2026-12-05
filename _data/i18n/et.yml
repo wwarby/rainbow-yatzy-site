@@ -38,10 +38,10 @@ demo:
   eyebrow: Proovi üht käiku
   title: Viska kohe siin
   intro: "See on päris Rainbow Yatzy mäng, mida mängid otse sellel lehel. Viska kuni kolm korda, puuduta täringuid, mida tahad hoida, ja vali siis punktilehelt lahter. Igas lahtris on näha, mitu punkti su täringud annaksid."
-  felt_hint: Puuduta Viska, et täringud veerema panna
+  felt_hint: Puuduta Veereta, et täringud veerema panna
   keep_hint: Puuduta täringuid, et neid hoida
   kept: Hoitud
-  roll: Viska
+  roll: Veereta
   roll_again: Viska uuesti
   rolls_left_3: 3 viset jäänud
   rolls_left_2: 2 viset jäänud
@@ -116,7 +116,7 @@ features:
       body: "Täringud lendavad, põrkavad äärtelt, kolksatavad üksteise vastu ja jäävad paigale. Pealmine tahk on see, mille eest punkte saad."
     - icon: flick
       title: Viska libistades
-      body: "Libista laual üles, et visata, või puuduta Viska. Puuduta täringut, et panna see hoidikusse, ja puuduta uuesti, et see tagasi panna."
+      body: "Libista laual üles, et visata, või puuduta Veereta. Puuduta täringut, et panna see hoidikusse, ja puuduta uuesti, et see tagasi panna."
     - icon: sound
       title: Heli, mida tunned
       body: "Iga klõbin ja pehme mütsatus kalevil vastab sellele, mida täring tabas ja kui kõvasti, ning sobiv vibratsioon käib kaasas. Salvestatud korduvaid helisid ei ole."

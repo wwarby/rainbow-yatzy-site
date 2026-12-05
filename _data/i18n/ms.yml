@@ -177,7 +177,7 @@ faq:
     - q: Apakah beza antara Yatzy klasik dan Pelangi?
       a: "Klasik ialah permainan 13 pusingan yang biasa dengan lima dadu gading. Dalam Pelangi, setiap dadu juga jatuh berwarna merah, hijau atau biru, dan lima petak tambahan mengira skor warna: Merah, Hijau, Biru, Color Full House dan Color Yatzy. Satu permainan berlangsung selama 18 pusingan."
     - q: Saya sudah membelinya pada iPhone lain. Perlukah saya bayar lagi?
-      a: "Tidak. Buka {app} semasa log masuk dengan Akaun Apple yang sama dan ketik Pulihkan Pembelian. Akses penuh anda akan kembali serta-merta."
+      a: "Tidak. Buka {app} semasa log masuk dengan Akaun Apple yang sama dan ketik Pulihkan pembelian. Akses penuh anda akan kembali serta-merta."
     - q: Bagaimanakah dadu pelangi berfungsi?
       a: "Dalam mod Pelangi, setiap dadu jatuh berwarna merah, hijau atau biru secara rawak pada setiap balingan, dengan peluang yang sama bagi setiap warna. Warna tiada kaitan dengan nombor, jadi 6 merah sama mungkin dengan 6 biru."
     - q: Bolehkah saya bermain menentang komputer?
@@ -249,7 +249,7 @@ support:
   contact_cta: E-mel sokongan
   contact_pending: "Alamat e-mel sokongan akan ditambah di sini sebelum pelancaran."
   restore_title: Memulihkan pembelian anda
-  restore_body: "Pada iPhone baharu atau yang telah ditetapkan semula, buka {app}, buka menu dan ketik Pulihkan Pembelian. Pastikan anda telah log masuk dengan Akaun Apple yang digunakan untuk membelinya."
+  restore_body: "Pada iPhone baharu atau yang telah ditetapkan semula, buka {app}, buka menu dan ketik Pulihkan pembelian. Pastikan anda telah log masuk dengan Akaun Apple yang digunakan untuk membelinya."
   rules_title: Peraturan
   rules_body: "Pada setiap giliran, baling sehingga tiga kali. Antara balingan, simpan mana-mana dadu yang anda mahu dan baling selebihnya. Kemudian catat dadu anda dalam satu petak kosong, walaupun skornya sifar. Apabila semua petak penuh, jumlah tertinggi menang. Dapatkan 63 atau lebih di baris atas untuk bonus 35 mata, dan setiap Yatzy tambahan selepas Yatzy pertama anda yang bernilai 50 memberi 100 mata lagi."
   rules_rainbow: "Mod Pelangi menambah Merah, Hijau, Biru, Color Full House dan Color Yatzy. Dalam aplikasi, tekan lama mana-mana petak untuk melihat peraturannya."

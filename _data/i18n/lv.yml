@@ -64,7 +64,7 @@ demo:
   colour_blue: zils
   score_label: "{name}: dotu {score}"
   scored_label: "{name}: ierakstīts {score}"
-  bonus_yatzy: "Jahtzes bonuss +100"
+  bonus_yatzy: "Yatzy bonuss +100"
   categories:
     ones:      { short: "Vien.",    name: "Vieninieki",   rule: "Saskaitiet visus vieniniekus." }
     twos:      { short: "Div.",     name: "Divnieki",     rule: "Saskaitiet visus divniekus." }
@@ -78,12 +78,12 @@ demo:
     small_straight: { short: "Mazā v.", name: "Mazā virkne", rule: "Četri skaitļi pēc kārtas. 30 punkti." }
     large_straight: { short: "Lielā v.", name: "Lielā virkne", rule: "Pieci skaitļi pēc kārtas. 40 punkti." }
     chance:    { short: "Iespēja",  name: "Iespēja",      rule: "Der jebkas. Visu piecu kauliņu summa." }
-    yatzy:     { short: "Jahtze",   name: "Jahtze",       rule: "Visi pieci kauliņi ar vienu skaitli. 50 punkti." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",        rule: "Visi pieci kauliņi ar vienu skaitli. 50 punkti." }
     red:       { short: "Sarkans",  name: "Sarkans",      rule: "Saskaitiet sarkanos kauliņus." }
     green:     { short: "Zaļš",     name: "Zaļš",         rule: "Saskaitiet zaļos kauliņus." }
     blue:      { short: "Zils",     name: "Zils",         rule: "Saskaitiet zilos kauliņus." }
     colour_full: { short: "K. māja", name: "Krāsu pilna māja", rule: "Trīs kauliņi vienā krāsā un divi citā. 15 punkti." }
-    flush:     { short: "K.jahtze", name: "Krāsu jahtze",    rule: "Visi pieci kauliņi vienā krāsā. 35 punkti." }
+    flush:     { short: "K.Yatzy",  name: "Krāsu Yatzy",     rule: "Visi pieci kauliņi vienā krāsā. 35 punkti." }
 
 modes:
   eyebrow: Divi spēles veidi
@@ -103,7 +103,7 @@ rainbow:
   colours_body: "Saskaitiet vienas krāsas kauliņus. Trīs zaļi kauliņi ar 6, 5 un 4 lauciņā Zaļš dod 15 punktus."
   colour_full_title: Krāsu pilna māja
   colour_full_body: "Trīs kauliņi vienā krāsā un divi citā. Vērtība – 15 punkti."
-  flush_title: Krāsu jahtze
+  flush_title: Krāsu Yatzy
   flush_body: "Visi pieci kauliņi vienā krāsā. Vērtība – 35 punkti, un sākas svinības."
   odds_note: "Katrs kauliņš ar vienādu varbūtību ir sarkans, zaļš vai zils neatkarīgi no tā, kādu skaitli tas rāda."
 
@@ -173,9 +173,9 @@ faq:
     - q: Ko atbloķē pilnā spēle?
       a: "Neierobežoti daudz spēļu un līdz četriem spēlētājiem – tik ilgi, kamēr jums ir lietotne. Tas ir viens pirkums lietotnē, nevis abonements, un turpmākie atjauninājumi ir iekļauti. App Store parāda cenu jūsu valūtā."
     - q: Kā spēlēt Yatzy?
-      a: "Katrā gājienā metat piecus kauliņus līdz trim reizēm un starp metieniem varat paturēt jebkurus kauliņus. Tad ierakstāt punktus vienā tukšā punktu tabulas lauciņā, piemēram, pilnajā mājā, virknē vai jahtzē (pieci vienādi). Kad visi lauciņi ir aizpildīti, uzvar lielākā summa."
+      a: "Katrā gājienā metat piecus kauliņus līdz trim reizēm un starp metieniem varat paturēt jebkurus kauliņus. Tad ierakstāt punktus vienā tukšā punktu tabulas lauciņā, piemēram, pilnajā mājā, virknē vai Yatzy (pieci vienādi). Kad visi lauciņi ir aizpildīti, uzvar lielākā summa."
     - q: Kāda ir atšķirība starp klasisko Yatzy un Varavīksni?
-      a: "Klasiskais režīms ir pazīstamā 13 kārtu spēle ar pieciem ziloņkaula krāsas kauliņiem. Varavīksnē katrs kauliņš turklāt nokrīt sarkans, zaļš vai zils, un pieci papildu lauciņi dod punktus par krāsām: Sarkans, Zaļš, Zils, Krāsu pilna māja un Krāsu jahtze. Spēle ilgst 18 kārtas."
+      a: "Klasiskais režīms ir pazīstamā 13 kārtu spēle ar pieciem ziloņkaula krāsas kauliņiem. Varavīksnē katrs kauliņš turklāt nokrīt sarkans, zaļš vai zils, un pieci papildu lauciņi dod punktus par krāsām: Sarkans, Zaļš, Zils, Krāsu pilna māja un Krāsu Yatzy. Spēle ilgst 18 kārtas."
     - q: Nopirku spēli citā iPhone. Vai jāmaksā vēlreiz?
       a: "Nē. Atveriet {app}, esot pierakstījušies ar to pašu Apple kontu, un pieskarieties Atjaunot pirkumu. Pilnā spēle uzreiz būs atkal atbloķēta."
     - q: Kā darbojas varavīksnes kauliņi?
@@ -193,7 +193,7 @@ faq:
 
 cta:
   title: Pievelciet krēslu
-  body: "Jūsu galds ir gatavs. Lejupielādējiet {app} savā iPhone bez maksas un pārbaudiet, cik ātri izmetīsiet savu pirmo krāsu jahtzi."
+  body: "Jūsu galds ir gatavs. Lejupielādējiet {app} savā iPhone bez maksas un pārbaudiet, cik ātri izmetīsiet savu pirmo krāsu Yatzy."
 
 footer:
   privacy: Privātums
@@ -251,8 +251,8 @@ support:
   restore_title: Pirkuma atjaunošana
   restore_body: "Jaunā vai atiestatītā iPhone atveriet {app}, atveriet izvēlni un pieskarieties Atjaunot pirkumu. Pārliecinieties, ka esat pierakstījušies ar to Apple kontu, ar kuru veicāt pirkumu."
   rules_title: Noteikumi
-  rules_body: "Katrā gājienā metiet līdz trim reizēm. Starp metieniem paturiet jebkurus kauliņus un pārējos metiet vēlreiz. Pēc tam ierakstiet kauliņu punktus vienā tukšā lauciņā, pat ja tas nozīmē nulli. Kad visi lauciņi ir aizpildīti, uzvar lielākā summa. Savāciet augšējā daļā 63 vai vairāk punktu, lai saņemtu 35 punktu bonusu, un katra papildu jahtze pēc pirmās 50 punktu jahtzes dod vēl 100 punktu."
-  rules_rainbow: "Varavīksnes režīms pievieno lauciņus Sarkans, Zaļš, Zils, Krāsu pilna māja un Krāsu jahtze. Lietotnē turiet nospiestu jebkuru lauciņu, lai redzētu tā noteikumu."
+  rules_body: "Katrā gājienā metiet līdz trim reizēm. Starp metieniem paturiet jebkurus kauliņus un pārējos metiet vēlreiz. Pēc tam ierakstiet kauliņu punktus vienā tukšā lauciņā, pat ja tas nozīmē nulli. Kad visi lauciņi ir aizpildīti, uzvar lielākā summa. Savāciet augšējā daļā 63 vai vairāk punktu, lai saņemtu 35 punktu bonusu, un katrs papildu Yatzy pēc pirmā 50 punktu Yatzy dod vēl 100 punktu."
+  rules_rainbow: "Varavīksnes režīms pievieno lauciņus Sarkans, Zaļš, Zils, Krāsu pilna māja un Krāsu Yatzy. Lietotnē turiet nospiestu jebkuru lauciņu, lai redzētu tā noteikumu."
   back: "Atpakaļ uz {app}"
 
 notfound:

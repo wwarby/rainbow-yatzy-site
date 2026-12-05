@@ -38,10 +38,10 @@ demo:
   eyebrow: "Probeer een beurt"
   title: "Gooi hier meteen"
   intro: "Dit is een echt potje Rainbow Yatzy, gewoon op deze pagina. Gooi tot drie keer, tik op de dobbelstenen die je wilt houden en kies dan een vak op de scorekaart. Elk vak laat zien hoeveel je dobbelstenen daar zouden opleveren."
-  felt_hint: "Tik op Gooi om de dobbelstenen te werpen"
+  felt_hint: "Tik op Gooien om de dobbelstenen te werpen"
   keep_hint: "Tik op dobbelstenen om ze te houden"
   kept: "Vastgehouden"
-  roll: "Gooi"
+  roll: "Gooien"
   roll_again: "Opnieuw gooien"
   rolls_left_3: "Nog 3 worpen"
   rolls_left_2: "Nog 2 worpen"
@@ -116,7 +116,7 @@ features:
       body: "De stenen worden geworpen, stuiteren tegen de rand, botsen tegen elkaar en komen tot stilstand. De kant die bovenop ligt, is wat je scoort."
     - icon: flick
       title: "Veeg om te gooien"
-      body: "Veeg omhoog over de tafel om te gooien, of tik op Gooi. Tik op een dobbelsteen om hem in het rek te zetten, en tik nog eens om hem terug te leggen."
+      body: "Veeg omhoog over de tafel om te gooien, of tik op Gooien. Tik op een dobbelsteen om hem in het rek te zetten, en tik nog eens om hem terug te leggen."
     - icon: sound
       title: "Geluid dat je voelt"
       body: "Elke klik en elke doffe tik op het vilt past precies bij wat een steen raakt en hoe hard, met haptische feedback die erbij past. Er worden geen opgenomen loops afgespeeld."
