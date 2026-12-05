@@ -1,0 +1,261 @@
+# Català. Mirrors en.yml key for key.
+
+meta:
+  locale: ca_ES
+  title: "{app}: joc de daus Yatzy gratis per a iPhone"
+  description: "El Yatzy a l’iPhone amb daus 3D reals. Clàssic o Rainbow, amb daus vermells, verds i blaus. Contra l’ordinador o amics. Gratis, sense connexió ni anuncis."
+  og_title: "{app} · Cinc daus. Tres colors. Una tirada perfecta."
+  og_description: "El clàssic joc de daus Yatzy sobre una luxosa taula de joc, amb un toc de color. Gratis a l’iPhone, sense anuncis, i una sola compra ho desbloqueja tot."
+  og_image_alt: "Daus vermells, verds i blaus sobre una taula de joc de noguera i feltre, al costat d’una llibreta de punts de pell"
+
+nav:
+  skip: "Salta al contingut"
+  home: "Inici de {app}"
+  sections: "Seccions"
+  play: "Com es juga"
+  rainbow: "Mode Rainbow"
+  features: "Detalls"
+  pricing: "Preu"
+  faq: "Preguntes"
+  get: "Descarrega"
+  menu: "Menú"
+  close: "Tanca"
+
+store:
+  badge_alt: "Descarrega-la a l’App Store"
+  platform: "Per a iPhone"
+  language: "Idioma"
+
+hero:
+  eyebrow: "El joc de daus Yatzy, més bonic que mai"
+  tagline: "Cinc daus. Tres colors. Una tirada perfecta."
+  lede: "El Yatzy per a iPhone, sobre una luxosa taula de joc. Uns daus lacats i brillants rodolen per la noguera i el feltre, i les teves puntuacions s’escriuen amb lletres d’or en una llibreta de pell. Juga al Yatzy clàssic o passa al mode <em>Rainbow</em>, on cada dau també surt vermell, verd o blau."
+  free_note: "Gratis · Una sola compra ho desbloqueja tot"
+  screenshot_alt: "Una partida en curs: la llibreta de punts a dalt, els daus sobre el feltre al mig i dos daus guardats al suport"
+  scroll: "Prova una tirada"
+
+demo:
+  eyebrow: "Prova una tirada"
+  title: "Tira aquí mateix"
+  intro: "Això és una partida real de Rainbow Yatzy, que pots jugar en aquesta mateixa pàgina. Tira fins a tres vegades, toca els daus que vulguis guardar i després tria una casella del full de punts. Cada casella mostra quants punts et donarien els daus."
+  felt_hint: "Toca Tira per llançar els daus"
+  keep_hint: "Toca els daus per guardar-los"
+  kept: "Guardat"
+  roll: "Tira"
+  roll_again: "Torna a tirar"
+  rolls_left_3: "Queden 3 tirades"
+  rolls_left_2: "Queden 2 tirades"
+  rolls_left_1: "Queda 1 tirada"
+  rolls_left_0: "No queden tirades"
+  pick_box: "Ara tria una casella per anotar"
+  score_in: "Anota a"
+  round: "Ronda"
+  of: "de"
+  upper_bonus: "Bonificació superior"
+  total: "Total"
+  new_game: "Partida nova"
+  game_over_title: "Partida acabada"
+  game_over_body: "Has fet {score} punts. L’aplicació guarda les teves millors partides, et fa jugar contra l’ordinador i permet que fins a quatre persones juguin per torns."
+  turn_cta: "T’agrada? El joc complet té daus 3D reals, so, un rival controlat per l’ordinador i partides per torns de fins a quatre jugadors."
+  dice_label: "Dau {n}: {value}, {colour}"
+  kept_label: "guardat"
+  colour_red: "vermell"
+  colour_green: "verd"
+  colour_blue: "blau"
+  score_label: "{name}: {score} punts"
+  scored_label: "{name}: anotat {score}"
+  bonus_yatzy: "Bonificació Yatzy +100"
+  categories:
+    ones:      { short: "1",        name: "Uns",              rule: "Suma tots els uns." }
+    twos:      { short: "2",        name: "Dosos",            rule: "Suma tots els dosos." }
+    threes:    { short: "3",        name: "Tresos",           rule: "Suma tots els tresos." }
+    fours:     { short: "4",        name: "Quatres",          rule: "Suma tots els quatres." }
+    fives:     { short: "5",        name: "Cincs",            rule: "Suma tots els cincs." }
+    sixes:     { short: "6",        name: "Sisos",            rule: "Suma tots els sisos." }
+    three_kind: { short: "3 iguals", name: "3 del mateix tipus", rule: "Tres daus iguals. Suma els cinc daus." }
+    four_kind: { short: "4 iguals",  name: "4 del mateix tipus", rule: "Quatre daus iguals. Suma els cinc daus." }
+    full_house: { short: "Full H.", name: "Full house",       rule: "Tres d’un número i dos d’un altre. 25 punts." }
+    small_straight: { short: "Esc. p.", name: "Escala petita", rule: "Quatre números seguits. 30 punts." }
+    large_straight: { short: "Esc. g.", name: "Escala gran",   rule: "Cinc números seguits. 40 punts." }
+    chance:    { short: "Atzar",    name: "Atzar",            rule: "S’hi val tot. Suma els cinc daus." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",            rule: "Els cinc daus amb el mateix número. 50 punts." }
+    red:       { short: "Vermell",  name: "Vermell",          rule: "Suma els daus vermells." }
+    green:     { short: "Verd",     name: "Verd",             rule: "Suma els daus verds." }
+    blue:      { short: "Blau",     name: "Blau",             rule: "Suma els daus blaus." }
+    colour_full: { short: "Full C.", name: "Full house de colors", rule: "Tres daus d’un color i dos d’un altre. 15 punts." }
+    flush:     { short: "Yat. C.",  name: "Yatzy de colors",  rule: "Els cinc daus del mateix color. 35 punts." }
+
+modes:
+  eyebrow: "Dues maneres de jugar"
+  title: "El Yatzy clàssic i una nova manera de jugar plena de color"
+  classic_name: "Clàssic"
+  classic_meta: "5 daus color ivori · 13 rondes"
+  classic_body: "El joc de daus que tothom coneix. Tira fins a tres vegades, guarda el que t’interessi i omple tretze caselles amb escales, full houses i cinc daus iguals. Fes 63 a la fila de dalt i guanya una bonificació de 35 punts."
+  rainbow_name: "Rainbow"
+  rainbow_meta: "3 colors · 18 rondes"
+  rainbow_body: "A cada tirada, cada dau també surt vermell, verd o blau a l’atzar. Això afegeix una tercera fila al full de punts i un segon objectiu a cada torn: els números, els colors o totes dues coses."
+
+rainbow:
+  eyebrow: "Mode Rainbow"
+  title: "Tota una fila nova per omplir"
+  intro: "El mode Rainbow conserva totes les caselles del Yatzy clàssic i n’hi afegeix cinc més. Una tirada que no serveix per als números pot ser perfecta per als colors, així que sempre hi ha alguna cosa per la qual val la pena jugar."
+  colours_title: "Vermell, verd i blau"
+  colours_body: "Suma els daus d’un mateix color. Tres verds amb un 6, un 5 i un 4 sumen 15 a Verd."
+  colour_full_title: "Full house de colors"
+  colour_full_body: "Tres daus d’un color i dos d’un altre. Val 15 punts."
+  flush_title: "Yatzy de colors"
+  flush_body: "Els cinc daus del mateix color. Val 35 punts i desferma una celebració."
+  odds_note: "Cada dau té la mateixa probabilitat de ser vermell, verd o blau, sigui quin sigui el número que mostri."
+
+features:
+  eyebrow: "Als detalls"
+  title: "Fet com una autèntica taula de joc"
+  items:
+    - icon: physics
+      title: "Daus reals, física real"
+      body: "Els daus surten llançats, reboten a les vores, xoquen entre ells i s’aturen. La cara que queda a dalt és la que puntues."
+    - icon: flick
+      title: "Llisca per tirar"
+      body: "Llisca amunt sobre la taula per tirar, o toca Tira. Toca un dau per guardar-lo al suport, i torna’l a tocar per tornar-lo a la partida."
+    - icon: sound
+      title: "Un so que se sent a la pell"
+      body: "Cada cop sec i cada impacte sord sobre el feltre s’ajusta al que ha tocat cada dau i a la força del xoc, amb una resposta hàptica a joc. No hi ha cap so enregistrat en bucle."
+    - icon: scorebook
+      title: "Una llibreta que pensa per endavant"
+      body: "Cada casella lliure mostra en daurat quants punts et donarien ara mateix els daus. Tria una casella i torna-la a tocar per confirmar. Mantén premuda qualsevol casella per veure’n la regla."
+    - icon: opponent
+      title: "Un rival d’allò més espavilat"
+      body: "L’ordinador calcula les probabilitats a cada tirada i per a cada casella, i el pots veure guardar daus i triar puntuacions mentre juga. És un rival a l’altura."
+    - icon: friends
+      title: "Passa el mòbil"
+      body: "Fins a quatre jugadors en un sol mòbil, amb la combinació que vulguis de persones i ordinador. {app} recorda els vostres noms i porta el compte de les victòries."
+    - icon: offline
+      title: "Juga a qualsevol lloc"
+      body: "No cal cap compte, ni iniciar sessió, ni connexió. La partida es desa a mesura que jugues, així que la pots reprendre més tard."
+    - icon: languages
+      title: "Parla la teva llengua"
+      body: "Cada paraula del joc està traduïda a 60 idiomes, perquè tothom al voltant de la taula pugui jugar en el seu."
+
+pricing:
+  eyebrow: "Preu"
+  title: "Gratis per jugar. Desbloqueja’l una vegada i és teu per sempre."
+  intro: "Prova gratis totes les parts del joc. Si t’enganxa, desbloqueja’l amb una sola compra i serà teu, a tots els teus dispositius, per sempre."
+  free_name: "Gratis"
+  free_price: "Gratis"
+  free_caption: "Per provar-lo"
+  free_items:
+    - "Modes Clàssic i Rainbow"
+    - "Fins a {free_players} jugadors, contra l’ordinador o un amic"
+    - "{free_games} partides al dia"
+    - "Totes les funcions, sons i celebracions"
+  full_name: "Joc complet"
+  full_price: "Paga una vegada"
+  full_caption: "Una sola compra dins l’app. Teu per sempre."
+  full_items:
+    - "Tot el que inclou la versió gratuïta"
+    - "Fins a 4 jugadors, persones o ordinador"
+    - "Partides il·limitades, cada dia"
+    - "Totes les actualitzacions futures incloses"
+  full_cta: "Desbloqueja’l a l’app"
+  promise_title: "El nostre compromís"
+  promise_items:
+    - "Sense anuncis. Ni ara ni mai."
+    - "Sense subscripcions ni plans anuals."
+    - "Sense monedes, gemmes, energia ni caixes de botí."
+  price_note: "L’App Store et mostra el preu en la teva moneda abans de comprar."
+
+faq:
+  eyebrow: "Preguntes"
+  title: "Bo de saber"
+  items:
+    - q: "És gratis de veritat?"
+      a: "Sí. La versió gratuïta té tots dos modes de joc i totes les funcions. Està limitada a {free_players} jugadors i {free_games} partides al dia. Cap de les dues versions té anuncis."
+    - q: "Què desbloqueja el joc complet?"
+      a: "Partides il·limitades i fins a quatre jugadors, mentre tinguis l’app. És una sola compra dins l’app, no una subscripció, i les actualitzacions futures hi estan incloses. L’App Store et mostra el preu en la teva moneda."
+    - q: "Com es juga al Yatzy?"
+      a: "A cada torn tires cinc daus fins a tres vegades i guardes els que vulguis entre tirades. Després anotes els daus en una casella buida del full de punts, com ara un full house, una escala o un Yatzy (cinc daus iguals). Quan totes les caselles són plenes, guanya el total més alt."
+    - q: "Quina diferència hi ha entre el Yatzy clàssic i el mode Rainbow?"
+      a: "El Clàssic és el joc de sempre, de 13 rondes amb cinc daus de color ivori. Al Rainbow, cada dau també surt vermell, verd o blau, i cinc caselles més puntuen els colors: Vermell, Verd, Blau, Full house de colors i Yatzy de colors. Una partida dura 18 rondes."
+    - q: "El vaig comprar en un altre iPhone. He de tornar a pagar?"
+      a: "No. Obre {app} amb la sessió iniciada amb el mateix compte d’Apple i toca Restaura la compra. El desbloqueig torna a l’instant."
+    - q: "Com funcionen els daus de colors del mode Rainbow?"
+      a: "Al mode Rainbow, cada dau surt vermell, verd o blau a l’atzar a cada tirada, amb la mateixa probabilitat per a cada color. El color no té res a veure amb el número, així que un 6 vermell és tan probable com un 6 blau."
+    - q: "Puc jugar contra l’ordinador?"
+      a: "Sí. Cada lloc pot ser una persona o l’ordinador, així que pots jugar sol contra l’ordinador, amb amics o totes dues coses alhora. L’ordinador tria la jugada amb la millor puntuació esperada."
+    - q: "Puc jugar sense connexió?"
+      a: "Sí. {app} funciona del tot sense connexió i no necessites cap compte."
+    - q: "En quins dispositius funciona?"
+      a: "A l’iPhone amb iOS 18 o posterior. No hi ha versió per a Android."
+    - q: "Quines dades recolliu?"
+      a: "Molt poques, i res que t’identifiqui: informes d’errors anònims per poder corregir-los, i recomptes anònims de coses com les partides jugades per millorar el joc. No hi ha anuncis ni seguiment."
+      link: privacy
+      link_text: "Llegeix la política de privadesa"
+
+cta:
+  title: "Agafa una cadira"
+  body: "La teva taula t’espera. Descarrega {app} gratis a l’iPhone i descobreix quant trigues a treure el teu primer Yatzy de colors."
+
+footer:
+  privacy: "Privadesa"
+  support: "Assistència"
+  more_by: "Més de {developer}"
+  language: "Idioma"
+  copyright: "© {year} {developer}. Tots els drets reservats."
+  trademark: "Apple, el logotip d’Apple i iPhone són marques comercials d’Apple Inc., registrades als Estats Units i en altres països. App Store és una marca de servei d’Apple Inc."
+
+privacy:
+  title: "Política de privadesa"
+  meta_description: "Com tracta {app} les teves dades: sense compte, sense anuncis, sense seguiment, informes d’errors anònims i recomptes d’ús anònims."
+  updated: "Última actualització: {date}"
+  body: |
+    <p><strong>En resum:</strong> {app} no té comptes, ni anuncis, ni seguiment. Les teves partides es queden al teu dispositiu. L’app envia informes d’errors anònims perquè puguem solucionar problemes, i recomptes d’ús anònims perquè puguem millorar el joc. Cap de les dues coses et pot identificar.</p>
+
+    <h2>Qui som</h2>
+    <p>{app} és obra de {developer}, un desenvolupador independent del Regne Unit, que és el responsable del tractament de les poques dades que es descriuen aquí.</p>
+
+    <h2>Què es queda al teu dispositiu</h2>
+    <p>Les partides en curs, els noms dels jugadors, les puntuacions, el recompte de victòries i la configuració es desen només al teu iPhone. Nosaltres no els veiem mai.</p>
+
+    <h2>Informes d’errors i de bloquejos</h2>
+    <p>Si {app} es bloqueja o troba un error, envia un informe al nostre servei de supervisió d’errors, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Un informe només conté detalls tècnics: què ha fallat al codi, la versió de l’app, el model d’iPhone, la versió d’iOS i l’idioma. No inclou el teu nom, els noms dels jugadors, el teu compte d’Apple, la teva ubicació ni cap identificador publicitari. Fem servir aquests informes només per trobar i corregir errors, i es conserven un màxim de 90 dies.</p>
+
+    <h2>Estadístiques d’ús</h2>
+    <p>Per saber quines parts del joc agraden més, {app} compta esdeveniments anònims, com ara l’inici o el final d’una partida, el mode de joc i el nombre de jugadors. Fem servir <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Alemanya), un servei d’analítica centrat en la privadesa i dissenyat perquè no pugui identificar ningú. En lloc d’un identificador del dispositiu o de l’usuari, rep un valor aleatori que se sala i es converteix en un hash al teu iPhone, de manera que no es pot relacionar amb tu, i no desa adreces IP. Els recomptes no s’utilitzen per a publicitat, no es combinen amb altres dades i no es comparteixen amb ningú més.</p>
+
+    <h2>Compres</h2>
+    <p>El desbloqueig del joc complet el gestiona íntegrament Apple a través de l’App Store. Nosaltres no veiem mai les teves dades de pagament. Apple només comunica a l’app si s’ha comprat el desbloqueig.</p>
+
+    <h2>El que no fem mai</h2>
+    <p>No mostrem anuncis, no venem dades, no fem servir identificadors publicitaris, no et fem seguiment a través d’altres apps o llocs web i no et demanem accés als contactes, les fotos, la ubicació, la càmera ni el micròfon.</p>
+
+    <h2>Infants</h2>
+    <p>{app} és apte per a totes les edats i no recull informació personal de ningú, infants inclosos.</p>
+
+    <h2>Aquest lloc web</h2>
+    <p>Aquest lloc no instal·la galetes ni fa servir cap sistema de seguiment. Està allotjat a GitHub Pages, que conserva registres estàndard del servidor, com ara adreces IP, per motius de seguretat. Consulta la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaració de privadesa de GitHub</a>.</p>
+
+    <h2>Els teus drets</h2>
+    <p>Com que no tenim res que t’identifiqui, normalment no hi ha res que puguem mostrar-te, corregir o suprimir. Si tens qualsevol pregunta sobre les teves dades, contacta’ns a través de les dades de la nostra <a href="{support_url}">pàgina d’assistència</a>. Si ets al Regne Unit o a la UE, també pots presentar una reclamació a la teva autoritat de protecció de dades.</p>
+
+    <h2>Canvis</h2>
+    <p>Si aquesta política canvia, l’actualitzarem aquí i canviarem la data de la part superior.</p>
+
+support:
+  title: "Assistència"
+  meta_description: "Ajuda amb {app}: com es juga al Yatzy i al mode Rainbow, com restaurar la compra i com contactar amb nosaltres."
+  intro: "Alguna cosa no funciona o tens un dubte sobre les regles? La majoria de respostes són aquí sota. Si no hi trobes la teva, escriu-nos i et respondrem tan aviat com puguem."
+  contact_title: "Contacta’ns"
+  contact_body: "Envia’ns un correu i digues-nos quin iPhone i quina versió d’iOS fas servir. Una captura de pantalla també ajuda."
+  contact_cta: "Escriu a l’assistència"
+  contact_pending: "Abans del llançament afegirem aquí una adreça de correu d’assistència."
+  restore_title: "Restaurar la compra"
+  restore_body: "En un iPhone nou o restablert, obre {app}, obre el menú i toca Restaura la compra. Assegura’t que has iniciat la sessió amb el compte d’Apple amb què el vas comprar."
+  rules_title: "Les regles"
+  rules_body: "A cada torn, tira fins a tres vegades. Entre tirades, guarda els daus que vulguis i torna a tirar la resta. Després anota els daus en una casella buida, encara que signifiqui fer-hi un zero. Quan totes les caselles són plenes, guanya el total més alt. Fes 63 o més a la fila de dalt per a una bonificació de 35 punts; cada Yatzy extra després del primer, de 50, en val 100 més."
+  rules_rainbow: "El mode Rainbow afegeix Vermell, Verd, Blau, Full house de colors i Yatzy de colors. A l’app, mantén premuda qualsevol casella per veure’n la regla."
+  back: "Torna a {app}"
+
+notfound:
+  title: "Aquí no hi ha res"
+  body: "Aquesta pàgina ha rodolat fora de la taula."
+  back: "Torna a {app}"

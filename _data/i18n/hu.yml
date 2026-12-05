@@ -1,0 +1,261 @@
+# Hungarian. Mirrors en.yml key for key.
+
+meta:
+  locale: hu_HU
+  title: "{app}: ingyenes kockapóker játék iPhone-ra"
+  description: "Játssz Yatzyt, azaz kockapókert iPhone-on valódi 3D kockákkal: klasszikus és Szivárvány mód. Gép vagy barátok ellen. Ingyenes, offline, reklámmentes."
+  og_title: "{app} · Öt kocka. Három szín. Egy tökéletes dobás."
+  og_description: "A klasszikus Yatzy kockajáték egy luxus játékasztalon, színes csavarral. Ingyenes iPhone-ra, reklámok nélkül, és egyetlen fizetéssel minden feloldható."
+  og_image_alt: "Piros, zöld és kék kockák diófa játékasztalon, posztón, egy bőrkötésű pontozókönyv mellett"
+
+nav:
+  skip: Ugrás a tartalomra
+  home: "{app} – kezdőlap"
+  sections: Részek
+  play: Játékmenet
+  rainbow: Szivárvány mód
+  features: Részletek
+  pricing: Árak
+  faq: GYIK
+  get: Letöltés
+  menu: Menü
+  close: Bezárás
+
+store:
+  badge_alt: Letöltés az App Store-ból
+  platform: iPhone-ra
+  language: Nyelv
+
+hero:
+  eyebrow: A Yatzy kockajáték, gyönyörűen
+  tagline: Öt kocka. Három szín. Egy tökéletes dobás.
+  lede: "Yatzy iPhone-ra, egy luxus játékasztalon. Fényes, lakkozott kockák gurulnak végig a diófán és a posztón, a pontjaid pedig arany betűkkel kerülnek egy bőrkötésű pontozókönyvbe. Játssz klasszikus Yatzyt, vagy válts <em>Szivárvány</em> módra, ahol minden kocka pirosan, zölden vagy kéken is landol."
+  free_note: "Ingyen játszható · Egyetlen vásárlás mindent felold"
+  screenshot_alt: "Játék közben: fent a pontozókönyv, középen a kockák a posztón, és két megtartott kocka a tartóban"
+  scroll: Próbáld ki
+
+demo:
+  eyebrow: Próbáld ki
+  title: Dobj itt helyben
+  intro: "Ez egy igazi Rainbow Yatzy játék, közvetlenül ezen az oldalon. Dobj legfeljebb háromszor, koppints azokra a kockákra, amelyeket meg akarsz tartani, majd válassz egy mezőt a pontlapon. Minden mezőben látszik, mennyit érnének a kockáid."
+  felt_hint: Koppints a Dobásra, és gurulnak a kockák
+  keep_hint: Koppints a kockákra a megtartásukhoz
+  kept: Megtartva
+  roll: Dobás
+  roll_again: Újradobás
+  rolls_left_3: 3 dobás maradt
+  rolls_left_2: 2 dobás maradt
+  rolls_left_1: 1 dobás maradt
+  rolls_left_0: Nincs több dobás
+  pick_box: Most válassz egy mezőt a beíráshoz
+  score_in: Beírás ide
+  round: Kör
+  of: "/"
+  upper_bonus: Felső bónusz
+  total: Összesen
+  new_game: Új játék
+  game_over_title: Vége a játéknak
+  game_over_body: "{score} pontot szereztél. Az alkalmazás megőrzi a legjobb játékaidat, gépi ellenfelet állít veled szembe, és akár négyen is játszhattok felváltva."
+  turn_cta: "Tetszik? A teljes játékban valódi 3D kockák, hangok, gépi ellenfél és akár négy játékos egy telefonon várnak rád."
+  dice_label: "{n}. kocka: {value}, {colour}"
+  kept_label: megtartva
+  colour_red: piros
+  colour_green: zöld
+  colour_blue: kék
+  score_label: "{name}: {score} pontot érne"
+  scored_label: "{name}: {score} pont beírva"
+  bonus_yatzy: "Yatzy-bónusz +100"
+  categories:
+    ones:      { short: "1-esek",   name: "Egyesek",      rule: "Add össze az összes egyest." }
+    twos:      { short: "2-esek",   name: "Kettesek",     rule: "Add össze az összes kettest." }
+    threes:    { short: "3-asok",   name: "Hármasok",     rule: "Add össze az összes hármast." }
+    fours:     { short: "4-esek",   name: "Négyesek",     rule: "Add össze az összes négyest." }
+    fives:     { short: "5-ösök",   name: "Ötösök",       rule: "Add össze az összes ötöst." }
+    sixes:     { short: "6-osok",   name: "Hatosok",      rule: "Add össze az összes hatost." }
+    three_kind: { short: "3 egyf.", name: "Három egyforma", rule: "Legalább három egyforma kocka. Mind az öt kocka összege." }
+    four_kind: { short: "4 egyf.",  name: "Négy egyforma", rule: "Legalább négy egyforma kocka. Mind az öt kocka összege." }
+    full_house: { short: "Full",    name: "Full",         rule: "Három az egyik számból és kettő egy másikból. 25 pont." }
+    small_straight: { short: "Kis sor", name: "Kis sor",  rule: "Négy egymást követő szám. 30 pont." }
+    large_straight: { short: "Nagy sor", name: "Nagy sor", rule: "Öt egymást követő szám. 40 pont." }
+    chance:    { short: "Szemét",   name: "Szemét",       rule: "Bármi jó. Mind az öt kocka összege." }
+    yatzy:     { short: "Yatzy",    name: "Kockapóker",   rule: "Mind az öt kocka ugyanazt a számot mutatja. 50 pont." }
+    red:       { short: "Piros",    name: "Piros",        rule: "Add össze a piros kockákat." }
+    green:     { short: "Zöld",     name: "Zöld",         rule: "Add össze a zöld kockákat." }
+    blue:      { short: "Kék",      name: "Kék",          rule: "Add össze a kék kockákat." }
+    colour_full: { short: "Sz.Full", name: "Szín Full House", rule: "Három kocka egy színből és kettő egy másikból. 15 pont." }
+    flush:     { short: "Sz.Yatzy", name: "Szín Yatzy",      rule: "Mind az öt kocka azonos színű. 35 pont." }
+
+modes:
+  eyebrow: Kétféle játék
+  title: Klasszikus Yatzy és egy új, színes játékmód
+  classic_name: Klasszikus
+  classic_meta: 5 fehér kocka · 13 kör
+  classic_body: "A kockajáték, amelyet mindenki ismer. Dobj legfeljebb háromszor, tartsd meg, ami tetszik, és töltsd ki a tizenhárom mezőt sorokkal, fullokkal és öt egyformával. Gyűjts 63 pontot a felső részben, és 35 pont bónuszt kapsz."
+  rainbow_name: Szivárvány
+  rainbow_meta: 3 szín · 18 kör
+  rainbow_body: "Minden kocka minden dobásnál véletlenszerűen pirosan, zölden vagy kéken is landol. Így a pontlapra egy harmadik sor kerül, és minden körben egy második cél is: a számok, a színek vagy mindkettő."
+
+rainbow:
+  eyebrow: Szivárvány mód
+  title: Egy egész új sor, amit kitölthetsz
+  intro: "A Szivárvány mód megtartja a klasszikus Yatzy összes mezőjét, és öt újat ad hozzájuk. Egy dobás, amely a számokhoz haszontalan, a színekhez tökéletes lehet, így mindig van miért hajtani."
+  colours_title: Piros, zöld és kék
+  colours_body: "Add össze az egyik szín kockáit. Három zöld kocka 6-os, 5-ös és 4-es értékkel 15 pontot ér a Zöld mezőben."
+  colour_full_title: Szín Full House
+  colour_full_body: "Három kocka az egyik színből és kettő egy másikból. 15 pontot ér."
+  flush_title: Szín Yatzy
+  flush_body: "Mind az öt kocka azonos színű. 35 pontot ér, és kitör az ünneplés."
+  odds_note: "Minden kocka azonos eséllyel piros, zöld vagy kék, bármilyen számot mutat is."
+
+features:
+  eyebrow: A részletekben
+  title: Olyan, mint egy igazi játékasztal
+  items:
+    - icon: physics
+      title: Valódi kockák, valódi fizika
+      body: "A kockák repülnek, lepattannak a peremről, egymásnak ütköznek, majd megállnak. Az a lap számít, amelyik felül marad."
+    - icon: flick
+      title: Pöccints a dobáshoz
+      body: "Pöccints felfelé az asztalon a dobáshoz, vagy koppints a Dobásra. Koppints egy kockára, hogy a tartóba tedd, és koppints rá újra, hogy visszatedd."
+    - icon: sound
+      title: Hang, amit érezni is lehet
+      body: "Minden koccanás és tompa puffanás a posztón ahhoz igazodik, hogy mit ért a kocka és milyen erővel, és hozzá illő rezgés is társul. Nincsenek előre felvett, ismétlődő hangok."
+    - icon: scorebook
+      title: Előre gondolkodó pontozókönyv
+      body: "Minden szabad mező arannyal mutatja, mennyit érnének most a kockáid. Válassz egy mezőt, majd koppints újra a megerősítéshez. Bármelyik mezőt nyomva tartva megnézheted a szabályát."
+    - icon: opponent
+      title: Éles eszű gépi ellenfél
+      body: "A gép minden dobásnál és minden mezőnél kiszámolja az esélyeket, te pedig nézheted, ahogy játék közben megtartja a kockákat és pontot választ. Méltó ellenfél."
+    - icon: friends
+      title: Egy telefonon, felváltva
+      body: "Akár négy játékos egy telefonon, emberek és gépi játékosok tetszőleges összetételben. A {app} megjegyzi a neveiteket, és folyamatosan számolja a győzelmeket."
+    - icon: offline
+      title: Játssz bárhol
+      body: "Nincs szükség fiókra, bejelentkezésre vagy internetkapcsolatra. A játék menet közben mentődik, így később folytathatod."
+    - icon: languages
+      title: Beszéli a nyelvedet
+      body: "A játék minden szava 60 nyelven érhető el, így az asztal körül mindenki a saját nyelvén játszhat."
+
+pricing:
+  eyebrow: Árak
+  title: Ingyen játszható. Egyszer feloldod, örökre a tiéd.
+  intro: "Próbáld ki ingyen a játék minden részét. Ha rászoksz, oldd fel egyetlen vásárlással, és örökre a tiéd lesz, az összes eszközödön."
+  free_name: Ingyenes
+  free_price: "Ingyenes"
+  free_caption: Kipróbáláshoz
+  free_items:
+    - Klasszikus és Szivárvány mód
+    - "Legfeljebb {free_players} játékos, gép vagy barát ellen"
+    - "Napi {free_games} játék"
+    - Minden funkció, hang és ünneplés
+  full_name: Teljes játék
+  full_price: Egyszeri fizetés
+  full_caption: Egyetlen alkalmazáson belüli vásárlás. Örökre a tiéd.
+  full_items:
+    - Minden, ami az ingyenes változatban
+    - Legfeljebb 4 játékos, ember vagy gép
+    - Korlátlan játék minden nap
+    - Minden jövőbeli frissítés benne van
+  full_cta: Feloldás az alkalmazásban
+  promise_title: Az ígéretünk
+  promise_items:
+    - Nincsenek reklámok. Se most, se soha.
+    - Nincs előfizetés vagy éves csomag.
+    - Nincsenek érmék, drágakövek, energia vagy lootboxok.
+  price_note: "Az App Store vásárlás előtt a saját pénznemedben mutatja az árat."
+
+faq:
+  eyebrow: Kérdések
+  title: Jó tudni
+  items:
+    - q: Tényleg ingyenes?
+      a: "Igen. Az ingyenes változatban mindkét játékmód és minden funkció megvan. A korlát legfeljebb {free_players} játékos és napi {free_games} játék. Egyik változatban sincs reklám."
+    - q: Mit old fel a teljes játék?
+      a: "Korlátlan számú játékot és legfeljebb négy játékost, ameddig az alkalmazás nálad van. Ez egyetlen alkalmazáson belüli vásárlás, nem előfizetés, és a jövőbeli frissítések is benne vannak. Az App Store a saját pénznemedben mutatja az árat."
+    - q: Hogyan kell Yatzyt játszani?
+      a: "Minden körben legfeljebb háromszor dobsz öt kockával, és a dobások között megtarthatod, amelyiket akarod. Ezután a kockák értékét beírod a pontlap egyik üres mezőjébe, például a fullba, egy sorba vagy a kockapókerbe (öt egyforma). Ha minden mező megtelt, a legmagasabb összpontszám nyer."
+    - q: Mi a különbség a klasszikus Yatzy és a Szivárvány mód között?
+      a: "A klasszikus a jól ismert, 13 körös játék öt elefántcsontszínű kockával. A Szivárvány módban minden kocka pirosan, zölden vagy kéken is landol, és öt további mező a színekért ad pontot: Piros, Zöld, Kék, Szín Full House és Szín Yatzy. Egy játék 18 körből áll."
+    - q: Egy másik iPhone-on vettem meg. Újra fizetnem kell?
+      a: "Nem. Nyisd meg a {app} alkalmazást ugyanazzal az Apple-fiókkal bejelentkezve, és koppints a Vásárlás visszaállítása gombra. A teljes játék azonnal újra elérhető lesz."
+    - q: Hogyan működnek a szivárványkockák?
+      a: "Szivárvány módban minden kocka minden dobásnál véletlenszerűen pirosan, zölden vagy kéken landol, mindegyik színt azonos eséllyel. A szín független a számtól, így egy piros hatos pontosan ugyanolyan valószínű, mint egy kék hatos."
+    - q: Lehet a gép ellen játszani?
+      a: "Igen. Bármelyik helyen ülhet ember vagy gépi játékos, így játszhatsz egyedül a gép ellen, barátokkal vagy vegyesen. A gép mindig azt a lépést választja, amely a legjobb várható pontszámot ígéri."
+    - q: Lehet offline játszani?
+      a: "Igen. A {app} teljesen offline működik, és fiókra sincs szükség."
+    - q: Milyen eszközökön fut?
+      a: "iPhone-on, iOS 18 vagy újabb rendszerrel. Androidos változat nincs."
+    - q: Milyen adatokat gyűjtötök?
+      a: "Nagyon keveset, és semmi olyat, ami azonosítana téged: névtelen összeomlási jelentéseket, hogy kijavíthassuk a hibákat, és névtelen számlálásokat, például a lejátszott játékok számáról, hogy jobbá tehessük a játékot. Nincs reklám és nincs követés."
+      link: privacy
+      link_text: Olvasd el az adatvédelmi szabályzatot
+
+cta:
+  title: Húzz ide egy széket
+  body: "Az asztalod készen áll. Töltsd le ingyen a {app} alkalmazást iPhone-ra, és nézd meg, mennyi idő alatt dobod ki az első Szín Yatzydet."
+
+footer:
+  privacy: Adatvédelem
+  support: Támogatás
+  more_by: "{developer} további alkalmazásai"
+  language: Nyelv
+  copyright: "© {year} {developer}"
+  trademark: "Az Apple, az Apple logó és az iPhone az Apple Inc. védjegyei, amelyeket az Egyesült Államokban és más országokban lajstromoztak. Az App Store az Apple Inc. szolgáltatási védjegye."
+
+privacy:
+  title: Adatvédelmi szabályzat
+  meta_description: "Hogyan kezeli a {app} az adataidat: nincs fiók, nincs reklám, nincs követés – csak névtelen összeomlási jelentések és névtelen használati statisztika."
+  updated: "Utoljára frissítve: {date}"
+  body: |
+    <p><strong>Röviden:</strong> A {app} nem használ fiókokat, reklámokat és követést. A játékaid az eszközödön maradnak. Az alkalmazás névtelen összeomlási jelentéseket küld, hogy kijavíthassuk a hibákat, valamint névtelen használati statisztikát, hogy jobbá tehessük a játékot. Egyik alapján sem lehet téged azonosítani.</p>
+
+    <h2>Kik vagyunk</h2>
+    <p>A {app} alkalmazást {developer}, egy egyesült királyságbeli független fejlesztő készítette, aki az itt leírt kevés adat adatkezelője.</p>
+
+    <h2>Mi marad az eszközödön</h2>
+    <p>A folyamatban lévő játékaid, a játékosnevek, a pontszámok, a győzelmek száma és a beállítások kizárólag az iPhone-odon tárolódnak. Mi soha nem látjuk őket.</p>
+
+    <h2>Összeomlási és hibajelentések</h2>
+    <p>Ha a {app} összeomlik vagy hibába ütközik, jelentést küld a <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.) nevű hibafigyelő szolgáltatásunknak. A jelentés csak műszaki adatokat tartalmaz: mi romlott el a kódban, az alkalmazás verzióját, az iPhone-od típusát, az iOS verzióját és a nyelvet. Nem tartalmazza a nevedet, a játékosneveket, az Apple-fiókodat, a tartózkodási helyedet vagy hirdetésazonosítót. Ezeket a jelentéseket kizárólag a hibák felderítésére és javítására használjuk, és legfeljebb 90 napig őrizzük meg őket.</p>
+
+    <h2>Használati statisztika</h2>
+    <p>Hogy megtudjuk, a játék mely részeit kedvelik a játékosok, a {app} névtelen eseményeket számol, például egy játék elindítását vagy befejezését, a játékmódot és a játékosok számát. Ehhez a <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Németország) szolgáltatást használjuk: ez egy adatvédelmet előtérbe helyező analitikai szolgáltatás, amelyet úgy építettek fel, hogy senkit ne tudjon azonosítani. Eszköz- vagy felhasználói azonosító helyett egy véletlenszerű értéket kap, amelyet még az iPhone-odon sózott hash-sé alakítunk, így az nem vezethető vissza hozzád, és a szolgáltatás nem tárol IP-címeket. A számlálásokat nem használjuk hirdetésre, nem kapcsoljuk össze más adatokkal, és senki mással nem osztjuk meg.</p>
+
+    <h2>Vásárlások</h2>
+    <p>A teljes játék feloldását teljes egészében az Apple kezeli az App Store-on keresztül. A fizetési adataidat soha nem látjuk. Az Apple csak azt közli az alkalmazással, hogy a feloldást megvásárolták-e.</p>
+
+    <h2>Amit soha nem teszünk</h2>
+    <p>Nem jelenítünk meg reklámokat, nem adunk el adatokat, nem használunk hirdetésazonosítókat, nem követünk téged más alkalmazásokban vagy webhelyeken, és nem kérünk hozzáférést a névjegyeidhez, fotóidhoz, helyadataidhoz, kamerádhoz vagy mikrofonodhoz.</p>
+
+    <h2>Gyermekek</h2>
+    <p>A {app} minden korosztály számára alkalmas, és senkitől, így gyermekektől sem gyűjt személyes adatokat.</p>
+
+    <h2>Ez a webhely</h2>
+    <p>Ez a webhely nem használ sütiket és követőeszközöket. A tárhelyet a GitHub Pages biztosítja, amely biztonsági okokból szabványos szervernaplókat, például IP-címeket őriz meg. Lásd a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub adatvédelmi nyilatkozatát</a>.</p>
+
+    <h2>A jogaid</h2>
+    <p>Mivel semmi olyat nem tárolunk, ami azonosítana téged, általában nincs mit megmutatnunk, helyesbítenünk vagy törölnünk. Ha bármilyen kérdésed van az adataiddal kapcsolatban, vedd fel velünk a kapcsolatot a <a href="{support_url}">támogatási oldalunkon</a> található elérhetőségeken. Ha az Egyesült Királyságban vagy az EU-ban élsz, panaszt tehetsz az adatvédelmi hatóságodnál is.</p>
+
+    <h2>Változások</h2>
+    <p>Ha ez a szabályzat megváltozik, itt frissítjük, és módosítjuk a fenti dátumot.</p>
+
+support:
+  title: Támogatás
+  meta_description: "Segítség a {app} alkalmazáshoz: a Yatzy és a Szivárvány mód szabályai, a vásárlás visszaállítása és elérhetőségeink."
+  intro: "Valami nem működik, vagy kérdésed van a szabályokról? A legtöbb választ lent megtalálod. Ha a tiédet nem, írj nekünk, és amint tudunk, válaszolunk."
+  contact_title: Kapcsolat
+  contact_body: "Írj nekünk e-mailt, és add meg, milyen iPhone-t és melyik iOS-verziót használod. Egy képernyőkép is sokat segít."
+  contact_cta: E-mail a támogatásnak
+  contact_pending: "A támogatás e-mail-címe a megjelenés előtt kerül ide."
+  restore_title: A vásárlás visszaállítása
+  restore_body: "Új vagy visszaállított iPhone-on nyisd meg a {app} alkalmazást, nyisd meg a menüt, és koppints a Vásárlás visszaállítása lehetőségre. Ellenőrizd, hogy ugyanazzal az Apple-fiókkal vagy-e bejelentkezve, amellyel a vásárlás történt."
+  rules_title: A szabályok
+  rules_body: "Minden körben legfeljebb háromszor dobhatsz. A dobások között megtarthatod, amelyik kockát akarod, a többit pedig újradobod. Ezután a kockákat beírod egy üres mezőbe, még ha az nullát jelent is. Ha minden mező megtelt, a legmagasabb összpontszám nyer. Ha a felső részben legalább 63 pontot gyűjtesz, 35 pont bónuszt kapsz, és az első, 50 pontos Yatzy után minden további Yatzy még 100 pontot ér."
+  rules_rainbow: "A Szivárvány mód a Piros, Zöld, Kék, Szín Full House és Szín Yatzy mezőkkel bővíti a játékot. Az alkalmazásban bármelyik mezőt nyomva tartva megnézheted a szabályát."
+  back: "Vissza a {app} oldalára"
+
+notfound:
+  title: Itt nincs semmi
+  body: "Ez az oldal legurult az asztalról."
+  back: "Vissza a {app} oldalára"

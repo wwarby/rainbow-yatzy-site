@@ -1,0 +1,29 @@
+---
+layout: page
+lang: he
+key: support
+path_suffix: support/
+---
+{%- include i18n.html -%}
+<p class="doc__lede">{{ t.support.intro }}</p>
+
+<h2>{{ t.support.contact_title }}</h2>
+{%- if site.app.support_email %}
+<p>{{ t.support.contact_body }}</p>
+<p><a class="btn btn--bone" href="mailto:{{ site.app.support_email }}?subject={app}">{{ t.support.contact_cta }}</a></p>
+{%- else %}
+<p>{{ t.support.contact_pending }}</p>
+{%- endif %}
+
+<h2>{{ t.support.restore_title }}</h2>
+<p>{{ t.support.restore_body }}</p>
+
+<h2>{{ t.support.rules_title }}</h2>
+<p>{{ t.support.rules_body }}</p>
+<p>{{ t.support.rules_rainbow }}</p>
+
+<h2>{{ t.faq.title }}</h2>
+{%- for item in t.faq.items %}
+<h3>{{ item.q }}</h3>
+<p>{{ item.a }}</p>
+{%- endfor %}

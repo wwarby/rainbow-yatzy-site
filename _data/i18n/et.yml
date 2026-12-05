@@ -1,0 +1,261 @@
+# Estonian. Mirrors en.yml key for key.
+
+meta:
+  locale: et_EE
+  title: "{app}: tasuta Yatzy täringumäng iPhone'ile"
+  description: "Mängi Yatzyt iPhone'is päris 3D-täringutega: klassikalised reeglid ja värvikas Vikerkaare režiim. Arvuti või sõprade vastu. Tasuta, võrguta, reklaamideta."
+  og_title: "{app} · Viis täringut. Kolm värvi. Üks täiuslik vise."
+  og_description: "Klassikaline Yatzy täringumäng luksuslikul mängulaual, nüüd värvika vimkaga. Tasuta iPhone'ile, reklaamideta, üks makse avab kõik."
+  og_image_alt: "Punased, rohelised ja sinised täringud pähklipuust ja kalevikattega mängulaual nahkköites punktivihiku kõrval"
+
+nav:
+  skip: Liigu sisu juurde
+  home: "{app} avaleht"
+  sections: Jaotised
+  play: Kuidas mängida
+  rainbow: Vikerkaare režiim
+  features: Detailid
+  pricing: Hinnad
+  faq: KKK
+  get: Laadi alla
+  menu: Menüü
+  close: Sulge
+
+store:
+  badge_alt: "Laadi alla App Store'ist"
+  platform: "iPhone'ile"
+  language: Keel
+
+hero:
+  eyebrow: Yatzy täringumäng nii ilusana kui kunagi varem
+  tagline: Viis täringut. Kolm värvi. Üks täiuslik vise.
+  lede: "Yatzy iPhone'ile, mängitud luksuslikul mängulaual. Läikivad lakitud täringud veerevad üle pähklipuu ja kalevi ning su punktid kirjutatakse kullaga nahkköites punktivihikusse. Mängi klassikalist Yatzyt või vali <em>Vikerkaar</em>, kus iga täring langeb lisaks punase, rohelise või sinisena."
+  free_note: "Mängi tasuta · Üks ost avab kõik"
+  screenshot_alt: "Mäng käib: punktivihik üleval, täringud keset kalevit ja kaks hoitud täringut hoidikus"
+  scroll: Proovi üht käiku
+
+demo:
+  eyebrow: Proovi üht käiku
+  title: Viska kohe siin
+  intro: "See on päris Rainbow Yatzy mäng, mida mängid otse sellel lehel. Viska kuni kolm korda, puuduta täringuid, mida tahad hoida, ja vali siis punktilehelt lahter. Igas lahtris on näha, mitu punkti su täringud annaksid."
+  felt_hint: Puuduta Viska, et täringud veerema panna
+  keep_hint: Puuduta täringuid, et neid hoida
+  kept: Hoitud
+  roll: Viska
+  roll_again: Viska uuesti
+  rolls_left_3: 3 viset jäänud
+  rolls_left_2: 2 viset jäänud
+  rolls_left_1: 1 vise jäänud
+  rolls_left_0: Viskeid pole enam jäänud
+  pick_box: Nüüd vali lahter, kuhu punktid kirjutada
+  score_in: Kirjuta lahtrisse
+  round: Voor
+  of: "/"
+  upper_bonus: Ülemine boonus
+  total: Kokku
+  new_game: Uus mäng
+  game_over_title: Mäng läbi
+  game_over_body: "Said {score} punkti. Rakendus jätab meelde su parimad mängud, laseb sul mängida arvuti vastu ja kuni neljal inimesel kordamööda visata."
+  turn_cta: "Meeldib? Täismängus on päris 3D-täringud, heli, arvutivastane ja ühe telefoniga mängimine kuni neljale."
+  dice_label: "Täring {n}: {value}, {colour}"
+  kept_label: hoitud
+  colour_red: punane
+  colour_green: roheline
+  colour_blue: sinine
+  score_label: "{name}: annaks {score}"
+  scored_label: "{name}: kirjutatud {score}"
+  bonus_yatzy: "Yatzy boonus +100"
+  categories:
+    ones:      { short: "Ühed",     name: "Ühed",       rule: "Liida kokku kõik ühed." }
+    twos:      { short: "Kahed",    name: "Kahed",      rule: "Liida kokku kõik kahed." }
+    threes:    { short: "Kolmed",   name: "Kolmed",     rule: "Liida kokku kõik kolmed." }
+    fours:     { short: "Neljad",   name: "Neljad",     rule: "Liida kokku kõik neljad." }
+    fives:     { short: "Viied",    name: "Viied",      rule: "Liida kokku kõik viied." }
+    sixes:     { short: "Kuued",    name: "Kuued",      rule: "Liida kokku kõik kuued." }
+    three_kind: { short: "Kolmik",  name: "Kolmik",     rule: "Vähemalt kolm ühesugust täringut. Annab kõigi viie täringu summa." }
+    four_kind: { short: "Nelik",    name: "Nelik",      rule: "Vähemalt neli ühesugust täringut. Annab kõigi viie täringu summa." }
+    full_house: { short: "Täism.", name: "Täismaja",  rule: "Kolm ühte numbrit ja kaks teist. Annab 25 punkti." }
+    small_straight: { short: "V. rida", name: "Väike rida", rule: "Neli järjestikust numbrit. Annab 30 punkti." }
+    large_straight: { short: "S. rida", name: "Suur rida",  rule: "Viis järjestikust numbrit. Annab 40 punkti." }
+    chance:    { short: "Juhus",    name: "Juhus",      rule: "Kõik sobib. Annab kõigi viie täringu summa." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",      rule: "Kõik viis täringut sama numbriga. Annab 50 punkti." }
+    red:       { short: "Punane",   name: "Punane",     rule: "Liida kokku punased täringud." }
+    green:     { short: "Roheline", name: "Roheline",   rule: "Liida kokku rohelised täringud." }
+    blue:      { short: "Sinine",   name: "Sinine",     rule: "Liida kokku sinised täringud." }
+    colour_full: { short: "V-täism", name: "Värviline täismaja", rule: "Kolm täringut ühte värvi ja kaks teist. Annab 15 punkti." }
+    flush:     { short: "V-Yatzy",  name: "Värviline Yatzy",    rule: "Kõik viis täringut sama värvi. Annab 35 punkti." }
+
+modes:
+  eyebrow: Kaks mänguviisi
+  title: Klassikaline Yatzy ja uus, värvikas mänguviis
+  classic_name: Klassikaline
+  classic_meta: 5 valget täringut · 13 vooru
+  classic_body: "Täringumäng, mida tunnevad kõik. Viska kuni kolm korda, hoia, mis meeldib, ja täida kolmteist lahtrit ridade, täismajade ja viie ühesugusega. Kogu ülemisse ritta 63 punkti ja saad 35 boonuspunkti."
+  rainbow_name: Vikerkaar
+  rainbow_meta: 3 värvi · 18 vooru
+  rainbow_body: "Iga täring langeb igal viskel juhuslikult ka punase, rohelise või sinisena. Nii lisandub punktilehele kolmas rida ja igasse käiku teine siht: numbrid, värvid või mõlemad."
+
+rainbow:
+  eyebrow: Vikerkaare režiim
+  title: Terve uus rida täitmiseks
+  intro: "Vikerkaare režiimis on alles kõik klassikalise Yatzy lahtrid ja neile lisandub viis uut. Vise, millest numbrite jaoks pole kasu, võib värvide jaoks olla täiuslik, nii et alati on midagi, mille poole püüelda."
+  colours_title: Punane, roheline ja sinine
+  colours_body: "Liida kokku ühte värvi täringud. Kolm rohelist, mis näitavad 6, 5 ja 4, annavad lahtrisse Roheline 15 punkti."
+  colour_full_title: Värviline täismaja
+  colour_full_body: "Kolm täringut ühte värvi ja kaks teist. Annab 15 punkti."
+  flush_title: Värviline Yatzy
+  flush_body: "Kõik viis täringut sama värvi. Annab 35 punkti ja pidu läheb lahti."
+  odds_note: "Iga täring on võrdse tõenäosusega punane, roheline või sinine, ükskõik mis numbrit see näitab."
+
+features:
+  eyebrow: Detailides peitub võlu
+  title: Tehtud nagu päris mängulaud
+  items:
+    - icon: physics
+      title: Päris täringud, päris füüsika
+      body: "Täringud lendavad, põrkavad äärtelt, kolksatavad üksteise vastu ja jäävad paigale. Pealmine tahk on see, mille eest punkte saad."
+    - icon: flick
+      title: Viska libistades
+      body: "Libista laual üles, et visata, või puuduta Viska. Puuduta täringut, et panna see hoidikusse, ja puuduta uuesti, et see tagasi panna."
+    - icon: sound
+      title: Heli, mida tunned
+      body: "Iga klõbin ja pehme mütsatus kalevil vastab sellele, mida täring tabas ja kui kõvasti, ning sobiv vibratsioon käib kaasas. Salvestatud korduvaid helisid ei ole."
+    - icon: scorebook
+      title: Punktivihik, mis mõtleb ette
+      body: "Igas vabas lahtris näed kullaga, mitu punkti su täringud kohe annaksid. Vali lahter ja puuduta kinnitamiseks uuesti. Hoia mis tahes lahtrit all, et näha selle reeglit."
+    - icon: opponent
+      title: Terane arvutivastane
+      body: "Arvuti arvutab iga viske ja iga lahtri tõenäosused ning sa näed, kuidas ta mängu käigus täringuid hoiab ja punkte valib. Väärikas vastane."
+    - icon: friends
+      title: Mängige kordamööda
+      body: "Kuni neli mängijat ühes telefonis, inimesed ja arvutimängijad ükskõik millises koosseisus. {app} jätab teie nimed meelde ja peab võitude üle arvet."
+    - icon: offline
+      title: Mängi kus tahes
+      body: "Kontot, sisselogimist ega internetiühendust pole vaja. Mäng salvestub jooksvalt, nii et saad hiljem jätkata."
+    - icon: languages
+      title: Räägib sinu keelt
+      body: "Mängu iga sõna on tõlgitud 60 keelde, nii et igaüks laua ümber saab mängida oma keeles."
+
+pricing:
+  eyebrow: Hinnad
+  title: Mängi tasuta. Ava üks kord ja see jääb sulle igaveseks.
+  intro: "Proovi kõiki mängu osi tasuta. Kui sellest saab harjumus, ava see ühe ostuga ja see on sinu – kõigis su seadmetes ja jäädavalt."
+  free_name: Tasuta
+  free_price: "Tasuta"
+  free_caption: Proovimiseks
+  free_items:
+    - Klassikaline ja Vikerkaare režiim
+    - "Kuni {free_players} mängijat, arvuti või sõbra vastu"
+    - "{free_games} mängu päevas"
+    - Kõik funktsioonid, helid ja pidustused
+  full_name: Täismäng
+  full_price: Maksa üks kord
+  full_caption: Üks rakendusesisene ost. Sinu igaveseks.
+  full_items:
+    - Kõik, mis on tasuta versioonis
+    - Kuni 4 mängijat, inimesed või arvuti
+    - Piiramatult mänge iga päev
+    - Kõik tulevased uuendused hinna sees
+  full_cta: Ava rakenduses
+  promise_title: Meie lubadus
+  promise_items:
+    - Reklaame pole. Ei praegu ega kunagi.
+    - Ei mingeid tellimusi ega aastapakette.
+    - Ei münte, kalliskive, energiat ega üllatuskaste.
+  price_note: "App Store näitab enne ostu hinda sinu oma valuutas."
+
+faq:
+  eyebrow: Küsimused
+  title: Hea teada
+  items:
+    - q: Kas see on tõesti tasuta?
+      a: "Jah. Tasuta versioonis on mõlemad mängurežiimid ja kõik funktsioonid. Piiranguks on {free_players} mängijat ja {free_games} mängu päevas. Kummaski versioonis pole reklaame."
+    - q: Mida täismäng avab?
+      a: "Piiramatult mänge ja kuni neli mängijat nii kauaks, kui rakendus sul on. See on üks rakendusesisene ost, mitte tellimus, ja tulevased uuendused on hinna sees. App Store näitab hinda sinu valuutas."
+    - q: Kuidas mängida Yatzyt?
+      a: "Igal käigul viskad viit täringut kuni kolm korda ja võid viskede vahel hoida neid, mida soovid. Seejärel kirjutad täringute punktid punktilehe ühte tühja lahtrisse, näiteks täismaja, rida või Yatzy (viis ühesugust). Kui kõik lahtrid on täis, võidab suurim summa."
+    - q: Mis vahe on klassikalisel Yatzyl ja Vikerkaarel?
+      a: "Klassikaline on tuttav 13-vooruline mäng viie elevandiluuvärvi täringuga. Vikerkaares langeb iga täring lisaks punase, rohelise või sinisena ning viis lisalahtrit annavad punkte värvide eest: Punane, Roheline, Sinine, Värviline täismaja ja Värviline Yatzy. Mäng kestab 18 vooru."
+    - q: Ostsin mängu teises iPhone'is. Kas pean uuesti maksma?
+      a: "Ei. Ava {app}, olles sisse logitud sama Apple'i kontoga, ja puuduta Taasta ost. Täismäng avaneb kohe uuesti."
+    - q: Kuidas vikerkaaretäringud töötavad?
+      a: "Vikerkaare režiimis langeb iga täring igal viskel juhuslikult punase, rohelise või sinisena, igaüks võrdse tõenäosusega. Värv ei ole numbriga seotud, nii et punane kuus on sama tõenäoline kui sinine kuus."
+    - q: Kas saab mängida arvuti vastu?
+      a: "Jah. Igal kohal võib olla inimene või arvutimängija, nii et saad mängida üksi arvuti vastu, sõpradega või mõlemat korraga. Arvuti valib käigu, millel on parim oodatav tulemus."
+    - q: Kas saab mängida ilma internetita?
+      a: "Jah. {app} töötab täielikult ilma võrguühenduseta ja kontot pole vaja."
+    - q: Millistes seadmetes see töötab?
+      a: "iPhone'is, kus on iOS 18 või uuem. Androidi versiooni pole."
+    - q: Milliseid andmeid te kogute?
+      a: "Väga vähe ja mitte midagi, mis sind tuvastaks: anonüümseid krahhiaruandeid, et saaksime vigu parandada, ja anonüümseid loendusi näiteks mängitud mängude kohta, et saaksime mängu paremaks teha. Reklaame ega jälgimist ei ole."
+      link: privacy
+      link_text: Loe privaatsuspoliitikat
+
+cta:
+  title: Võta istet
+  body: "Laud on valmis. Laadi {app} tasuta oma iPhone'i ja vaata, kui kaua läheb, enne kui viskad oma esimese värvilise Yatzy."
+
+footer:
+  privacy: Privaatsus
+  support: Tugi
+  more_by: "Veel arendajalt {developer}"
+  language: Keel
+  copyright: "© {year} {developer}"
+  trademark: "Apple, Apple'i logo ja iPhone on ettevõtte Apple Inc. kaubamärgid, mis on registreeritud USA-s ja teistes riikides. App Store on ettevõtte Apple Inc. teenindusmärk."
+
+privacy:
+  title: Privaatsuspoliitika
+  meta_description: "Kuidas {app} sinu andmeid käsitleb: kontot pole, reklaame ega jälgimist pole, vaid anonüümsed krahhiaruanded ja anonüümne kasutusstatistika."
+  updated: "Viimati uuendatud: {date}"
+  body: |
+    <p><strong>Lühidalt:</strong> {app} ei kasuta kontosid, reklaame ega jälgimist. Sinu mängud jäävad sinu seadmesse. Rakendus saadab anonüümseid krahhiaruandeid, et saaksime probleeme parandada, ja anonüümset kasutusstatistikat, et saaksime mängu paremaks teha. Kummagi põhjal ei saa sind tuvastada.</p>
+
+    <h2>Kes me oleme</h2>
+    <p>{app} on loonud {developer}, sõltumatu arendaja Ühendkuningriigist, kes on siin kirjeldatud väheste andmete vastutav töötleja.</p>
+
+    <h2>Mis jääb sinu seadmesse</h2>
+    <p>Sinu pooleli olevad mängud, mängijate nimed, tulemused, võitude arvestus ja seaded salvestatakse ainult sinu iPhone'i. Meie ei näe neid kunagi.</p>
+
+    <h2>Krahhi- ja veaaruanded</h2>
+    <p>Kui {app} jookseb kokku või tekib viga, saadab rakendus aruande meie veajälgimisteenusele <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Aruanne sisaldab ainult tehnilisi andmeid: mis koodis valesti läks, rakenduse versiooni, sinu iPhone'i mudelit, iOS-i versiooni ja keelt. See ei sisalda sinu nime, mängijate nimesid, sinu Apple'i kontot, asukohta ega reklaamitunnust. Kasutame neid aruandeid ainult vigade leidmiseks ja parandamiseks ning säilitame neid kõige rohkem 90 päeva.</p>
+
+    <h2>Kasutusstatistika</h2>
+    <p>Et teada saada, millised mängu osad inimestele meeldivad, loendab {app} anonüümseid sündmusi, näiteks mängu alustamist või lõpetamist, mängurežiimi ja mängijate arvu. Kasutame teenust <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Saksamaa) – privaatsust esikohale seadvat analüütikateenust, mis on ehitatud nii, et see ei saa kedagi tuvastada. Seadme- või kasutajatunnuse asemel saab teenus juhusliku väärtuse, mis soolatakse ja räsitakse sinu iPhone'is, nii et seda ei saa sinuni tagasi jälgida, ning teenus ei salvesta IP-aadresse. Loendusi ei kasutata reklaamiks, neid ei kombineerita muude andmetega ega jagata kellegi teisega.</p>
+
+    <h2>Ostud</h2>
+    <p>Täismängu avamist haldab täielikult Apple App Store'i kaudu. Me ei näe kunagi sinu makseandmeid. Apple teatab rakendusele ainult seda, kas täismäng on ostetud.</p>
+
+    <h2>Mida me kunagi ei tee</h2>
+    <p>Me ei näita reklaame, ei müü andmeid, ei kasuta reklaamitunnuseid, ei jälgi sind teistes rakendustes ega veebisaitidel ega küsi juurdepääsu sinu kontaktidele, fotodele, asukohale, kaamerale ega mikrofonile.</p>
+
+    <h2>Lapsed</h2>
+    <p>{app} sobib igas vanuses mängijatele ega kogu kelleltki isikuandmeid, sealhulgas lastelt.</p>
+
+    <h2>See veebisait</h2>
+    <p>See sait ei kasuta küpsiseid ega jälgimisvahendeid. Saiti majutab GitHub Pages, mis säilitab turvalisuse huvides tavapäraseid serverilogisid, näiteks IP-aadresse. Vaata <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubi privaatsusavaldust</a>.</p>
+
+    <h2>Sinu õigused</h2>
+    <p>Kuna meil pole midagi, mis sind tuvastaks, pole meil tavaliselt midagi näidata, parandada ega kustutada. Kui sul on oma andmete kohta küsimusi, võta meiega ühendust meie <a href="{support_url}">tugilehel</a> toodud kontaktide kaudu. Kui oled Ühendkuningriigis või ELis, võid esitada kaebuse ka oma andmekaitseasutusele.</p>
+
+    <h2>Muudatused</h2>
+    <p>Kui see poliitika muutub, uuendame seda siin ja muudame kuupäeva lehe ülaosas.</p>
+
+support:
+  title: Tugi
+  meta_description: "Abi {app} kohta: kuidas mängida Yatzyt ja Vikerkaare režiimi, kuidas ostu taastada ja kuidas meiega ühendust võtta."
+  intro: "Midagi ei tööta või on küsimus reeglite kohta? Enamik vastuseid on allpool. Kui sinu oma seal pole, võta ühendust ja vastame nii kiiresti kui võimalik."
+  contact_title: Võta ühendust
+  contact_body: "Kirjuta meile ja anna teada, millist iPhone'i ja iOS-i versiooni kasutad. Ekraanipilt aitab samuti."
+  contact_cta: Kirjuta toele
+  contact_pending: "Toe e-posti aadress lisatakse siia enne avaldamist."
+  restore_title: Ostu taastamine
+  restore_body: "Ava uues või lähtestatud iPhone'is {app}, ava menüü ja puuduta Taasta ost. Veendu, et oled sisse logitud sama Apple'i kontoga, millega ostu tegid."
+  rules_title: Reeglid
+  rules_body: "Igal käigul viska kuni kolm korda. Viskede vahel hoia täringuid, mida soovid, ja viska ülejäänud uuesti. Seejärel kirjuta täringud ühte tühja lahtrisse, isegi kui see tähendab nulli. Kui kõik lahtrid on täis, võidab suurim summa. Kogu ülemisse ritta 63 või rohkem punkti, et saada 35 boonuspunkti, ning iga lisa-Yatzy pärast esimest 50-punktilist annab veel 100 punkti."
+  rules_rainbow: "Vikerkaare režiim lisab lahtrid Punane, Roheline, Sinine, Värviline täismaja ja Värviline Yatzy. Rakenduses hoia mis tahes lahtrit all, et näha selle reeglit."
+  back: "Tagasi {app} avalehele"
+
+notfound:
+  title: Siin pole midagi
+  body: "See leht veeres laualt maha."
+  back: "Tagasi {app} avalehele"

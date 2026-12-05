@@ -1,0 +1,261 @@
+# Français (Canada). Mirrors en.yml key for key.
+
+meta:
+  locale: fr_CA
+  title: "{app} : jeu de dés Yatzy gratuit pour iPhone"
+  description: "Yatzy sur iPhone avec de vrais dés 3D : classique ou Arc-en-ciel (dés rouges, verts et bleus), contre l’ordi ou entre amis. Gratuit, hors ligne, sans pub."
+  og_title: "{app} · Cinq dés. Trois couleurs. Un lancer parfait."
+  og_description: "Le grand classique des jeux de dés, le Yatzy, sur une table de jeu de luxe, avec une touche de couleur. Gratuit sur iPhone, sans pub, et un seul achat débloque tout."
+  og_image_alt: "Des dés rouges, verts et bleus sur une table de jeu en noyer et feutre, à côté d’un carnet de pointage en cuir"
+
+nav:
+  skip: "Passer au contenu"
+  home: "Accueil {app}"
+  sections: "Sections"
+  play: "Comment jouer"
+  rainbow: "Mode Arc-en-ciel"
+  features: "Détails"
+  pricing: "Prix"
+  faq: "FAQ"
+  get: "Télécharger"
+  menu: "Menu"
+  close: "Fermer"
+
+store:
+  badge_alt: "Disponible sur l’App Store"
+  platform: "Pour iPhone"
+  language: "Langue"
+
+hero:
+  eyebrow: "Le Yatzy, dans toute sa splendeur"
+  tagline: "Cinq dés. Trois couleurs. Un lancer parfait."
+  lede: "Le Yatzy sur iPhone, joué sur une table de jeu de luxe. Des dés laqués et lustrés roulent sur le noyer et le feutre, et vos pointages s’inscrivent en lettres d’or dans un carnet en cuir. Jouez au Yatzy classique, ou passez au mode <em>Arc-en-ciel</em>, où chaque dé tombe aussi en rouge, vert ou bleu."
+  free_note: "Gratuit · Un seul achat débloque tout"
+  screenshot_alt: "Une partie en cours : le carnet de pointage en haut, les dés sur le tapis au centre et deux dés gardés dans le support"
+  scroll: "Essayez un tour"
+
+demo:
+  eyebrow: "Essayez un tour"
+  title: "Lancez les dés ici même"
+  intro: "Voici une vraie partie de Rainbow Yatzy, jouable directement dans cette page. Lancez jusqu’à trois fois, touchez les dés que vous voulez garder, puis choisissez une case sur la feuille de pointage. Chaque case indique ce que vos dés vous donneraient."
+  felt_hint: "Touchez Lancer pour jeter les dés"
+  keep_hint: "Touchez les dés pour les garder"
+  kept: "Gardé"
+  roll: "Lancer"
+  roll_again: "Relancer"
+  rolls_left_3: "3 lancers restants"
+  rolls_left_2: "2 lancers restants"
+  rolls_left_1: "1 lancer restant"
+  rolls_left_0: "Plus aucun lancer"
+  pick_box: "Choisissez maintenant une case à remplir"
+  score_in: "Marquer en"
+  round: "Manche"
+  of: "sur"
+  upper_bonus: "Bonus supérieur"
+  total: "Total"
+  new_game: "Nouvelle partie"
+  game_over_title: "Partie terminée"
+  game_over_body: "Votre pointage : {score}. L’appli garde vos meilleures parties, vous fait affronter l’ordinateur et permet de jouer chacun son tour, jusqu’à quatre personnes."
+  turn_cta: "Vous aimez ça? Le jeu complet vous offre de vrais dés en 3D, du son, un adversaire contrôlé par l’ordinateur et jusqu’à quatre joueurs sur un seul iPhone."
+  dice_label: "Dé {n} : {value}, {colour}"
+  kept_label: "gardé"
+  colour_red: "rouge"
+  colour_green: "vert"
+  colour_blue: "bleu"
+  score_label: "{name} : {score} points"
+  scored_label: "{name} : {score} inscrits"
+  bonus_yatzy: "Boni Yatzy +100"
+  categories:
+    ones:      { short: "1",        name: "Uns",              rule: "Additionnez tous les 1." }
+    twos:      { short: "2",        name: "Deux",             rule: "Additionnez tous les 2." }
+    threes:    { short: "3",        name: "Trois",            rule: "Additionnez tous les 3." }
+    fours:     { short: "4",        name: "Quatre",           rule: "Additionnez tous les 4." }
+    fives:     { short: "5",        name: "Cinq",             rule: "Additionnez tous les 5." }
+    sixes:     { short: "6",        name: "Six",              rule: "Additionnez tous les 6." }
+    three_kind: { short: "Brelan",  name: "Brelan",           rule: "Trois dés identiques. Donne le total des cinq dés." }
+    four_kind: { short: "Carré",    name: "Carré",            rule: "Quatre dés identiques. Donne le total des cinq dés." }
+    full_house: { short: "Full",    name: "Full",             rule: "Trois dés d’un chiffre et deux d’un autre. 25 points." }
+    small_straight: { short: "P. suite", name: "Petite suite", rule: "Quatre chiffres qui se suivent. 30 points." }
+    large_straight: { short: "G. suite", name: "Grande suite", rule: "Cinq chiffres qui se suivent. 40 points." }
+    chance:    { short: "Chance",   name: "Chance",           rule: "Tout est permis. Donne le total des cinq dés." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",            rule: "Les cinq dés montrent le même chiffre. 50 points." }
+    red:       { short: "Rouge",    name: "Rouge",            rule: "Additionnez les dés rouges." }
+    green:     { short: "Vert",     name: "Vert",             rule: "Additionnez les dés verts." }
+    blue:      { short: "Bleu",     name: "Bleu",             rule: "Additionnez les dés bleus." }
+    colour_full: { short: "Full C.", name: "Full de couleur", rule: "Trois dés d’une couleur et deux d’une autre. 15 points." }
+    flush:     { short: "Yat C.",   name: "Yatzy de couleur", rule: "Les cinq dés sont de la même couleur. 35 points." }
+
+modes:
+  eyebrow: "Deux façons de jouer"
+  title: "Le Yatzy classique, et une nouvelle façon de jouer, toute en couleurs"
+  classic_name: "Classique"
+  classic_meta: "5 dés ivoire · 13 manches"
+  classic_body: "Le jeu de dés que tout le monde connaît. Lancez jusqu’à trois fois, gardez ce qui vous plaît et remplissez treize cases avec des suites, des fulls et des cinq dés identiques. Faites 63 points sur la ligne du haut pour obtenir un boni de 35 points."
+  rainbow_name: "Arc-en-ciel"
+  rainbow_meta: "3 couleurs · 18 manches"
+  rainbow_body: "À chaque lancer, chaque dé tombe aussi au hasard en rouge, vert ou bleu. La feuille de pointage gagne une troisième ligne, et chaque tour, un deuxième objectif : les chiffres, les couleurs, ou les deux."
+
+rainbow:
+  eyebrow: "Mode Arc-en-ciel"
+  title: "Toute une ligne de plus à remplir"
+  intro: "Le mode Arc-en-ciel conserve toutes les cases du Yatzy classique et en ajoute cinq. Un lancer qui ne vaut rien pour les chiffres peut être parfait pour les couleurs : il y a toujours quelque chose à aller chercher."
+  colours_title: "Rouge, vert et bleu"
+  colours_body: "Additionnez les dés d’une même couleur. Trois dés verts qui montrent 6, 5 et 4 donnent 15 dans la case Vert."
+  colour_full_title: "Full de couleur"
+  colour_full_body: "Trois dés d’une couleur et deux d’une autre. Vaut 15 points."
+  flush_title: "Yatzy de couleur"
+  flush_body: "Les cinq dés de la même couleur. Vaut 35 points, et c’est la fête à l’écran."
+  odds_note: "Chaque dé a autant de chances d’être rouge, vert ou bleu, peu importe le chiffre affiché."
+
+features:
+  eyebrow: "Le souci du détail"
+  title: "Conçu comme une vraie table de jeu"
+  items:
+    - icon: physics
+      title: "De vrais dés, une vraie physique"
+      body: "Les dés sont lancés, rebondissent sur les bandes, s’entrechoquent puis s’immobilisent. La face qui se retrouve sur le dessus est celle que vous inscrivez."
+    - icon: flick
+      title: "Glissez pour lancer"
+      body: "Glissez vers le haut sur la table pour lancer, ou touchez Lancer. Touchez un dé pour le mettre de côté dans le support, et touchez-le de nouveau pour le remettre en jeu."
+    - icon: sound
+      title: "Un son qui se ressent"
+      body: "Chaque cliquetis, chaque bruit sourd sur le feutre correspond à ce que chaque dé a frappé et à la force du coup, avec une rétroaction haptique assortie. Aucun son enregistré qui tourne en boucle."
+    - icon: scorebook
+      title: "Un carnet de pointage qui voit plus loin"
+      body: "Chaque case libre affiche en doré ce que vos dés donneraient à l’instant. Choisissez une case, puis touchez-la de nouveau pour confirmer. Maintenez le doigt sur une case pour afficher sa règle."
+    - icon: opponent
+      title: "Un ordinateur redoutable"
+      body: "L’ordinateur calcule les probabilités à chaque lancer et pour chaque case, et vous pouvez le regarder garder ses dés et choisir ses pointages pendant qu’il joue. Un adversaire à votre mesure."
+    - icon: friends
+      title: "Chacun son tour"
+      body: "Jusqu’à quatre joueurs sur un seul téléphone, humains et ordinateur mélangés comme vous voulez. {app} se souvient de vos noms et tient le compte des victoires au fil des parties."
+    - icon: offline
+      title: "Jouez n’importe où"
+      body: "Pas de compte, pas d’ouverture de session, pas besoin de connexion. Votre partie est enregistrée au fur et à mesure : vous pouvez la reprendre plus tard."
+    - icon: languages
+      title: "Il parle votre langue"
+      body: "Tout le jeu est traduit en 60 langues : chacun autour de la table peut jouer dans la sienne."
+
+pricing:
+  eyebrow: "Prix"
+  title: "Gratuit pour jouer. Débloquez-le une fois, gardez-le pour toujours."
+  intro: "Essayez gratuitement tout le jeu, sans exception. Si vous y prenez goût, débloquez-le en un seul achat : il est à vous, sur tous vos appareils, pour de bon."
+  free_name: "Gratuit"
+  free_price: "Gratuit"
+  free_caption: "Pour l’essayer"
+  free_items:
+    - "Modes Classique et Arc-en-ciel"
+    - "Jusqu’à {free_players} joueurs, contre l’ordinateur ou un ami"
+    - "{free_games} parties par jour"
+    - "Toutes les fonctionnalités, tous les sons, toutes les célébrations"
+  full_name: "Jeu complet"
+  full_price: "Un seul paiement"
+  full_caption: "Un achat intégré unique. À vous pour toujours."
+  full_items:
+    - "Tout ce qu’offre la version gratuite"
+    - "Jusqu’à 4 joueurs, humains ou ordinateur"
+    - "Parties illimitées, tous les jours"
+    - "Toutes les futures mises à jour incluses"
+  full_cta: "Débloquer dans l’appli"
+  promise_title: "Notre promesse"
+  promise_items:
+    - "Aucune publicité. Ni maintenant, ni jamais."
+    - "Aucun abonnement ni forfait annuel."
+    - "Pas de pièces, de gemmes, d’énergie ni de coffres à butin."
+  price_note: "L’App Store affiche le prix dans votre devise avant l’achat."
+
+faq:
+  eyebrow: "Questions"
+  title: "Bon à savoir"
+  items:
+    - q: "Est-ce que le jeu est vraiment gratuit?"
+      a: "Oui. La version gratuite comprend les deux modes de jeu et toutes les fonctionnalités. Elle est limitée à {free_players} joueurs et à {free_games} parties par jour. Il n’y a aucune publicité, peu importe la version."
+    - q: "Qu’est-ce que le jeu complet débloque?"
+      a: "Les parties illimitées et le jeu jusqu’à quatre joueurs, aussi longtemps que vous avez l’appli. C’est un achat intégré unique, pas un abonnement, et les futures mises à jour sont incluses. L’App Store affiche le prix dans votre devise."
+    - q: "Comment jouer au Yatzy (Yum)?"
+      a: "À chaque tour, vous lancez cinq dés jusqu’à trois fois, en gardant ceux que vous voulez entre les lancers. Vous inscrivez ensuite vos dés dans une case vide de la feuille de pointage, par exemple un full, une suite ou un Yatzy (cinq dés identiques). Une fois toutes les cases remplies, le plus haut total gagne."
+    - q: "Quelle est la différence entre le Yatzy classique et le mode Arc-en-ciel?"
+      a: "Le mode Classique, c’est le jeu bien connu en 13 manches avec cinq dés ivoire. En mode Arc-en-ciel, chaque dé tombe aussi en rouge, vert ou bleu, et cinq cases de plus comptent les couleurs : Rouge, Vert, Bleu, Full de couleur et Yatzy de couleur. Une partie dure 18 manches."
+    - q: "J’ai acheté le jeu sur un autre iPhone. Est-ce que je dois payer de nouveau?"
+      a: "Non. Ouvrez {app} en étant connecté avec le même compte Apple, puis touchez Restaurer l’achat. Votre déblocage revient tout de suite."
+    - q: "Comment fonctionnent les dés arc-en-ciel?"
+      a: "En mode Arc-en-ciel, chaque dé tombe au hasard en rouge, vert ou bleu à chaque lancer, avec autant de chances pour chaque couleur. La couleur n’a rien à voir avec le chiffre : un 6 rouge est exactement aussi probable qu’un 6 bleu."
+    - q: "Est-ce qu’on peut jouer contre l’ordinateur?"
+      a: "Oui. Chaque place peut être occupée par une personne ou par l’ordinateur : vous pouvez jouer seul contre l’ordinateur, entre amis, ou les deux à la fois. L’ordinateur choisit toujours le coup qui offre la meilleure espérance de points."
+    - q: "Est-ce qu’on peut jouer hors ligne?"
+      a: "Oui. {app} fonctionne entièrement hors ligne, et vous n’avez besoin d’aucun compte."
+    - q: "Sur quels appareils le jeu fonctionne-t-il?"
+      a: "Sur iPhone, avec iOS 18 ou une version ultérieure. Il n’y a pas de version Android."
+    - q: "Quelles données recueillez-vous?"
+      a: "Très peu, et rien qui permette de vous identifier : des rapports de plantage anonymes pour corriger les bogues, et des décomptes anonymes, comme le nombre de parties jouées, pour améliorer le jeu. Aucune publicité, aucun pistage."
+      link: privacy
+      link_text: "Lire la politique de confidentialité"
+
+cta:
+  title: "Tirez-vous une bûche"
+  body: "Votre table est prête. Téléchargez {app} gratuitement sur iPhone et voyez combien de temps ça vous prendra pour obtenir votre premier Yatzy de couleur."
+
+footer:
+  privacy: "Confidentialité"
+  support: "Soutien"
+  more_by: "Autres applis de {developer}"
+  language: "Langue"
+  copyright: "© {year} {developer}. Tous droits réservés."
+  trademark: "Apple, le logo Apple et iPhone sont des marques de commerce d’Apple Inc., déposées aux États-Unis et dans d’autres pays. App Store est une marque de service d’Apple Inc."
+
+privacy:
+  title: "Politique de confidentialité"
+  meta_description: "Comment {app} traite vos données : aucun compte, aucune pub, aucun pistage, des rapports de plantage et des statistiques d’utilisation anonymes."
+  updated: "Dernière mise à jour : {date}"
+  body: |
+    <p><strong>En bref :</strong> {app} n’a ni compte, ni publicité, ni pistage. Vos parties restent sur votre appareil. L’appli envoie des rapports de plantage anonymes pour nous permettre de corriger les problèmes, et des statistiques d’utilisation anonymes pour nous aider à améliorer le jeu. Ni les uns ni les autres ne permettent de vous identifier.</p>
+
+    <h2>Qui sommes-nous?</h2>
+    <p>{app} est conçu par {developer}, développeur indépendant établi au Royaume-Uni, qui est le responsable du traitement des quelques données décrites ici.</p>
+
+    <h2>Ce qui reste sur votre appareil</h2>
+    <p>Vos parties en cours, les noms des joueurs, les pointages, le décompte des victoires et vos réglages sont stockés uniquement sur votre iPhone. Nous n’y avons jamais accès.</p>
+
+    <h2>Rapports de plantage et d’erreur</h2>
+    <p>Si {app} plante ou rencontre une erreur, l’appli envoie un rapport à notre service de surveillance des erreurs, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Un rapport ne contient que des renseignements techniques : ce qui a mal fonctionné dans le code, la version de l’appli, le modèle de votre iPhone, la version d’iOS et la langue. Il ne contient ni votre nom, ni les noms des joueurs, ni votre compte Apple, ni votre position, ni aucun identifiant publicitaire. Nous utilisons ces rapports uniquement pour trouver et corriger des bogues, et ils sont conservés 90 jours au maximum.</p>
+
+    <h2>Statistiques d’utilisation</h2>
+    <p>Pour savoir quelles parties du jeu plaisent aux joueurs, {app} compte des événements anonymes, comme le début ou la fin d’une partie, le mode de jeu et le nombre de joueurs. Nous utilisons pour cela <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Allemagne), un service d’analyse respectueux de la vie privée, conçu pour ne pouvoir identifier personne. Au lieu d’un identifiant d’appareil ou d’utilisateur, il reçoit une valeur aléatoire salée et hachée sur votre iPhone, qui ne permet donc pas de remonter jusqu’à vous, et il ne conserve pas les adresses IP. Ces statistiques ne servent pas à des fins publicitaires, ne sont pas combinées à d’autres données et ne sont communiquées à personne d’autre.</p>
+
+    <h2>Achats</h2>
+    <p>Le déblocage du jeu complet est entièrement géré par Apple au moyen de l’App Store. Nous ne voyons jamais vos renseignements de paiement. Apple indique seulement à l’appli si le déblocage a été acheté ou non.</p>
+
+    <h2>Ce que nous ne faisons jamais</h2>
+    <p>Nous n’affichons pas de publicité, ne vendons pas de données, n’utilisons pas d’identifiants publicitaires, ne vous suivons pas dans d’autres applis ou sites Web et ne demandons pas l’accès à vos contacts, vos photos, votre position, votre appareil photo ou votre micro.</p>
+
+    <h2>Enfants</h2>
+    <p>{app} convient à tous les âges et ne recueille aucun renseignement personnel auprès de qui que ce soit, y compris les enfants.</p>
+
+    <h2>Ce site Web</h2>
+    <p>Ce site n’enregistre aucun témoin (cookie) et n’utilise aucun traceur. Il est hébergé sur GitHub Pages, qui conserve à des fins de sécurité des journaux de serveur standards, contenant par exemple les adresses IP. Consultez la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>.</p>
+
+    <h2>Vos droits</h2>
+    <p>Comme nous ne détenons aucune donnée permettant de vous identifier, il n’y a généralement rien que nous puissions vous montrer, corriger ou supprimer. Pour toute question concernant vos données, communiquez avec nous grâce aux coordonnées indiquées sur notre <a href="{support_url}">page de soutien</a>. Si vous êtes au Royaume-Uni ou dans l’Union européenne, vous pouvez également déposer une plainte auprès de votre autorité de protection des données.</p>
+
+    <h2>Modifications</h2>
+    <p>Si cette politique change, nous la mettrons à jour sur cette page et modifierons la date indiquée en haut.</p>
+
+support:
+  title: "Soutien"
+  meta_description: "Aide pour {app} : règles du Yatzy et du mode Arc-en-ciel, restauration de votre achat et comment nous joindre."
+  intro: "Quelque chose ne fonctionne pas, ou vous avez une question sur les règles? Vous trouverez la plupart des réponses ci-dessous. Sinon, écrivez-nous : nous vous répondrons le plus rapidement possible."
+  contact_title: "Nous joindre"
+  contact_body: "Écrivez-nous par courriel en précisant votre modèle d’iPhone et votre version d’iOS. Une capture d’écran nous aide aussi."
+  contact_cta: "Écrire au soutien"
+  contact_pending: "Une adresse courriel de soutien sera ajoutée ici avant le lancement."
+  restore_title: "Restaurer votre achat"
+  restore_body: "Sur un iPhone neuf ou réinitialisé, ouvrez {app}, ouvrez le menu et touchez Restaurer l’achat. Assurez-vous d’être connecté avec le compte Apple qui a servi à l’achat."
+  rules_title: "Les règles"
+  rules_body: "À chaque tour, lancez les dés jusqu’à trois fois. Entre les lancers, gardez les dés de votre choix et relancez les autres. Inscrivez ensuite vos dés dans une case vide, même si ça vous donne zéro. Quand toutes les cases sont remplies, le plus haut total gagne. Faites 63 points ou plus sur la ligne du haut pour un boni de 35 points; chaque Yatzy supplémentaire après votre premier, qui vaut 50 points, en rapporte 100 de plus."
+  rules_rainbow: "Le mode Arc-en-ciel ajoute les cases Rouge, Vert, Bleu, Full de couleur et Yatzy de couleur. Dans l’appli, maintenez le doigt sur une case pour afficher sa règle."
+  back: "Retour à {app}"
+
+notfound:
+  title: "Il n’y a rien ici"
+  body: "Cette page a roulé en bas de la table."
+  back: "Retour à {app}"

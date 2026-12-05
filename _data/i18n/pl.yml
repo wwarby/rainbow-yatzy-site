@@ -1,0 +1,261 @@
+# Polski. Klucze i kolejność jak w en.yml.
+
+meta:
+  locale: pl_PL
+  title: "{app}: darmowa gra w kości Generał na iPhone'a"
+  description: "Gra w kości Generał na iPhone'a: realistyczne kości 3D, klasyczne zasady i tęczowe kolory. Graj z komputerem lub znajomymi. Za darmo, offline, bez reklam."
+  og_title: "{app} · Pięć kości. Trzy kolory. Jeden idealny rzut."
+  og_description: "Klasyczna gra w kości Generał na luksusowym stole do gry, z kolorowym akcentem. Za darmo na iPhone'a, bez reklam, a jedna płatność odblokowuje wszystko."
+  og_image_alt: "Czerwone, zielone i niebieskie kości na stole do gry z orzecha i sukna, obok skórzanego notesu na wyniki"
+
+nav:
+  skip: Przejdź do treści
+  home: "{app} – strona główna"
+  sections: Sekcje
+  play: Jak się gra
+  rainbow: Tryb Tęczowy
+  features: Szczegóły
+  pricing: Cennik
+  faq: FAQ
+  get: Pobierz
+  menu: Menu
+  close: Zamknij
+
+store:
+  badge_alt: Pobierz w App Store
+  platform: "Na iPhone'a"
+  language: Język
+
+hero:
+  eyebrow: Gra w kości Generał w pięknym wydaniu
+  tagline: Pięć kości. Trzy kolory. Jeden idealny rzut.
+  lede: "Generał na iPhone'a, rozgrywany na luksusowym stole do gry. Lśniące, lakierowane kości toczą się po orzechowym drewnie i zielonym suknie, a wyniki zapisują się złotem w skórzanym notesie. Graj w klasycznego Generała albo przełącz się na tryb <em>Tęczowy</em>, w którym każda kość wypada też w kolorze: czerwonym, zielonym lub niebieskim."
+  free_note: "Graj za darmo · Jeden zakup odblokowuje wszystko"
+  screenshot_alt: "Gra w toku: notes z wynikami u góry, kości na suknie pośrodku i dwie zatrzymane kości na stojaku"
+  scroll: Rozegraj turę
+
+demo:
+  eyebrow: Rozegraj turę
+  title: Rzucaj kośćmi tutaj
+  intro: "To prawdziwa partia Rainbow Yatzy, rozgrywana na tej stronie. Rzucaj do trzech razy, stuknij kości, które chcesz zatrzymać, a potem wybierz pole w tabeli wyników. Każde pole pokazuje, ile punktów dałyby twoje kości."
+  felt_hint: Stuknij Rzuć, aby rzucić kośćmi
+  keep_hint: Stuknij kości, aby je zatrzymać
+  kept: Zatrzymane
+  roll: Rzuć
+  roll_again: Rzuć ponownie
+  rolls_left_3: Zostały 3 rzuty
+  rolls_left_2: Zostały 2 rzuty
+  rolls_left_1: Został 1 rzut
+  rolls_left_0: Nie ma już rzutów
+  pick_box: Teraz wybierz pole do wpisania
+  score_in: Wpisz w
+  round: Runda
+  of: z
+  upper_bonus: Premia górna
+  total: Suma
+  new_game: Nowa gra
+  game_over_title: Koniec gry
+  game_over_body: "Twój wynik: {score}. Aplikacja zapamiętuje twoje najlepsze gry, pozwala zmierzyć się z komputerem i grać na zmianę nawet w cztery osoby."
+  turn_cta: "Podoba ci się? Pełna gra ma prawdziwe kości 3D, dźwięk, przeciwnika komputerowego i grę na jednym telefonie nawet dla czterech osób."
+  dice_label: "Kość {n}: {value}, {colour}"
+  kept_label: zatrzymana
+  colour_red: czerwona
+  colour_green: zielona
+  colour_blue: niebieska
+  score_label: "{name}, dałoby {score}"
+  scored_label: "{name}, wpisano {score}"
+  bonus_yatzy: "Premia za Generała +100"
+  categories:
+    ones:      { short: "Jedynki", name: "Jedynki",          rule: "Zsumuj jedynki." }
+    twos:      { short: "Dwójki",  name: "Dwójki",           rule: "Zsumuj dwójki." }
+    threes:    { short: "Trójki",  name: "Trójki",           rule: "Zsumuj trójki." }
+    fours:     { short: "Czwórki", name: "Czwórki",          rule: "Zsumuj czwórki." }
+    fives:     { short: "Piątki",  name: "Piątki",           rule: "Zsumuj piątki." }
+    sixes:     { short: "Szóstki", name: "Szóstki",          rule: "Zsumuj szóstki." }
+    three_kind: { short: "3 jedn.", name: "3 jednakowe",     rule: "Trzy jednakowe kości. Liczy się suma wszystkich pięciu kości." }
+    four_kind: { short: "4 jedn.", name: "4 jednakowe",      rule: "Cztery jednakowe kości. Liczy się suma wszystkich pięciu kości." }
+    full_house: { short: "Full",   name: "Full",             rule: "Trzy kości z jedną liczbą i dwie z inną. 25 punktów." }
+    small_straight: { short: "M.strit", name: "Mały strit", rule: "Cztery kolejne liczby. 30 punktów." }
+    large_straight: { short: "D.strit", name: "Duży strit", rule: "Pięć kolejnych liczb. 40 punktów." }
+    chance:    { short: "Szansa",  name: "Szansa",           rule: "Dowolny układ. Liczy się suma wszystkich pięciu kości." }
+    yatzy:     { short: "Generał", name: "Generał",          rule: "Wszystkie pięć kości z tą samą liczbą. 50 punktów." }
+    red:       { short: "Czerw.",  name: "Czerwony",         rule: "Zsumuj czerwone kości." }
+    green:     { short: "Ziel.",   name: "Zielony",          rule: "Zsumuj zielone kości." }
+    blue:      { short: "Nieb.",   name: "Niebieski",        rule: "Zsumuj niebieskie kości." }
+    colour_full: { short: "K. Full", name: "Kolorowy Full",  rule: "Trzy kości jednego koloru i dwie innego. 15 punktów." }
+    flush:     { short: "K. Gen.", name: "Kolorowy Generał", rule: "Wszystkie pięć kości w tym samym kolorze. 35 punktów." }
+
+modes:
+  eyebrow: Dwa sposoby gry
+  title: Klasyczny Generał i nowy, kolorowy sposób gry
+  classic_name: Klasyczny
+  classic_meta: 5 kremowych kości · 13 rund
+  classic_body: "Gra w kości, którą zna każdy. Rzucaj do trzech razy, zatrzymuj, co chcesz, i wypełnij trzynaście pól stritami, fullami i pięcioma jednakowymi. Zbierz 63 punkty w górnym rzędzie, a dostaniesz 35 punktów premii."
+  rainbow_name: Tęczowy
+  rainbow_meta: 3 kolory · 18 rund
+  rainbow_body: "Przy każdym rzucie każda kość losowo wypada też w kolorze czerwonym, zielonym lub niebieskim. To dodaje do tabeli wyników trzeci rząd, a w każdej turze daje drugi cel: liczby, kolory albo jedno i drugie."
+
+rainbow:
+  eyebrow: Tryb Tęczowy
+  title: Zupełnie nowy rząd do wypełnienia
+  intro: "Tryb Tęczowy zachowuje wszystkie pola klasycznego Generała i dodaje pięć nowych. Rzut bezużyteczny dla liczb może okazać się idealny dla kolorów, więc zawsze jest o co grać."
+  colours_title: Czerwony, zielony i niebieski
+  colours_body: "Zsumuj kości jednego koloru. Trzy zielone z liczbami 6, 5 i 4 dają 15 w polu Zielony."
+  colour_full_title: Kolorowy Full
+  colour_full_body: "Trzy kości jednego koloru i dwie innego. Wart 15 punktów."
+  flush_title: Kolorowy Generał
+  flush_body: "Wszystkie pięć kości w tym samym kolorze. Wart 35 punktów – i wart świętowania."
+  odds_note: "Każda kość ma równe szanse, by wypaść czerwona, zielona lub niebieska, bez względu na liczbę oczek."
+
+features:
+  eyebrow: W szczegółach
+  title: Jak prawdziwy stół do gry
+  items:
+    - icon: physics
+      title: Prawdziwe kości, prawdziwa fizyka
+      body: "Kości lecą, odbijają się od band, zderzają się ze sobą i w końcu zatrzymują. Liczy się ścianka, która wypadnie na górze."
+    - icon: flick
+      title: Przesuń, by rzucić
+      body: "Przesuń palcem w górę po stole, aby rzucić, albo stuknij Rzuć. Stuknij kość, aby odłożyć ją na stojak, i stuknij ją ponownie, aby ją przywrócić do gry."
+    - icon: sound
+      title: Dźwięk, który czujesz
+      body: "Każdy stukot i głuche uderzenie o sukno odpowiada temu, w co i jak mocno trafiła kość, a towarzyszą im dopasowane wibracje. Żadnych nagranych pętli."
+    - icon: scorebook
+      title: Notes, który myśli naprzód
+      body: "Każde wolne pole pokazuje złotem, ile punktów dałyby twoje kości w tej chwili. Wybierz pole, a potem stuknij ponownie, aby potwierdzić. Przytrzymaj dowolne pole, aby zobaczyć jego zasadę."
+    - icon: opponent
+      title: Wymagający przeciwnik komputerowy
+      body: "Komputer oblicza szanse przy każdym rzucie i dla każdego pola, a ty możesz patrzeć, jak zatrzymuje kości i wybiera pola. To godny rywal."
+    - icon: friends
+      title: Gra na jednym telefonie
+      body: "Do czterech graczy na jednym telefonie, w dowolnym składzie ludzi i komputerów. {app} zapamiętuje wasze imiona i na bieżąco liczy zwycięstwa."
+    - icon: offline
+      title: Graj, gdzie chcesz
+      body: "Bez konta, bez logowania i bez internetu. Gra zapisuje się na bieżąco, więc możesz do niej wrócić później."
+    - icon: languages
+      title: Mówi twoim językiem
+      body: "Każde słowo w grze przetłumaczono na 60 języków, więc każdy przy stole może grać w swoim języku."
+
+pricing:
+  eyebrow: Cennik
+  title: Graj za darmo. Odblokuj raz – na zawsze.
+  intro: "Wypróbuj za darmo każdy element gry. Jeśli wciągnie cię na dobre, odblokuj ją jednym zakupem – będzie twoja na zawsze, na wszystkich twoich urządzeniach."
+  free_name: Wersja darmowa
+  free_price: "Za darmo"
+  free_caption: Na dobry początek
+  free_items:
+    - Tryby Klasyczny i Tęczowy
+    - "Do {free_players} graczy, z komputerem lub ze znajomym"
+    - "Do {free_games} gier dziennie"
+    - Wszystkie funkcje, dźwięki i efekty
+  full_name: Pełna gra
+  full_price: Płacisz raz
+  full_caption: Jeden zakup w aplikacji. Twoja na zawsze.
+  full_items:
+    - Wszystko z wersji darmowej
+    - Do 4 graczy, ludzi lub komputerów
+    - Nieograniczona liczba gier, każdego dnia
+    - Wszystkie przyszłe aktualizacje w cenie
+  full_cta: Odblokuj w aplikacji
+  promise_title: Nasza obietnica
+  promise_items:
+    - Bez reklam. Ani teraz, ani nigdy.
+    - Bez subskrypcji i planów rocznych.
+    - Bez monet, klejnotów, energii i skrzynek z łupami.
+  price_note: "Przed zakupem App Store pokaże cenę w twojej walucie."
+
+faq:
+  eyebrow: Pytania
+  title: Warto wiedzieć
+  items:
+    - q: Czy gra jest naprawdę darmowa?
+      a: "Tak. Wersja darmowa ma oba tryby gry i wszystkie funkcje. Ogranicza się do {free_players} graczy i {free_games} gier dziennie. W żadnej wersji nie ma reklam."
+    - q: Co odblokowuje pełna wersja gry?
+      a: "Nieograniczoną liczbę gier i grę nawet w cztery osoby, na tak długo, jak masz aplikację. To jednorazowy zakup w aplikacji, a nie subskrypcja, a przyszłe aktualizacje są w cenie. App Store pokazuje cenę w twojej walucie."
+    - q: Jak grać w Generała?
+      a: "W każdej turze rzucasz pięcioma kośćmi do trzech razy, a między rzutami zatrzymujesz te, które chcesz. Potem wpisujesz wynik w jedno puste pole tabeli, np. full, strit albo Generał (pięć jednakowych). Gdy wszystkie pola są wypełnione, wygrywa najwyższa suma."
+    - q: Czym się różni klasyczny Generał od trybu Tęczowego?
+      a: "Klasyczny to dobrze znana gra na 13 rund z pięcioma kremowymi kośćmi. W trybie Tęczowym każda kość wypada też w kolorze czerwonym, zielonym lub niebieskim, a pięć dodatkowych pól punktuje kolory: Czerwony, Zielony, Niebieski, Kolorowy Full i Kolorowy Generał. Gra trwa 18 rund."
+    - q: Gra kupiona na innym iPhonie – czy trzeba płacić ponownie?
+      a: "Nie. Zaloguj się na to samo Konto Apple, otwórz {app} i stuknij Przywróć zakup. Pełna wersja od razu wróci."
+    - q: Jak działają tęczowe kości?
+      a: "W trybie Tęczowym przy każdym rzucie każda kość losowo wypada czerwona, zielona lub niebieska, z równymi szansami. Kolor nie ma nic wspólnego z liczbą oczek, więc czerwona szóstka wypada równie często jak niebieska."
+    - q: Czy mogę grać z komputerem?
+      a: "Tak. Każde miejsce przy stole może zająć człowiek lub komputer, więc możesz grać sam na sam z komputerem, ze znajomymi albo w mieszanym składzie. Komputer wybiera ruch, który daje najwyższy oczekiwany wynik."
+    - q: Czy mogę grać offline?
+      a: "Tak. {app} działa w pełni offline i nie wymaga zakładania konta."
+    - q: Na jakich urządzeniach działa gra?
+      a: "Na iPhonie z iOS 18 lub nowszym. Nie ma wersji na Androida."
+    - q: Jakie dane zbieracie?
+      a: "Bardzo niewiele i nic, co pozwalałoby cię zidentyfikować: anonimowe raporty o awariach, abyśmy mogli naprawiać błędy, oraz anonimowe liczniki, np. rozegranych gier, abyśmy mogli ulepszać grę. Nie ma reklam ani śledzenia."
+      link: privacy
+      link_text: Przeczytaj politykę prywatności
+
+cta:
+  title: Przysiądź się
+  body: "Stół już czeka. Pobierz {app} za darmo na iPhone'a i sprawdź, jak szybko wyrzucisz swojego pierwszego Kolorowego Generała."
+
+footer:
+  privacy: Prywatność
+  support: Pomoc
+  more_by: "Inne aplikacje: {developer}"
+  language: Język
+  copyright: "© {year} {developer}. Wszelkie prawa zastrzeżone."
+  trademark: "Apple, logo Apple i iPhone są znakami towarowymi Apple Inc., zastrzeżonymi w Stanach Zjednoczonych i innych krajach. App Store jest znakiem usługowym Apple Inc."
+
+privacy:
+  title: Polityka prywatności
+  meta_description: "Jak {app} postępuje z twoimi danymi: bez konta, bez reklam, bez śledzenia, tylko anonimowe raporty o awariach i anonimowe statystyki użycia."
+  updated: "Ostatnia aktualizacja: {date}"
+  body: |
+    <p><strong>W skrócie:</strong> {app} nie ma kont, reklam ani śledzenia. Twoje gry pozostają na twoim urządzeniu. Aplikacja wysyła anonimowe raporty o awariach, abyśmy mogli naprawiać problemy, oraz anonimowe statystyki użycia, abyśmy mogli ulepszać grę. Żadne z nich nie pozwala cię zidentyfikować.</p>
+
+    <h2>Kim jesteśmy</h2>
+    <p>Twórcą {app} jest {developer}, niezależny deweloper z Wielkiej Brytanii, który jest administratorem nielicznych danych opisanych w tym dokumencie.</p>
+
+    <h2>Co pozostaje na twoim urządzeniu</h2>
+    <p>Rozpoczęte gry, imiona graczy, wyniki, liczniki zwycięstw i ustawienia są przechowywane wyłącznie na twoim iPhonie. Nigdy ich nie widzimy.</p>
+
+    <h2>Raporty o awariach i błędach</h2>
+    <p>Jeśli {app} ulegnie awarii lub napotka błąd, wysyła raport do naszej usługi monitorowania błędów, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Raport zawiera wyłącznie dane techniczne: co poszło nie tak w kodzie, wersję aplikacji, model iPhone'a, wersję iOS i język. Nie zawiera twojego imienia i nazwiska, imion graczy, danych twojego Konta Apple, twojej lokalizacji ani identyfikatora reklamowego. Wykorzystujemy te raporty wyłącznie do wykrywania i naprawiania błędów i przechowujemy je nie dłużej niż 90 dni.</p>
+
+    <h2>Statystyki użycia</h2>
+    <p>Aby wiedzieć, które elementy gry sprawiają graczom najwięcej radości, {app} zlicza anonimowe zdarzenia, takie jak rozpoczęcie lub zakończenie gry, tryb gry i liczba graczy. Korzystamy z <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Niemcy) – usługi analitycznej, która stawia prywatność na pierwszym miejscu i została zaprojektowana tak, by nie mogła nikogo zidentyfikować. Zamiast identyfikatora urządzenia lub użytkownika otrzymuje ona losową wartość, która jest solona i haszowana na twoim iPhonie, więc nie da się jej powiązać z tobą. Usługa nie przechowuje też adresów IP. Statystyki nie są wykorzystywane do celów reklamowych, nie są łączone z innymi danymi i nie są nikomu udostępniane.</p>
+
+    <h2>Zakupy</h2>
+    <p>Odblokowanie pełnej wersji gry obsługuje w całości Apple za pośrednictwem App Store. Nigdy nie widzimy twoich danych płatniczych. Apple przekazuje aplikacji jedynie informację, czy odblokowanie zostało kupione.</p>
+
+    <h2>Czego nigdy nie robimy</h2>
+    <p>Nie wyświetlamy reklam, nie sprzedajemy danych, nie używamy identyfikatorów reklamowych, nie śledzimy cię w innych aplikacjach ani witrynach i nie prosimy o dostęp do kontaktów, zdjęć, lokalizacji, aparatu ani mikrofonu.</p>
+
+    <h2>Dzieci</h2>
+    <p>Aplikacja {app} jest odpowiednia dla osób w każdym wieku i nie zbiera żadnych danych osobowych od nikogo, w tym od dzieci.</p>
+
+    <h2>Ta witryna</h2>
+    <p>Ta witryna nie zapisuje plików cookie i nie używa narzędzi śledzących. Jest hostowana w usłudze GitHub Pages, która ze względów bezpieczeństwa prowadzi standardowe logi serwera, zawierające np. adresy IP. Zobacz <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">oświadczenie GitHub o ochronie prywatności</a>.</p>
+
+    <h2>Twoje prawa</h2>
+    <p>Ponieważ nie przechowujemy niczego, co pozwalałoby cię zidentyfikować, zwykle nie mamy czego ci pokazać, poprawić ani usunąć. Jeśli masz jakiekolwiek pytania dotyczące swoich danych, skontaktuj się z nami, korzystając z danych na naszej <a href="{support_url}">stronie pomocy</a>. Jeśli przebywasz w Wielkiej Brytanii lub UE, możesz również złożyć skargę do właściwego organu ochrony danych osobowych.</p>
+
+    <h2>Zmiany</h2>
+    <p>Jeśli ta polityka się zmieni, zaktualizujemy ją na tej stronie i zmienimy datę u góry.</p>
+
+support:
+  title: Pomoc
+  meta_description: "Pomoc dotycząca {app}: zasady Generała i trybu Tęczowego, przywracanie zakupu i kontakt z nami."
+  intro: "Coś nie działa albo masz pytanie o zasady? Większość odpowiedzi znajdziesz poniżej. Jeśli nie ma tu twojej, napisz do nas – odpowiemy najszybciej, jak to możliwe."
+  contact_title: Kontakt
+  contact_body: "Napisz do nas i podaj model iPhone'a oraz wersję iOS. Zrzut ekranu też się przyda."
+  contact_cta: Napisz do nas
+  contact_pending: "Adres e-mail pomocy technicznej pojawi się tutaj przed premierą."
+  restore_title: Przywracanie zakupu
+  restore_body: "Na nowym lub zresetowanym iPhonie otwórz {app}, otwórz menu i stuknij Przywróć zakup. Upewnij się, że używasz tego samego Konta Apple, na którym kupiono grę."
+  rules_title: Zasady
+  rules_body: "W każdej turze możesz rzucać do trzech razy. Między rzutami zatrzymaj dowolne kości i rzuć pozostałymi. Potem wpisz wynik w jedno puste pole, nawet jeśli oznacza to zero. Gdy wszystkie pola są wypełnione, wygrywa najwyższa suma. Za 63 lub więcej punktów w górnym rzędzie dostajesz 35 punktów premii, a każdy kolejny Generał po pierwszym (wartym 50) daje dodatkowe 100 punktów."
+  rules_rainbow: "Tryb Tęczowy dodaje pola Czerwony, Zielony, Niebieski, Kolorowy Full i Kolorowy Generał. W aplikacji przytrzymaj dowolne pole, aby zobaczyć jego zasadę."
+  back: "Powrót do {app}"
+
+notfound:
+  title: Nic tu nie ma
+  body: "Ta strona spadła ze stołu."
+  back: "Powrót do {app}"

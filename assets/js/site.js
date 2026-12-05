@@ -411,3 +411,30 @@
   newGame();
   relayout();
 })();
+
+/* Shrink text that must stay on one line just enough to fit, for languages with long words:
+   the one-word prices ("Free", "Pay once") and the scorecard's short box labels. */
+(function () {
+  var prices = document.querySelectorAll('.plan__price--word');
+  var labels = document.querySelectorAll('.tile__label');
+  if (!prices.length && !labels.length) return;
+  function textWidth(el) { var r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect().width; }
+  function fit() {
+    prices.forEach(function (el) {
+      el.style.fontSize = '';
+      var size = parseFloat(getComputedStyle(el).fontSize), guard = 40;
+      while (el.scrollWidth > el.clientWidth + 1 && size > 18 && guard--) { size *= 0.95; el.style.fontSize = size + 'px'; }
+    });
+    labels.forEach(function (el) {
+      el.style.fontSize = ''; el.style.letterSpacing = '';
+      var room = (el.parentElement.clientWidth || 0) - 6;
+      if (room <= 0 || textWidth(el) <= room) return;
+      el.style.letterSpacing = '0';
+      var size = parseFloat(getComputedStyle(el).fontSize), guard = 20;
+      while (textWidth(el) > room && size > 6 && guard--) { size *= 0.94; el.style.fontSize = size + 'px'; }
+    });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener('resize', fit);
+})();

@@ -1,0 +1,261 @@
+# Vietnamese. Mirrors the keys of en.yml.
+
+meta:
+  locale: vi_VN
+  title: "{app}: Game xúc xắc Yatzy miễn phí cho iPhone"
+  description: "Game xúc xắc Yatzy trên iPhone với xúc xắc 3D như thật. Luật cổ điển và chế độ Cầu vồng ba màu. Đấu với máy hoặc bạn bè. Miễn phí, offline, không quảng cáo."
+  og_title: "{app} · Năm xúc xắc. Ba màu. Một cú tung hoàn hảo."
+  og_description: "Trò chơi xúc xắc Yatzy kinh điển trên bàn chơi sang trọng, thêm chút sắc màu mới lạ. Miễn phí trên iPhone, không quảng cáo, trả một lần mở khóa tất cả."
+  og_image_alt: "Xúc xắc đỏ, xanh lá và xanh dương trên bàn chơi bằng gỗ óc chó phủ nỉ, bên cạnh cuốn sổ điểm bọc da"
+
+nav:
+  skip: Chuyển đến nội dung
+  home: "Trang chủ {app}"
+  sections: Các mục
+  play: Cách chơi
+  rainbow: Chế độ Cầu vồng
+  features: Chi tiết
+  pricing: Giá
+  faq: Hỏi đáp
+  get: Tải về
+  menu: Menu
+  close: Đóng
+
+store:
+  badge_alt: Tải về trên App Store
+  platform: Dành cho iPhone
+  language: Ngôn ngữ
+
+hero:
+  eyebrow: Trò chơi xúc xắc Yatzy, đẹp hơn bao giờ hết
+  tagline: Năm xúc xắc. Ba màu. Một cú tung hoàn hảo.
+  lede: "Yatzy trên iPhone, chơi trên một chiếc bàn sang trọng. Những viên xúc xắc sơn mài bóng loáng lăn trên mặt gỗ óc chó và nỉ, còn điểm của bạn được ghi bằng chữ vàng vào cuốn sổ điểm bọc da. Chơi Yatzy cổ điển, hoặc chuyển sang chế độ <em>Cầu vồng</em>, nơi mỗi viên xúc xắc còn ra thêm màu đỏ, xanh lá hoặc xanh dương."
+  free_note: "Chơi miễn phí · Mua một lần, mở khóa tất cả"
+  screenshot_alt: "Một ván đang diễn ra: sổ điểm ở phía trên, xúc xắc trên mặt nỉ ở giữa và hai viên được giữ lại trên giá"
+  scroll: Thử một lượt
+
+demo:
+  eyebrow: Thử một lượt
+  title: Tung ngay tại đây
+  intro: "Đây là một ván Rainbow Yatzy thật, chơi ngay trên trang này. Tung tối đa ba lần, chạm vào những viên xúc xắc bạn muốn giữ, rồi chọn một ô trên bảng điểm. Mỗi ô đều cho thấy số điểm bạn sẽ được với các viên xúc xắc hiện tại."
+  felt_hint: Chạm Tung để gieo xúc xắc
+  keep_hint: Chạm vào xúc xắc để giữ lại
+  kept: Đã giữ
+  roll: Tung
+  roll_again: Tung lại
+  rolls_left_3: Còn 3 lượt tung
+  rolls_left_2: Còn 2 lượt tung
+  rolls_left_1: Còn 1 lượt tung
+  rolls_left_0: Hết lượt tung
+  pick_box: Giờ hãy chọn một ô để ghi điểm
+  score_in: Ghi vào
+  round: Vòng
+  of: /
+  upper_bonus: Thưởng hàng trên
+  total: Tổng điểm
+  new_game: Ván mới
+  game_over_title: Ván đấu kết thúc
+  game_over_body: "Bạn được {score} điểm. Ứng dụng lưu lại những ván hay nhất của bạn, cho bạn đấu với máy và cho tối đa bốn người chơi lần lượt."
+  turn_cta: "Thấy thích chứ? Bản đầy đủ có xúc xắc 3D chân thực, âm thanh, đối thủ máy và chế độ chuyền máy cho tối đa bốn người."
+  dice_label: "Xúc xắc {n}: {value}, {colour}"
+  kept_label: đã giữ
+  colour_red: đỏ
+  colour_green: xanh lá
+  colour_blue: xanh dương
+  score_label: "{name}: {score} điểm"
+  scored_label: "{name}: đã ghi {score}"
+  bonus_yatzy: "Thưởng Yatzy +100"
+  categories:
+    ones:      { short: "Số 1", name: "Số một", rule: "Cộng tất cả các mặt một." }
+    twos:      { short: "Số 2", name: "Số hai", rule: "Cộng tất cả các mặt hai." }
+    threes:    { short: "Số 3", name: "Số ba", rule: "Cộng tất cả các mặt ba." }
+    fours:     { short: "Số 4", name: "Số bốn", rule: "Cộng tất cả các mặt bốn." }
+    fives:     { short: "Số 5", name: "Số năm", rule: "Cộng tất cả các mặt năm." }
+    sixes:     { short: "Số 6", name: "Số sáu", rule: "Cộng tất cả các mặt sáu." }
+    three_kind: { short: "Bộ 3", name: "Bộ 3 giống nhau", rule: "Ba xúc xắc giống nhau. Tính tổng cả năm xúc xắc." }
+    four_kind: { short: "Bộ 4", name: "Bộ 4 giống nhau", rule: "Bốn xúc xắc giống nhau. Tính tổng cả năm xúc xắc." }
+    full_house: { short: "Cù lũ", name: "Cù lũ", rule: "Ba viên cùng một số và hai viên cùng số khác. Được 25 điểm." }
+    small_straight: { short: "S. nhỏ", name: "Sảnh nhỏ", rule: "Bốn số liên tiếp. Được 30 điểm." }
+    large_straight: { short: "S. lớn", name: "Sảnh lớn", rule: "Năm số liên tiếp. Được 40 điểm." }
+    chance:    { short: "Cơ hội", name: "Cơ hội", rule: "Gì cũng được. Tính tổng cả năm xúc xắc." }
+    yatzy:     { short: "Yatzy", name: "Yatzy", rule: "Cả năm xúc xắc cùng một số. Được 50 điểm." }
+    red:       { short: "Đỏ", name: "Đỏ", rule: "Cộng các xúc xắc đỏ." }
+    green:     { short: "Lục", name: "Lục", rule: "Cộng các xúc xắc xanh lá." }
+    blue:      { short: "Lam", name: "Lam", rule: "Cộng các xúc xắc xanh dương." }
+    colour_full: { short: "Cù lũ", name: "Cù lũ màu", rule: "Ba xúc xắc cùng một màu và hai viên cùng màu khác. Được 15 điểm." }
+    flush:     { short: "Y. màu", name: "Yatzy màu", rule: "Cả năm xúc xắc cùng màu. Được 35 điểm." }
+
+modes:
+  eyebrow: Hai cách chơi
+  title: Yatzy cổ điển, và một cách chơi mới đầy sắc màu
+  classic_name: Cổ điển
+  classic_meta: 5 xúc xắc ngà · 13 vòng
+  classic_body: "Trò chơi xúc xắc ai cũng biết. Tung tối đa ba lần, giữ lại những viên bạn ưng, rồi lấp đầy mười ba ô bằng sảnh, cù lũ và năm viên giống nhau. Đạt 63 điểm ở hàng trên để nhận thưởng 35 điểm."
+  rainbow_name: Cầu vồng
+  rainbow_meta: 3 màu · 18 vòng
+  rainbow_body: "Ở mỗi lần tung, mỗi viên xúc xắc còn ngẫu nhiên ra màu đỏ, xanh lá hoặc xanh dương. Bảng điểm vì thế có thêm hàng thứ ba, và mỗi lượt bạn có thêm một mục tiêu để theo đuổi: số, màu, hoặc cả hai."
+
+rainbow:
+  eyebrow: Chế độ Cầu vồng
+  title: Thêm cả một hàng mới để chinh phục
+  intro: "Chế độ Cầu vồng giữ nguyên mọi ô của Yatzy cổ điển và thêm năm ô nữa. Một lần tung vô dụng với các con số lại có thể hoàn hảo cho màu sắc, nên lúc nào cũng có thứ đáng để nhắm tới."
+  colours_title: Đỏ, lục và lam
+  colours_body: "Cộng các xúc xắc cùng một màu. Ba viên xanh lá ra 6, 5 và 4 được 15 điểm ở ô Lục."
+  colour_full_title: Cù lũ màu
+  colour_full_body: "Ba xúc xắc cùng một màu và hai viên cùng màu khác. Được 15 điểm."
+  flush_title: Yatzy màu
+  flush_body: "Cả năm xúc xắc cùng màu. Được 35 điểm, kèm một màn ăn mừng hoành tráng."
+  odds_note: "Mỗi viên xúc xắc có khả năng ra đỏ, xanh lá hay xanh dương như nhau, bất kể nó ra số mấy."
+
+features:
+  eyebrow: Từng chi tiết
+  title: Chăm chút như một bàn chơi thực thụ
+  items:
+    - icon: physics
+      title: Xúc xắc thật, vật lý thật
+      body: "Xúc xắc được tung ra, nảy vào thành bàn, va vào nhau rồi dừng lại. Mặt nào ngửa lên trên là mặt bạn được tính điểm."
+    - icon: flick
+      title: Vuốt để tung
+      body: "Vuốt lên trên mặt bàn để tung, hoặc chạm Tung. Chạm vào một viên để giữ nó trên giá, chạm lần nữa để trả nó về."
+    - icon: sound
+      title: Âm thanh chạm đến cảm giác
+      body: "Mỗi tiếng lách cách, mỗi tiếng rơi trên nỉ đều được tạo ra theo đúng thứ mà từng viên xúc xắc va vào và lực va mạnh hay nhẹ, kèm phản hồi rung tương ứng. Không có đoạn âm thanh thu sẵn lặp đi lặp lại."
+    - icon: scorebook
+      title: Sổ điểm biết tính trước
+      body: "Mỗi ô còn trống đều hiện bằng chữ vàng số điểm mà xúc xắc của bạn sẽ được ngay lúc này. Chọn một ô, rồi chạm lần nữa để xác nhận. Nhấn giữ ô bất kỳ để xem luật của ô đó."
+    - icon: opponent
+      title: Đối thủ máy sắc sảo
+      body: "Máy tính toán xác suất cho mọi lần tung và mọi ô, và bạn có thể xem nó giữ xúc xắc và chọn ô ghi điểm khi chơi. Một đối thủ thực sự đáng gờm."
+    - icon: friends
+      title: Chuyền máy cùng chơi
+      body: "Tối đa bốn người chơi trên một chiếc điện thoại, kết hợp người và máy tùy ý. {app} nhớ tên của mọi người và ghi lại số trận thắng của từng người."
+    - icon: offline
+      title: Chơi ở bất cứ đâu
+      body: "Không cần tài khoản, không cần đăng nhập, không cần kết nối mạng. Ván chơi được tự động lưu liên tục, nên bạn có thể chơi tiếp bất cứ lúc nào."
+    - icon: languages
+      title: Nói ngôn ngữ của bạn
+      body: "Mọi từ ngữ trong trò chơi đều được dịch sang 60 ngôn ngữ, để ai ngồi quanh bàn cũng được chơi bằng tiếng của mình."
+
+pricing:
+  eyebrow: Giá
+  title: Chơi miễn phí. Mở khóa một lần, dùng trọn đời.
+  intro: "Trải nghiệm mọi phần của trò chơi hoàn toàn miễn phí. Nếu bạn đã mê, hãy mở khóa bằng một lần mua duy nhất và trò chơi là của bạn mãi mãi, trên mọi thiết bị của bạn."
+  free_name: Miễn phí
+  free_price: "Miễn phí"
+  free_caption: Để chơi thử
+  free_items:
+    - Chế độ Cổ điển và Cầu vồng
+    - "Tối đa {free_players} người chơi, đấu với máy hoặc bạn bè"
+    - "{free_games} ván mỗi ngày"
+    - Mọi tính năng, âm thanh và màn ăn mừng
+  full_name: Bản đầy đủ
+  full_price: Trả một lần
+  full_caption: Một lần mua trong ứng dụng duy nhất. Của bạn trọn đời.
+  full_items:
+    - Mọi thứ trong bản miễn phí
+    - Tối đa 4 người chơi, người hoặc máy
+    - Chơi không giới hạn mỗi ngày
+    - Bao gồm mọi bản cập nhật sau này
+  full_cta: Mở khóa trong ứng dụng
+  promise_title: Cam kết của chúng tôi
+  promise_items:
+    - Không quảng cáo. Bây giờ không, mãi mãi cũng không.
+    - Không gói đăng ký hay gói theo năm.
+    - Không xu, đá quý, năng lượng hay hộp quà ngẫu nhiên.
+  price_note: "App Store sẽ hiển thị giá bằng đơn vị tiền tệ của bạn trước khi mua."
+
+faq:
+  eyebrow: Câu hỏi
+  title: Điều bạn nên biết
+  items:
+    - q: Có thật sự miễn phí không?
+      a: "Có. Bản miễn phí có cả hai chế độ chơi và mọi tính năng, chỉ giới hạn {free_players} người chơi và {free_games} ván mỗi ngày. Cả hai phiên bản đều không có quảng cáo."
+    - q: Bản đầy đủ mở khóa những gì?
+      a: "Chơi không giới hạn và tối đa bốn người chơi, chừng nào bạn còn giữ ứng dụng. Đây là một lần mua trong ứng dụng duy nhất, không phải gói đăng ký, và đã bao gồm các bản cập nhật sau này. App Store hiển thị giá bằng đơn vị tiền tệ của bạn."
+    - q: Cách chơi Yatzy như thế nào?
+      a: "Mỗi lượt, bạn tung năm viên xúc xắc tối đa ba lần, giữ lại những viên bạn muốn giữa các lần tung. Sau đó ghi điểm vào một ô trống trên bảng điểm, chẳng hạn cù lũ, sảnh hay Yatzy (năm viên giống nhau). Khi mọi ô đã được lấp đầy, ai có tổng điểm cao nhất sẽ thắng."
+    - q: Yatzy cổ điển và Cầu vồng khác nhau thế nào?
+      a: "Cổ điển là ván 13 vòng quen thuộc với năm viên xúc xắc màu ngà. Ở chế độ Cầu vồng, mỗi viên xúc xắc còn ra thêm màu đỏ, xanh lá hoặc xanh dương, và có thêm năm ô tính điểm theo màu: Đỏ, Lục, Lam, Cù lũ màu và Yatzy màu. Một ván kéo dài 18 vòng."
+    - q: Tôi đã mua trên iPhone khác. Có phải trả tiền lại không?
+      a: "Không. Mở {app} khi đang đăng nhập cùng một Tài khoản Apple và chạm Khôi phục giao dịch mua. Quyền mở khóa của bạn sẽ quay lại ngay."
+    - q: Xúc xắc cầu vồng hoạt động thế nào?
+      a: "Ở chế độ Cầu vồng, mỗi lần tung, mỗi viên xúc xắc ngẫu nhiên ra màu đỏ, xanh lá hoặc xanh dương với khả năng như nhau. Màu sắc không liên quan gì đến con số, nên một viên 6 đỏ cũng dễ ra như một viên 6 xanh dương."
+    - q: Có chơi với máy được không?
+      a: "Được. Mỗi ghế đều có thể là người hoặc máy, nên bạn có thể chơi một mình với máy, chơi cùng bạn bè, hoặc cả hai. Máy luôn chọn nước đi có điểm kỳ vọng cao nhất."
+    - q: Có chơi offline được không?
+      a: "Được. {app} chơi hoàn toàn offline và không cần tài khoản."
+    - q: Trò chơi chạy trên thiết bị nào?
+      a: "iPhone chạy iOS 18 trở lên. Không có phiên bản Android."
+    - q: Trò chơi thu thập dữ liệu gì?
+      a: "Rất ít, và không có gì nhận dạng được bạn: báo cáo sự cố ẩn danh để chúng tôi sửa lỗi, và số liệu đếm ẩn danh như số ván đã chơi để chúng tôi cải thiện trò chơi. Không quảng cáo và không theo dõi."
+      link: privacy
+      link_text: Đọc chính sách quyền riêng tư
+
+cta:
+  title: Mời bạn ngồi vào bàn
+  body: "Bàn chơi đã sẵn sàng. Tải {app} miễn phí trên iPhone và xem bạn mất bao lâu để tung được Yatzy màu đầu tiên."
+
+footer:
+  privacy: Quyền riêng tư
+  support: Hỗ trợ
+  more_by: "Thêm từ {developer}"
+  language: Ngôn ngữ
+  copyright: "Bản quyền © {year} {developer}"
+  trademark: "Apple, logo Apple và iPhone là nhãn hiệu của Apple Inc., đã được đăng ký tại Hoa Kỳ và các quốc gia khác. App Store là nhãn hiệu dịch vụ của Apple Inc."
+
+privacy:
+  title: Chính sách quyền riêng tư
+  meta_description: "Cách {app} xử lý dữ liệu của bạn: không tài khoản, không quảng cáo, không theo dõi, chỉ có báo cáo sự cố và số liệu sử dụng ẩn danh."
+  updated: "Cập nhật lần cuối: {date}"
+  body: |
+    <p><strong>Tóm tắt:</strong> {app} không có tài khoản, không quảng cáo và không theo dõi. Các ván chơi của bạn chỉ nằm trên thiết bị của bạn. Ứng dụng gửi báo cáo sự cố ẩn danh để chúng tôi khắc phục sự cố, và số liệu sử dụng ẩn danh để chúng tôi cải thiện trò chơi. Không loại dữ liệu nào trong số này có thể nhận dạng được bạn.</p>
+
+    <h2>Chúng tôi là ai</h2>
+    <p>{app} được phát triển bởi {developer}, một nhà phát triển độc lập tại Vương quốc Anh, đồng thời là bên kiểm soát dữ liệu đối với lượng dữ liệu nhỏ được mô tả tại đây.</p>
+
+    <h2>Những gì chỉ lưu trên thiết bị của bạn</h2>
+    <p>Các ván đang chơi dở, tên người chơi, điểm số, số trận thắng và cài đặt của bạn chỉ được lưu trên iPhone của bạn. Chúng tôi không bao giờ thấy những dữ liệu này.</p>
+
+    <h2>Báo cáo sự cố và lỗi</h2>
+    <p>Nếu {app} bị sự cố hoặc gặp lỗi, ứng dụng sẽ gửi báo cáo đến dịch vụ giám sát lỗi của chúng tôi là <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Báo cáo chỉ chứa thông tin kỹ thuật: lỗi xảy ra ở đâu trong mã, phiên bản ứng dụng, kiểu máy iPhone, phiên bản iOS và ngôn ngữ của bạn. Báo cáo không bao gồm tên của bạn, tên người chơi, Tài khoản Apple, vị trí của bạn hay mã nhận dạng quảng cáo. Chúng tôi chỉ dùng các báo cáo này để tìm và sửa lỗi, và lưu giữ chúng không quá 90 ngày.</p>
+
+    <h2>Thống kê sử dụng</h2>
+    <p>Để biết người chơi yêu thích những phần nào của trò chơi, {app} đếm các sự kiện ẩn danh, chẳng hạn một ván được bắt đầu hay kết thúc, chế độ chơi và số người chơi. Chúng tôi sử dụng <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Đức), một dịch vụ phân tích đặt quyền riêng tư lên hàng đầu, được thiết kế để không thể nhận dạng bất kỳ ai. Thay vì mã nhận dạng thiết bị hay người dùng, dịch vụ này nhận một giá trị ngẫu nhiên đã được thêm salt và băm (hash) ngay trên iPhone của bạn, nên không thể truy ngược về bạn, và dịch vụ không lưu địa chỉ IP. Các số liệu này không được dùng cho quảng cáo, không được kết hợp với dữ liệu khác và không được chia sẻ với bất kỳ ai khác.</p>
+
+    <h2>Giao dịch mua</h2>
+    <p>Việc mở khóa bản đầy đủ do Apple xử lý hoàn toàn thông qua App Store. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn. Apple chỉ cho ứng dụng biết quyền mở khóa đã được mua hay chưa.</p>
+
+    <h2>Những điều chúng tôi không bao giờ làm</h2>
+    <p>Chúng tôi không hiển thị quảng cáo, không bán dữ liệu, không sử dụng mã nhận dạng quảng cáo, không theo dõi bạn trên các ứng dụng hay trang web khác, và không yêu cầu quyền truy cập danh bạ, ảnh, vị trí, camera hay micrô của bạn.</p>
+
+    <h2>Trẻ em</h2>
+    <p>{app} phù hợp với mọi lứa tuổi và không thu thập thông tin cá nhân của bất kỳ ai, kể cả trẻ em.</p>
+
+    <h2>Trang web này</h2>
+    <p>Trang web này không đặt cookie và không dùng công cụ theo dõi nào. Trang được lưu trữ trên GitHub Pages, dịch vụ này lưu nhật ký máy chủ tiêu chuẩn, chẳng hạn địa chỉ IP, vì mục đích bảo mật. Xem <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">tuyên bố về quyền riêng tư của GitHub</a>.</p>
+
+    <h2>Quyền của bạn</h2>
+    <p>Vì chúng tôi không lưu giữ bất cứ thứ gì nhận dạng được bạn, nên thông thường không có dữ liệu nào để chúng tôi cung cấp, chỉnh sửa hay xóa. Nếu bạn có bất kỳ câu hỏi nào về dữ liệu của mình, hãy liên hệ với chúng tôi qua thông tin trên <a href="{support_url}">trang hỗ trợ</a>. Nếu bạn ở Vương quốc Anh hoặc EU, bạn cũng có thể khiếu nại với cơ quan bảo vệ dữ liệu nơi bạn sinh sống.</p>
+
+    <h2>Thay đổi</h2>
+    <p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật tại đây và thay đổi ngày ở đầu trang.</p>
+
+support:
+  title: Hỗ trợ
+  meta_description: "Trợ giúp về {app}: cách chơi Yatzy và chế độ Cầu vồng, khôi phục giao dịch mua và cách liên hệ với chúng tôi."
+  intro: "Có gì đó không hoạt động, hay bạn thắc mắc về luật chơi? Phần lớn câu trả lời nằm ngay bên dưới. Nếu chưa tìm thấy, hãy liên hệ và chúng tôi sẽ trả lời sớm nhất có thể."
+  contact_title: Liên hệ
+  contact_body: "Hãy gửi email cho chúng tôi và cho biết bạn đang dùng iPhone nào, phiên bản iOS nào. Kèm ảnh chụp màn hình thì càng tốt."
+  contact_cta: Gửi email hỗ trợ
+  contact_pending: "Địa chỉ email hỗ trợ sẽ được bổ sung tại đây trước khi ra mắt."
+  restore_title: Khôi phục giao dịch mua
+  restore_body: "Trên iPhone mới hoặc vừa đặt lại, hãy mở {app}, mở menu và chạm Khôi phục giao dịch mua. Hãy đảm bảo bạn đã đăng nhập bằng Tài khoản Apple đã dùng để mua."
+  rules_title: Luật chơi
+  rules_body: "Mỗi lượt, tung tối đa ba lần. Giữa các lần tung, giữ lại những viên bạn muốn và tung các viên còn lại. Sau đó ghi điểm vào một ô trống, kể cả khi phải nhận điểm 0. Khi mọi ô đã đầy, ai có tổng điểm cao nhất sẽ thắng. Đạt từ 63 điểm trở lên ở hàng trên để được thưởng 35 điểm, và mỗi Yatzy thêm sau Yatzy 50 điểm đầu tiên được cộng thêm 100 điểm."
+  rules_rainbow: "Chế độ Cầu vồng thêm các ô Đỏ, Lục, Lam, Cù lũ màu và Yatzy màu. Trong ứng dụng, nhấn giữ ô bất kỳ để xem luật của ô đó."
+  back: "Quay lại {app}"
+
+notfound:
+  title: Không có gì ở đây
+  body: "Trang này đã lăn khỏi bàn mất rồi."
+  back: "Quay lại {app}"

@@ -1,0 +1,261 @@
+# Simplified Chinese (mainland China). Mirrors en.yml key for key.
+
+meta:
+  locale: zh_CN
+  title: "{app}｜iPhone 免费快艇骰子游戏"
+  description: "在 iPhone 上用逼真的 3D 骰子玩快艇骰子（Yatzy）。经典规则之外，还有红、绿、蓝三色骰子的彩虹模式。可与电脑或好友对战，免费、离线、无广告。"
+  og_title: "{app} · 五颗骰子。三种颜色。一次完美投掷。"
+  og_description: "在奢华游戏桌上畅玩经典 Yatzy 骰子游戏，再添一抹缤纷色彩。iPhone 免费下载，无广告，一次付费解锁全部内容。"
+  og_image_alt: "胡桃木与绒布游戏桌上的红、绿、蓝三色骰子，旁边是一本皮革记分册"
+
+nav:
+  skip: "跳到正文"
+  home: "{app} 首页"
+  sections: "栏目"
+  play: "玩法"
+  rainbow: "彩虹模式"
+  features: "细节"
+  pricing: "价格"
+  faq: "常见问题"
+  get: "下载"
+  menu: "菜单"
+  close: "关闭"
+
+store:
+  badge_alt: "在 App Store 下载"
+  platform: "适用于 iPhone"
+  language: "语言"
+
+hero:
+  eyebrow: "精心打造的 Yatzy 骰子游戏"
+  tagline: "五颗骰子。三种颜色。一次完美投掷。"
+  lede: "在奢华游戏桌上畅玩 iPhone 版 Yatzy。光亮的漆面骰子在胡桃木与绒布间翻滚，你的得分以烫金字迹写进皮革记分册。你可以玩经典 Yatzy，也可以切换到<em>彩虹</em>模式：每颗骰子还会随机落成红、绿或蓝色。"
+  free_note: "免费畅玩 · 一次购买解锁全部"
+  screenshot_alt: "对局进行中：上方是记分册，中间的绒布上是骰子，骰架上保留着两颗骰子"
+  scroll: "试玩一回合"
+
+demo:
+  eyebrow: "试玩一回合"
+  title: "就在这里掷骰"
+  intro: "这是一局真正的 Rainbow Yatzy，直接在本页上玩。每回合最多掷三次，轻点想保留的骰子，然后在记分卡上选一个格子。每个格子都会显示当前骰子能得几分。"
+  felt_hint: "轻点“掷骰”投出骰子"
+  keep_hint: "轻点骰子即可保留"
+  kept: "已保留"
+  roll: "掷骰"
+  roll_again: "再掷一次"
+  rolls_left_3: "剩余 3 次投掷"
+  rolls_left_2: "剩余 2 次投掷"
+  rolls_left_1: "剩余 1 次投掷"
+  rolls_left_0: "投掷次数已用完"
+  pick_box: "现在选择一个格子记分"
+  score_in: "计入"
+  round: "回合"
+  of: "/"
+  upper_bonus: "上半区奖励"
+  total: "总计"
+  new_game: "新游戏"
+  game_over_title: "游戏结束"
+  game_over_body: "你得了 {score} 分。完整 App 会记录你的最佳成绩，让你和电脑对手一较高下，还支持最多四人轮流游戏。"
+  turn_cta: "玩得开心吗？完整 App 拥有逼真的 3D 骰子、音效和电脑对手，还支持最多四人传着手机轮流玩。"
+  dice_label: "骰子 {n}：{value} 点，{colour}"
+  kept_label: "已保留"
+  colour_red: "红色"
+  colour_green: "绿色"
+  colour_blue: "蓝色"
+  score_label: "{name}：{score} 分"
+  scored_label: "{name}：已记 {score} 分"
+  bonus_yatzy: "Yatzy 奖分 +100"
+  categories:
+    ones:      { short: "一点", name: "一点", rule: "把所有一点相加。" }
+    twos:      { short: "二点", name: "二点", rule: "把所有二点相加。" }
+    threes:    { short: "三点", name: "三点", rule: "把所有三点相加。" }
+    fours:     { short: "四点", name: "四点", rule: "把所有四点相加。" }
+    fives:     { short: "五点", name: "五点", rule: "把所有五点相加。" }
+    sixes:     { short: "六点", name: "六点", rule: "把所有六点相加。" }
+    three_kind: { short: "三同", name: "三同", rule: "至少三颗骰子相同。记五颗骰子的总和。" }
+    four_kind: { short: "四同", name: "四同", rule: "至少四颗骰子相同。记五颗骰子的总和。" }
+    full_house: { short: "葫芦", name: "葫芦", rule: "一种点数三颗，另一种点数两颗。得 25 分。" }
+    small_straight: { short: "小顺", name: "小顺", rule: "四个连续点数。得 30 分。" }
+    large_straight: { short: "大顺", name: "大顺", rule: "五个连续点数。得 40 分。" }
+    chance:    { short: "机会", name: "机会", rule: "任意组合。记五颗骰子的总和。" }
+    yatzy:     { short: "快手棋", name: "快手棋", rule: "五颗骰子点数全部相同。得 50 分。" }
+    red:       { short: "红色", name: "红色", rule: "把红色骰子相加。" }
+    green:     { short: "绿色", name: "绿色", rule: "把绿色骰子相加。" }
+    blue:      { short: "蓝色", name: "蓝色", rule: "把蓝色骰子相加。" }
+    colour_full: { short: "彩色葫芦", name: "彩色葫芦", rule: "一种颜色三颗，另一种颜色两颗。得 15 分。" }
+    flush:     { short: "彩色快手棋", name: "彩色快手棋", rule: "五颗骰子颜色全部相同。得 35 分。" }
+
+modes:
+  eyebrow: "两种玩法"
+  title: "经典 Yatzy，外加缤纷新玩法"
+  classic_name: "经典"
+  classic_meta: "5 颗象牙色骰子 · 13 回合"
+  classic_body: "人人都熟悉的骰子游戏。最多掷三次，留下想要的骰子，用顺子、葫芦和五颗相同填满十三个格子。上半区凑满 63 分，即可获得 35 分奖励。"
+  rainbow_name: "彩虹"
+  rainbow_meta: "3 种颜色 · 18 回合"
+  rainbow_body: "每次投掷，每颗骰子还会随机落成红、绿或蓝色。记分卡因此多出第三行，每回合也多了一个追求的目标：点数、颜色，还是两者兼得？"
+
+rainbow:
+  eyebrow: "彩虹模式"
+  title: "整整一行新格子，等你来填"
+  intro: "彩虹模式保留经典 Yatzy 的全部格子，并新增五个。一把凑不成点数组合的骰子，也许正好是完美的颜色组合，所以每一把都有值得争取的目标。"
+  colours_title: "红、绿、蓝"
+  colours_body: "把同一种颜色的骰子点数相加。三颗绿色骰子分别是 6、5、4，就能在“绿色”格得 15 分。"
+  colour_full_title: "彩色葫芦"
+  colour_full_body: "一种颜色三颗，另一种颜色两颗。得 15 分。"
+  flush_title: "彩色快手棋"
+  flush_body: "五颗骰子颜色全部相同。得 35 分，还会迎来一场庆祝。"
+  odds_note: "无论掷出几点，每颗骰子是红、绿、蓝色的概率都完全相同。"
+
+features:
+  eyebrow: "匠心细节"
+  title: "照着真正的游戏桌打造"
+  items:
+    - icon: physics
+      title: "真实骰子，真实物理"
+      body: "骰子被掷出后会撞上桌边、相互碰撞，最后稳稳停下。朝上的那一面，就是你的得分。"
+    - icon: flick
+      title: "轻扫掷骰"
+      body: "在桌面上向上轻扫即可掷骰，也可以轻点“掷骰”。轻点骰子可将它放上骰架保留，再点一次就能放回。"
+    - icon: sound
+      title: "声声入耳，触手可感"
+      body: "每一声清脆碰撞、每一下落在绒布上的闷响，都会根据骰子撞到了什么、撞得多重实时生成，并配有相应的触感反馈。没有任何预先录制的循环音效。"
+    - icon: scorebook
+      title: "会预判的记分册"
+      body: "每个空格都会用金色显示当前骰子能得的分数。选中一个格子，再点一次即可确认。长按任意格子，就能查看它的规则。"
+    - icon: opponent
+      title: "精明的电脑对手"
+      body: "电脑会为每次投掷、每个格子计算概率，你还能看着它一边玩一边保留骰子、选择记分。绝对是值得一战的对手。"
+    - icon: friends
+      title: "同机轮流玩"
+      body: "一部手机最多四人同玩，真人与电脑玩家可任意搭配。{app} 会记住你们的名字，并持续记录每个人的胜场。"
+    - icon: offline
+      title: "随时随地畅玩"
+      body: "无需账户，无需登录，无需联网。游戏进度随时自动保存，下次可以接着玩。"
+    - icon: languages
+      title: "说你的语言"
+      body: "游戏中的每一个字都已翻译成 60 种语言，围坐桌边的每个人都能用自己的语言来玩。"
+
+pricing:
+  eyebrow: "价格"
+  title: "免费畅玩。一次解锁，终身拥有。"
+  intro: "游戏的每个部分都能免费试玩。如果玩上了瘾，只需一次购买即可解锁，在你的所有设备上永久拥有。"
+  free_name: "免费"
+  free_price: "免费"
+  free_caption: "先来试试"
+  free_items:
+    - "经典与彩虹两种模式"
+    - "最多 {free_players} 名玩家，可与电脑或好友对战"
+    - "每天 {free_games} 局"
+    - "全部功能、音效与庆祝动画"
+  full_name: "完整版"
+  full_price: "一次付费"
+  full_caption: "单次 App 内购买，终身拥有。"
+  full_items:
+    - "包含免费版的全部内容"
+    - "最多 4 名玩家，真人或电脑均可"
+    - "每天不限局数"
+    - "包含今后的所有更新"
+  full_cta: "在 App 内解锁"
+  promise_title: "我们的承诺"
+  promise_items:
+    - "没有广告。现在没有，以后也不会有。"
+    - "没有订阅，也没有年度套餐。"
+    - "没有金币、宝石、体力，也没有开箱抽奖。"
+  price_note: "购买前，App Store 会以你所在地区的货币显示价格。"
+
+faq:
+  eyebrow: "问题"
+  title: "你可能想知道"
+  items:
+    - q: "真的免费吗？"
+      a: "是的。免费版包含两种游戏模式和全部功能，只是限制为最多 {free_players} 名玩家、每天 {free_games} 局。两个版本都没有广告。"
+    - q: "完整版解锁了什么？"
+      a: "只要你还保留着这个 App，就能无限畅玩，最多 4 人同玩。这是单次 App 内购买，不是订阅，并包含今后的所有更新。App Store 会以你所在地区的货币显示价格。"
+    - q: "快艇骰子（Yatzy）怎么玩？"
+      a: "每回合最多掷五颗骰子三次，两次投掷之间可保留任意骰子。然后把骰子记入记分卡上的一个空格，比如葫芦、顺子或快手棋（五颗点数相同）。所有格子都填满后，总分最高者获胜。"
+    - q: "经典 Yatzy 和彩虹模式有什么区别？"
+      a: "经典模式就是大家熟悉的 13 回合玩法，使用五颗象牙色骰子。在彩虹模式中，每颗骰子还会随机落成红、绿或蓝色，并新增五个按颜色计分的格子：红色、绿色、蓝色、彩色葫芦和彩色快手棋。一局共 18 回合。"
+    - q: "在另一部 iPhone 上买过了，还要再付钱吗？"
+      a: "不用。使用同一个 Apple 账户登录，打开 {app}，轻点“恢复购买”，解锁内容就会立即恢复。"
+    - q: "彩虹骰子是怎么回事？"
+      a: "在彩虹模式中，每次投掷时，每颗骰子都会随机落成红、绿或蓝色，三种颜色的概率相同。颜色和点数毫无关系，所以掷出红色 6 点和蓝色 6 点的概率完全一样。"
+    - q: "可以和电脑对战吗？"
+      a: "可以。每个座位都可以设为真人或电脑玩家，你可以独自对战电脑、和朋友一起玩，或者两者兼有。电脑总会选择期望得分最高的走法。"
+    - q: "可以离线玩吗？"
+      a: "可以。{app} 完全支持离线游戏，也不需要账户。"
+    - q: "支持哪些设备？"
+      a: "支持运行 iOS 18 或更高版本的 iPhone。没有 Android 版本。"
+    - q: "会收集哪些数据？"
+      a: "极少，而且不会收集任何能识别你身份的信息：只有用于修复错误的匿名崩溃报告，以及用于改进游戏的匿名统计（例如游戏局数）。没有广告，也没有跟踪。"
+      link: privacy
+      link_text: "阅读隐私政策"
+
+cta:
+  title: "请入座"
+  body: "游戏桌已为你备好。在 iPhone 上免费下载 {app}，看看你要多久才能掷出第一个彩色快手棋。"
+
+footer:
+  privacy: "隐私"
+  support: "支持"
+  more_by: "{developer} 的更多作品"
+  language: "语言"
+  copyright: "版权所有 © {year} {developer}"
+  trademark: "Apple、Apple 标志和 iPhone 是 Apple Inc. 在美国及其他国家和地区注册的商标。App Store 是 Apple Inc. 的服务商标。"
+
+privacy:
+  title: "隐私政策"
+  meta_description: "{app} 如何处理你的数据：无需账户、无广告、无跟踪，仅发送匿名崩溃报告和匿名使用统计。"
+  updated: "最后更新：{date}"
+  body: |
+    <p><strong>简而言之：</strong>{app} 没有账户、没有广告，也没有跟踪。你的游戏数据只保存在你的设备上。App 会发送匿名崩溃报告，以便我们修复问题；还会发送匿名使用统计，以便我们改进游戏。两者都无法识别你的身份。</p>
+
+    <h2>我们是谁</h2>
+    <p>{app} 由英国独立开发者 {developer} 开发。{developer} 是本政策所述少量数据的数据控制者。</p>
+
+    <h2>保存在你设备上的内容</h2>
+    <p>进行中的游戏、玩家名称、得分、胜场记录和设置仅保存在你的 iPhone 上。我们永远看不到这些内容。</p>
+
+    <h2>崩溃和错误报告</h2>
+    <p>如果 {app} 崩溃或出错，它会向我们的错误监控服务 <a href="https://sentry.io">Sentry</a>（Functional Software, Inc.）发送一份报告。报告只包含技术信息：代码中出了什么问题、App 版本、你的 iPhone 机型、iOS 版本和语言。报告不包含你的姓名、玩家名称、Apple 账户、位置或广告标识符。我们仅将这些报告用于查找和修复错误，保留时间不超过 90 天。</p>
+
+    <h2>使用统计</h2>
+    <p>为了解大家喜欢游戏的哪些部分，{app} 会统计匿名事件，例如游戏的开始或结束、游戏模式和玩家人数。我们使用的是 <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>（TelemetryDeck GmbH，德国），这是一项隐私优先的分析服务，其设计决定了它无法识别任何人。它接收的不是设备 ID 或用户 ID，而是一个在你的 iPhone 上经过加盐和哈希处理的随机值，因此无法追溯到你本人；它也不会存储 IP 地址。这些统计数据不会用于广告，不会与其他数据合并，也不会与任何第三方共享。</p>
+
+    <h2>购买</h2>
+    <p>完整版解锁完全由 Apple 通过 App Store 处理。我们永远看不到你的付款信息。Apple 只会告诉 App 是否已购买解锁。</p>
+
+    <h2>我们绝不会做的事</h2>
+    <p>我们不展示广告，不出售数据，不使用广告标识符，不跨其他 App 或网站跟踪你，也不会请求访问你的通讯录、照片、位置、相机或麦克风。</p>
+
+    <h2>儿童</h2>
+    <p>{app} 适合所有年龄段，不会向任何人（包括儿童）收集个人信息。</p>
+
+    <h2>本网站</h2>
+    <p>本网站不设置 Cookie，也不使用任何跟踪器。网站托管在 GitHub Pages 上，GitHub Pages 出于安全目的会保留标准服务器日志，例如 IP 地址。详见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
+
+    <h2>你的权利</h2>
+    <p>由于我们不持有任何能识别你身份的信息，通常没有可以向你出示、更正或删除的内容。如果你对自己的数据有任何疑问，请通过我们<a href="{support_url}">支持页面</a>上的联系方式与我们联系。如果你身在英国或欧盟，也可以向当地的数据保护机构投诉。</p>
+
+    <h2>变更</h2>
+    <p>如果本政策有所变更，我们会在此处更新，并修改页面顶部的日期。</p>
+
+support:
+  title: "支持"
+  meta_description: "{app} 帮助：Yatzy 与彩虹模式玩法、恢复购买，以及如何联系我们。"
+  intro: "遇到问题，或对规则有疑问？大部分答案都在下面。如果没找到，请联系我们，我们会尽快回复。"
+  contact_title: "联系我们"
+  contact_body: "发邮件时，请告诉我们你使用的 iPhone 机型和 iOS 版本。附上截图会更有帮助。"
+  contact_cta: "发邮件给支持团队"
+  contact_pending: "正式发布前，这里会提供支持邮箱地址。"
+  restore_title: "恢复购买"
+  restore_body: "在新的或已重置的 iPhone 上，打开 {app}，打开菜单并轻点“恢复购买”。请确保你登录的是当初购买时使用的 Apple 账户。"
+  rules_title: "规则"
+  rules_body: "每回合最多掷三次。两次投掷之间，可以保留任意骰子，重掷其余的骰子。然后把骰子记入一个空格，即使只能记 0 分也必须记入。所有格子都填满后，总分最高者获胜。上半区得到 63 分或以上可获得 35 分奖励；第一次在快手棋格记下 50 分后，之后每多掷出一个快手棋，再加 100 分。"
+  rules_rainbow: "彩虹模式新增红色、绿色、蓝色、彩色葫芦和彩色快手棋。在 App 中，长按任意格子即可查看规则。"
+  back: "返回 {app}"
+
+notfound:
+  title: "这里什么都没有"
+  body: "这个页面从桌上滚下去了。"
+  back: "返回 {app}"

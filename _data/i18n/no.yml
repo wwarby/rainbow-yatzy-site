@@ -1,0 +1,261 @@
+# Norsk bokmål. Følger nøklene i en.yml; plassholdere som {app} forblir uendret.
+
+meta:
+  locale: nb_NO
+  title: "{app}: Gratis Yatzy-terningspill for iPhone"
+  description: "Terningspillet Yatzy på iPhone med ekte 3D-terninger: klassisk eller i rødt, grønt og blått. Mot datamaskinen eller venner. Gratis, offline, uten reklame."
+  og_title: "{app} · Fem terninger. Tre farger. Ett perfekt kast."
+  og_description: "Det klassiske terningspillet Yatzy på et luksuriøst spillebord, med en fargerik vri. Gratis på iPhone, uten reklame, og ett kjøp låser opp alt."
+  og_image_alt: "Røde, grønne og blå terninger på et spillebord av valnøtt og filt, ved siden av en poengbok i skinn"
+
+nav:
+  skip: "Gå til innholdet"
+  home: "{app} – forside"
+  sections: "Seksjoner"
+  play: "Slik spiller du"
+  rainbow: "Regnbuemodus"
+  features: "Detaljer"
+  pricing: "Priser"
+  faq: "Spørsmål"
+  get: "Last ned"
+  menu: "Meny"
+  close: "Lukk"
+
+store:
+  badge_alt: "Last ned fra App Store"
+  platform: "For iPhone"
+  language: "Språk"
+
+hero:
+  eyebrow: "Terningspillet Yatzy, vakrere enn noen gang"
+  tagline: "Fem terninger. Tre farger. Ett perfekt kast."
+  lede: "Yatzy for iPhone, spilt på et luksuriøst spillebord. Blanke, lakkerte terninger triller over valnøtt og filt, og poengene dine føres opp med gull i en poengbok i skinn. Spill klassisk Yatzy, eller bytt til <em>Regnbue</em>, der hver terning i tillegg lander rød, grønn eller blå."
+  free_note: "Gratis å spille · Ett kjøp låser opp alt"
+  screenshot_alt: "Et spill i gang: poengboken øverst, terningene på filten i midten og to holdte terninger i stativet"
+  scroll: "Prøv en tur"
+
+demo:
+  eyebrow: "Prøv en tur"
+  title: "Kast rett her"
+  intro: "Dette er et ekte spill Rainbow Yatzy, rett her på siden. Kast opptil tre ganger, trykk på terningene du vil beholde, og velg så en rute på poengskjemaet. Hver rute viser hva terningene dine ville gitt der."
+  felt_hint: "Trykk på Kast for å kaste terningene"
+  keep_hint: "Trykk på terninger for å beholde dem"
+  kept: "Holdt"
+  roll: "Kast"
+  roll_again: "Kast igjen"
+  rolls_left_3: "3 kast igjen"
+  rolls_left_2: "2 kast igjen"
+  rolls_left_1: "1 kast igjen"
+  rolls_left_0: "Ingen kast igjen"
+  pick_box: "Velg nå en rute å føre opp"
+  score_in: "Før inn i"
+  round: "Runde"
+  of: "av"
+  upper_bonus: "Øvre bonus"
+  total: "Totalt"
+  new_game: "Nytt spill"
+  game_over_title: "Spillet er ferdig"
+  game_over_body: "Du fikk {score} poeng. Appen tar vare på de beste spillene dine, lar deg spille mot en datamotstander og lar opptil fire personer bytte på å spille."
+  turn_cta: "Liker du det? Hele spillet har ekte 3D-terninger, lyd, en datamotstander og send-rundt-spill for opptil fire."
+  dice_label: "Terning {n}: {value}, {colour}"
+  kept_label: "holdt"
+  colour_red: "rød"
+  colour_green: "grønn"
+  colour_blue: "blå"
+  score_label: "{name}: {score} poeng"
+  scored_label: "{name}: fikk {score}"
+  bonus_yatzy: "Yatzy-bonus +100"
+  categories:
+    ones:      { short: "Enere",    name: "Enere",             rule: "Legg sammen enerne." }
+    twos:      { short: "Toere",    name: "Toere",             rule: "Legg sammen toerne." }
+    threes:    { short: "Treere",   name: "Treere",            rule: "Legg sammen treerne." }
+    fours:     { short: "Firere",   name: "Firere",            rule: "Legg sammen firerne." }
+    fives:     { short: "Femere",   name: "Femere",            rule: "Legg sammen femerne." }
+    sixes:     { short: "Seksere",  name: "Seksere",           rule: "Legg sammen sekserne." }
+    three_kind: { short: "3 like",  name: "3 like",            rule: "Tre like terninger. Gir summen av alle fem terningene." }
+    four_kind: { short: "4 like",   name: "4 like",            rule: "Fire like terninger. Gir summen av alle fem terningene." }
+    full_house: { short: "Fullt h.", name: "Fullt hus",        rule: "Tre av ett tall og to av et annet. 25 poeng." }
+    small_straight: { short: "L. str.", name: "Liten straight", rule: "Fire tall på rad. 30 poeng." }
+    large_straight: { short: "S. str.", name: "Stor straight", rule: "Fem tall på rad. 40 poeng." }
+    chance:    { short: "Sjanse",   name: "Sjanse",            rule: "Alt er lov. Gir summen av alle fem terningene." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",             rule: "Alle fem terningene viser samme tall. 50 poeng." }
+    red:       { short: "Rød",      name: "Rød",               rule: "Legg sammen de røde terningene." }
+    green:     { short: "Grønn",    name: "Grønn",             rule: "Legg sammen de grønne terningene." }
+    blue:      { short: "Blå",      name: "Blå",               rule: "Legg sammen de blå terningene." }
+    colour_full: { short: "Farge FH", name: "Farge fullt hus", rule: "Tre terninger i én farge og to i en annen. 15 poeng." }
+    flush:     { short: "Farge Y!", name: "Fargeyatzy",        rule: "Alle fem terningene har samme farge. 35 poeng." }
+
+modes:
+  eyebrow: "To måter å spille på"
+  title: "Klassisk Yatzy, og en fargerik ny måte å spille på"
+  classic_name: "Klassisk"
+  classic_meta: "5 elfenbensfargede terninger · 13 runder"
+  classic_body: "Terningspillet alle kjenner. Kast opptil tre ganger, behold det du liker, og fyll tretten ruter med straighter, fulle hus og fem like. Får du 63 i øverste rad, får du 35 poeng i bonus."
+  rainbow_name: "Regnbue"
+  rainbow_meta: "3 farger · 18 runder"
+  rainbow_body: "Ved hvert eneste kast lander hver terning i tillegg tilfeldig rød, grønn eller blå. Det gir poengskjemaet en tredje rad og deg noe mer å jakte på hver tur: tallene, fargene eller begge deler."
+
+rainbow:
+  eyebrow: "Regnbuemodus"
+  title: "En helt ny rad å fylle"
+  intro: "Regnbuemodus beholder alle rutene fra klassisk Yatzy og legger til fem nye. Et kast som er ubrukelig for tallene, kan være perfekt for fargene, så det er alltid noe verdt å satse på."
+  colours_title: "Rød, grønn og blå"
+  colours_body: "Legg sammen terningene i én farge. Tre grønne som viser 6, 5 og 4, gir 15 i Grønn."
+  colour_full_title: "Farge fullt hus"
+  colour_full_body: "Tre terninger i én farge og to i en annen. Gir 15 poeng."
+  flush_title: "Fargeyatzy"
+  flush_body: "Alle fem terningene i samme farge. Gir 35 poeng og blir skikkelig feiret."
+  odds_note: "Hver terning har like stor sjanse for å bli rød, grønn eller blå, uansett hvilket tall den viser."
+
+features:
+  eyebrow: "I detaljene"
+  title: "Laget som et ordentlig spillebord"
+  items:
+    - icon: physics
+      title: "Ekte terninger, ekte fysikk"
+      body: "Terningene kastes, spretter mot vantet, dunker borti hverandre og blir liggende. Siden som havner øverst, er den som teller."
+    - icon: flick
+      title: "Sveip for å kaste"
+      body: "Sveip opp på bordet for å kaste, eller trykk på Kast. Trykk på en terning for å legge den i stativet, og trykk igjen for å legge den tilbake."
+    - icon: sound
+      title: "Lyd du kan kjenne"
+      body: "Hvert klikk og hvert dumpe dunk i filten er tilpasset det terningen traff og hvor hardt, med haptikk som passer. Det finnes ingen innspilte looper."
+    - icon: scorebook
+      title: "En poengbok som tenker fremover"
+      body: "Hver åpne rute viser med gull hva terningene dine ville gitt akkurat nå. Velg en rute, og trykk igjen for å bekrefte. Hold fingeren på en rute for å se regelen."
+    - icon: opponent
+      title: "En skarp datamotstander"
+      body: "Datamaskinen regner ut sjansene for hvert kast og hver rute, og du kan se den beholde terninger og velge ruter mens den spiller. En verdig rival."
+    - icon: friends
+      title: "Send rundt"
+      body: "Opptil fire spillere på én telefon, i hvilken som helst blanding av mennesker og dataspillere. {app} husker navnene deres og holder løpende telling på seirene."
+    - icon: offline
+      title: "Spill hvor som helst"
+      body: "Ingen konto, ingen innlogging og ingen tilkobling trengs. Spillet lagres underveis, så du kan fortsette senere."
+    - icon: languages
+      title: "Snakker ditt språk"
+      body: "Hvert ord i spillet er oversatt til 60 språk, så alle rundt bordet kan spille på sitt eget."
+
+pricing:
+  eyebrow: "Priser"
+  title: "Gratis å spille. Lås opp én gang, behold det for alltid."
+  intro: "Prøv alle deler av spillet gratis. Blir det en vane, låser du det opp med ett enkelt kjøp. Da er det ditt, på alle enhetene dine, for godt."
+  free_name: "Gratis"
+  free_price: "Gratis"
+  free_caption: "For å prøve det ut"
+  free_items:
+    - "Modusene Klassisk og Regnbue"
+    - "Opptil {free_players} spillere, mot datamaskinen eller en venn"
+    - "{free_games} spill om dagen"
+    - "Alle funksjoner, lyder og feiringer"
+  full_name: "Fullt spill"
+  full_price: "Betal én gang"
+  full_caption: "Ett enkelt kjøp i appen. Ditt for alltid."
+  full_items:
+    - "Alt i Gratis"
+    - "Opptil 4 spillere, mennesker eller datamaskin"
+    - "Ubegrenset antall spill, hver dag"
+    - "Alle fremtidige oppdateringer inkludert"
+  full_cta: "Lås opp i appen"
+  promise_title: "Vårt løfte"
+  promise_items:
+    - "Ingen reklame. Verken nå eller noen gang."
+    - "Ingen abonnementer eller årsplaner."
+    - "Ingen mynter, edelsteiner, energi eller lootbokser."
+  price_note: "App Store viser prisen i din egen valuta før du kjøper."
+
+faq:
+  eyebrow: "Spørsmål"
+  title: "Greit å vite"
+  items:
+    - q: "Er spillet virkelig gratis?"
+      a: "Ja. Gratisversjonen har begge spillmodusene og alle funksjoner. Den er begrenset til {free_players} spillere og {free_games} spill om dagen. Det er ingen reklame i noen av versjonene."
+    - q: "Hva låser fullversjonen opp?"
+      a: "Ubegrenset antall spill og opptil fire spillere, så lenge du har appen. Det er ett enkelt kjøp i appen, ikke et abonnement, og fremtidige oppdateringer er inkludert. App Store viser prisen i din valuta."
+    - q: "Hvordan spiller man Yatzy?"
+      a: "Hver tur kaster du fem terninger opptil tre ganger og beholder de du vil mellom kastene. Deretter fører du terningene opp i én tom rute på poengskjemaet, for eksempel fullt hus, en straight eller Yatzy (fem like). Når alle rutene er fylt, vinner høyeste sum."
+    - q: "Hva er forskjellen på klassisk Yatzy og Regnbue?"
+      a: "Klassisk er det velkjente spillet på 13 runder med fem elfenbensfargede terninger. I Regnbue lander hver terning i tillegg rød, grønn eller blå, og fem ekstra ruter gir poeng for farger: Rød, Grønn, Blå, Farge fullt hus og Fargeyatzy. Et spill varer i 18 runder."
+    - q: "Kjøpt på en annen iPhone – må jeg betale på nytt?"
+      a: "Nei. Åpne {app} mens du er logget på med den samme Apple-kontoen, og trykk på Gjenopprett kjøp. Da er hele spillet låst opp igjen med en gang."
+    - q: "Hvordan fungerer regnbueterningene?"
+      a: "I Regnbuemodus lander hver terning tilfeldig rød, grønn eller blå ved hvert kast, med like stor sjanse for hver farge. Fargen har ingenting med tallet å gjøre, så en rød sekser er akkurat like sannsynlig som en blå sekser."
+    - q: "Kan jeg spille mot datamaskinen?"
+      a: "Ja. Hver plass kan være et menneske eller en dataspiller, så du kan spille alene mot datamaskinen, med venner eller begge deler. Datamaskinen velger alltid trekket med best forventet poengsum."
+    - q: "Kan jeg spille uten nett?"
+      a: "Ja. {app} fungerer helt offline, og du trenger ingen konto."
+    - q: "Hvilke enheter fungerer spillet på?"
+      a: "iPhone med iOS 18 eller nyere. Det finnes ingen Android-versjon."
+    - q: "Hvilke data samler dere inn?"
+      a: "Svært lite, og ingenting som identifiserer deg: anonyme krasjrapporter slik at vi kan rette feil, og anonyme tellinger av for eksempel antall spilte spill slik at vi kan gjøre spillet bedre. Det er ingen reklame og ingen sporing."
+      link: privacy
+      link_text: "Les personvernerklæringen"
+
+cta:
+  title: "Sett deg ved bordet"
+  body: "Bordet ditt er klart. Last ned {app} gratis på iPhone, og se hvor lang tid det tar før du kaster din første Fargeyatzy."
+
+footer:
+  privacy: "Personvern"
+  support: "Brukerstøtte"
+  more_by: "Mer fra {developer}"
+  language: "Språk"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, Apple-logoen og iPhone er varemerker for Apple Inc., registrert i USA og andre land. App Store er et tjenestemerke for Apple Inc."
+
+privacy:
+  title: "Personvernerklæring"
+  meta_description: "Slik håndterer {app} dataene dine: ingen konto, ingen reklame, ingen sporing, anonyme krasjrapporter og anonyme bruksmålinger."
+  updated: "Sist oppdatert: {date}"
+  body: |
+    <p><strong>Kortversjonen:</strong> {app} har ingen kontoer, ingen reklame og ingen sporing. Spillene dine blir på enheten din. Appen sender anonyme krasjrapporter slik at vi kan rette problemer, og anonyme bruksmålinger slik at vi kan gjøre spillet bedre. Ingen av delene kan identifisere deg.</p>
+
+    <h2>Hvem vi er</h2>
+    <p>{app} er laget av {developer}, en uavhengig utvikler i Storbritannia, som er behandlingsansvarlig for de få dataene som beskrives her.</p>
+
+    <h2>Det som blir på enheten din</h2>
+    <p>Pågående spill, spillernavn, poeng, seiersoversikter og innstillinger lagres bare på iPhonen din. Vi ser dem aldri.</p>
+
+    <h2>Krasj- og feilrapporter</h2>
+    <p>Hvis {app} krasjer eller støter på en feil, sender appen en rapport til tjenesten vi bruker for feilovervåking, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). En rapport inneholder bare tekniske opplysninger: hva som gikk galt i koden, appversjonen, iPhone-modellen din, iOS-versjonen og språket. Den inneholder ikke navnet ditt, spillernavn, Apple-kontoen din, posisjonen din eller noen annonse-ID. Vi bruker disse rapportene bare til å finne og rette feil, og de lagres i høyst 90 dager.</p>
+
+    <h2>Bruksstatistikk</h2>
+    <p>For å finne ut hvilke deler av spillet folk liker, teller {app} anonyme hendelser, for eksempel at et spill startes eller fullføres, spillmodusen og antall spillere. Vi bruker <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Tyskland), en personvernvennlig analysetjeneste som er bygd slik at den ikke kan identifisere noen. I stedet for en enhets- eller bruker-ID mottar den en tilfeldig verdi som saltes og hashes på iPhonen din, slik at den ikke kan spores tilbake til deg, og den lagrer ikke IP-adresser. Tellingene brukes ikke til reklame, kombineres ikke med andre data og deles ikke med noen andre.</p>
+
+    <h2>Kjøp</h2>
+    <p>Opplåsingen av fullversjonen håndteres i sin helhet av Apple via App Store. Vi ser aldri betalingsopplysningene dine. Apple forteller bare appen om opplåsingen er kjøpt.</p>
+
+    <h2>Dette gjør vi aldri</h2>
+    <p>Vi viser ikke reklame, selger ikke data, bruker ikke annonse-ID-er, sporer deg ikke på tvers av andre apper eller nettsteder og ber ikke om tilgang til kontaktene, bildene, posisjonen, kameraet eller mikrofonen din.</p>
+
+    <h2>Barn</h2>
+    <p>{app} passer for alle aldre og samler ikke inn personopplysninger fra noen, heller ikke fra barn.</p>
+
+    <h2>Dette nettstedet</h2>
+    <p>Dette nettstedet setter ingen informasjonskapsler og bruker ingen sporere. Det ligger på GitHub Pages, som av sikkerhetshensyn fører vanlige serverlogger, for eksempel IP-adresser. Se <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubs personvernerklæring</a>.</p>
+
+    <h2>Rettighetene dine</h2>
+    <p>Siden vi ikke har noe som identifiserer deg, er det som regel ingenting for oss å vise, rette eller slette. Har du spørsmål om dataene dine, kan du kontakte oss via opplysningene på <a href="{support_url}">brukerstøttesiden</a> vår. Hvis du befinner deg i Storbritannia eller EU, kan du også klage til datatilsynsmyndigheten der du bor.</p>
+
+    <h2>Endringer</h2>
+    <p>Hvis denne erklæringen endres, oppdaterer vi den her og endrer datoen øverst.</p>
+
+support:
+  title: "Brukerstøtte"
+  meta_description: "Hjelp med {app}: slik spiller du Yatzy og Regnbuemodus, slik gjenoppretter du kjøpet ditt, og slik kontakter du oss."
+  intro: "Er det noe som ikke fungerer, eller har du et spørsmål om reglene? De fleste svarene finner du nedenfor. Finner du ikke ditt, kan du ta kontakt, så svarer vi så fort vi kan."
+  contact_title: "Ta kontakt"
+  contact_body: "Send oss en e-post og fortell hvilken iPhone og hvilken iOS-versjon du bruker. Et skjermbilde hjelper også."
+  contact_cta: "Send e-post til brukerstøtte"
+  contact_pending: "En e-postadresse til brukerstøtte legges til her før lansering."
+  restore_title: "Gjenopprette kjøpet"
+  restore_body: "På en ny eller tilbakestilt iPhone åpner du {app}, åpner menyen og trykker på Gjenopprett kjøp. Sørg for at du er logget på med Apple-kontoen du kjøpte spillet med."
+  rules_title: "Reglene"
+  rules_body: "Hver tur kaster du opptil tre ganger. Mellom kastene beholder du de terningene du vil, og kaster resten på nytt. Deretter fører du terningene opp i én tom rute, selv om det betyr null. Når alle rutene er fylt, vinner høyeste sum. Få 63 eller mer i øverste rad for 35 poeng i bonus, og hver ekstra Yatzy etter den første på 50 gir 100 poeng til."
+  rules_rainbow: "Regnbuemodus legger til Rød, Grønn, Blå, Farge fullt hus og Fargeyatzy. I appen kan du holde fingeren på en rute for å se regelen."
+  back: "Tilbake til {app}"
+
+notfound:
+  title: "Her er det ingenting"
+  body: "Denne siden trillet ned fra bordet."
+  back: "Tilbake til {app}"

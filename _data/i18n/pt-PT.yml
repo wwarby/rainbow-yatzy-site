@@ -1,0 +1,261 @@
+# Português (Portugal). As mesmas chaves que en.yml.
+
+meta:
+  locale: pt_PT
+  title: "{app}: jogo de dados Yatzy grátis para iPhone"
+  description: "Jogue Yatzy no iPhone com dados 3D realistas: clássico ou Arco-íris, com dados coloridos. Contra o computador ou amigos. Grátis, offline e sem anúncios."
+  og_title: "{app} · Cinco dados. Três cores. Um lançamento perfeito."
+  og_description: "O clássico jogo de dados Yatzy numa luxuosa mesa de jogo, com um toque de cor. Grátis no iPhone, sem anúncios, e um único pagamento desbloqueia tudo."
+  og_image_alt: "Dados vermelhos, verdes e azuis numa mesa de jogo de nogueira e feltro, ao lado de uma caderneta de pontos em pele"
+
+nav:
+  skip: Saltar para o conteúdo
+  home: "Página inicial do {app}"
+  sections: Secções
+  play: Como se joga
+  rainbow: Modo Arco-íris
+  features: Pormenores
+  pricing: Preço
+  faq: Perguntas
+  get: Descarregar
+  menu: Menu
+  close: Fechar
+
+store:
+  badge_alt: Descarregar na App Store
+  platform: Para iPhone
+  language: Idioma
+
+hero:
+  eyebrow: O jogo de dados Yatzy, mais bonito do que nunca
+  tagline: Cinco dados. Três cores. Um lançamento perfeito.
+  lede: "Yatzy para iPhone, numa luxuosa mesa de jogo. Dados lacados e reluzentes rolam sobre nogueira e feltro, e as suas pontuações ficam escritas a dourado numa caderneta em pele. Jogue o Yatzy clássico ou mude para o <em>Arco-íris</em>, em que cada dado também sai vermelho, verde ou azul."
+  free_note: "Grátis para jogar · Uma única compra desbloqueia tudo"
+  screenshot_alt: "Um jogo a decorrer: a caderneta de pontos em cima, os dados no feltro ao centro e dois dados guardados no suporte"
+  scroll: Experimente uma jogada
+
+demo:
+  eyebrow: Experimente uma jogada
+  title: Lance os dados aqui mesmo
+  intro: "Este é um jogo a sério de Rainbow Yatzy, jogado aqui mesmo nesta página. Lance os dados até três vezes, toque nos que quiser guardar e depois escolha uma casa na folha de pontos. Cada casa mostra quanto valeriam os seus dados."
+  felt_hint: Toque em Lançar para atirar os dados
+  keep_hint: Toque nos dados para os guardar
+  kept: Guardados
+  roll: Lançar
+  roll_again: Lançar de novo
+  rolls_left_3: Faltam 3 lançamentos
+  rolls_left_2: Faltam 2 lançamentos
+  rolls_left_1: Falta 1 lançamento
+  rolls_left_0: Sem lançamentos
+  pick_box: Agora escolha uma casa para marcar
+  score_in: Marcar em
+  round: Ronda
+  of: de
+  upper_bonus: Bónus superior
+  total: Total
+  new_game: Novo jogo
+  game_over_title: Fim de jogo
+  game_over_body: "Fez {score} pontos. A app guarda os seus melhores jogos, dá-lhe um adversário controlado pelo computador e deixa até quatro pessoas jogarem à vez."
+  turn_cta: "Está a gostar? O jogo completo tem dados 3D realistas, som, um adversário controlado pelo computador e jogos para até quatro pessoas, a passar o telemóvel de mão em mão."
+  dice_label: "Dado {n}: {value}, {colour}"
+  kept_label: guardado
+  colour_red: vermelho
+  colour_green: verde
+  colour_blue: azul
+  score_label: "{name}: {score} pontos"
+  scored_label: "{name}: {score} pontos marcados"
+  bonus_yatzy: "Bónus Yatzy +100"
+  categories:
+    ones:      { short: "Uns",     name: "Uns",                 rule: "Some os uns." }
+    twos:      { short: "Dois",    name: "Dois",                rule: "Some os dois." }
+    threes:    { short: "Três",    name: "Três",                rule: "Some os três." }
+    fours:     { short: "Quatros", name: "Quatros",             rule: "Some os quatros." }
+    fives:     { short: "Cincos",  name: "Cincos",              rule: "Some os cincos." }
+    sixes:     { short: "Seis",    name: "Seis",                rule: "Some os seis." }
+    three_kind: { short: "Trio",   name: "Trio",                rule: "Três dados iguais. Vale a soma dos cinco dados." }
+    four_kind: { short: "Quadra",  name: "Quadra",              rule: "Quatro dados iguais. Vale a soma dos cinco dados." }
+    full_house: { short: "Full H.", name: "Full House",         rule: "Três de um número e dois de outro. 25 pontos." }
+    small_straight: { short: "Seq. C.", name: "Sequência Curta", rule: "Quatro números seguidos. 30 pontos." }
+    large_straight: { short: "Seq. L.", name: "Sequência Longa", rule: "Cinco números seguidos. 40 pontos." }
+    chance:    { short: "Chance",  name: "Chance",              rule: "Vale tudo. Vale a soma dos cinco dados." }
+    yatzy:     { short: "Yatzy",   name: "Yatzy",               rule: "Os cinco dados com o mesmo número. 50 pontos." }
+    red:       { short: "Verm.",   name: "Vermelho",            rule: "Some os dados vermelhos." }
+    green:     { short: "Verde",   name: "Verde",               rule: "Some os dados verdes." }
+    blue:      { short: "Azul",    name: "Azul",                rule: "Some os dados azuis." }
+    colour_full: { short: "Full Cor", name: "Full House Colorido", rule: "Três dados de uma cor e dois de outra. 15 pontos." }
+    flush:     { short: "Yat Cor", name: "Yatzy Colorido",      rule: "Os cinco dados da mesma cor. 35 pontos." }
+
+modes:
+  eyebrow: Duas maneiras de jogar
+  title: O Yatzy clássico e uma nova maneira de jogar, cheia de cor
+  classic_name: Clássico
+  classic_meta: 5 dados cor de marfim · 13 rondas
+  classic_body: "O jogo de dados que toda a gente conhece. Lance até três vezes, fique com o que lhe interessar e preencha treze casas com sequências, full houses e cinco iguais. Faça 63 na linha de cima e ganhe um bónus de 35 pontos."
+  rainbow_name: Arco-íris
+  rainbow_meta: 3 cores · 18 rondas
+  rainbow_body: "Em cada lançamento, cada dado também sai vermelho, verde ou azul, ao acaso. Isso acrescenta uma terceira linha à folha de pontos e um segundo objetivo em cada jogada: os números, as cores ou ambos."
+
+rainbow:
+  eyebrow: Modo Arco-íris
+  title: Uma linha inteira por preencher
+  intro: "O modo Arco-íris mantém todas as casas do Yatzy clássico e acrescenta mais cinco. Um lançamento que não serve de nada para os números pode ser perfeito para as cores, por isso há sempre algo por que vale a pena ir."
+  colours_title: Vermelho, verde e azul
+  colours_body: "Some os dados de uma mesma cor. Três verdes com 6, 5 e 4 valem 15 em Verde."
+  colour_full_title: Full House Colorido
+  colour_full_body: "Três dados de uma cor e dois de outra. Vale 15 pontos."
+  flush_title: Yatzy Colorido
+  flush_body: "Os cinco dados da mesma cor. Vale 35 pontos e dá direito a festejo."
+  odds_note: "Cada dado tem a mesma probabilidade de sair vermelho, verde ou azul, seja qual for o número."
+
+features:
+  eyebrow: Nos pormenores
+  title: Feito como uma verdadeira mesa de jogo
+  items:
+    - icon: physics
+      title: Dados a sério, física a sério
+      body: "Os dados são atirados, ressaltam nas bordas, chocam uns com os outros e assentam. A face que fica virada para cima é a que conta."
+    - icon: flick
+      title: Deslize para lançar
+      body: "Deslize para cima na mesa para lançar, ou toque em Lançar. Toque num dado para o guardar no suporte e volte a tocar-lhe para o devolver à mesa."
+    - icon: sound
+      title: Um som que se sente
+      body: "Cada estalido e cada pancada surda no feltro é gerado de acordo com aquilo em que cada dado bateu e com que força, acompanhado da respetiva vibração. Não há sons gravados em loop."
+    - icon: scorebook
+      title: Uma caderneta que se antecipa
+      body: "Cada casa livre mostra a dourado quanto valeriam os seus dados nesse momento. Escolha uma casa e toque novamente para confirmar. Mantenha premida qualquer casa para ver a respetiva regra."
+    - icon: opponent
+      title: Um adversário perspicaz
+      body: "O computador calcula as probabilidades de cada lançamento e de cada casa, e pode vê-lo a guardar dados e a escolher onde marcar enquanto joga. É um rival à altura."
+    - icon: friends
+      title: Passe o telemóvel
+      body: "Até quatro jogadores num só telemóvel, com a combinação de pessoas e computador que quiserem. O {app} lembra-se dos vossos nomes e vai contando as vitórias."
+    - icon: offline
+      title: Jogue em qualquer lado
+      body: "Sem conta, sem início de sessão e sem precisar de ligação à Internet. O jogo é guardado à medida que joga, para o retomar mais tarde."
+    - icon: languages
+      title: Fala a sua língua
+      body: "Todo o texto do jogo está traduzido para 60 línguas, para que todos à volta da mesa possam jogar na sua."
+
+pricing:
+  eyebrow: Preço
+  title: Grátis para jogar. Desbloqueie uma vez e é seu para sempre.
+  intro: "Experimente o jogo todo gratuitamente. Se se tornar um hábito, desbloqueie-o com uma única compra e fica seu, em todos os seus dispositivos, para sempre."
+  free_name: Grátis
+  free_price: "Grátis"
+  free_caption: Para experimentar
+  free_items:
+    - Modos Clássico e Arco-íris
+    - "Até {free_players} jogadores, contra o computador ou um amigo"
+    - "{free_games} jogos por dia"
+    - Todas as funcionalidades, sons e festejos
+  full_name: Jogo completo
+  full_price: Pagamento único
+  full_caption: Uma única compra na app. Seu para sempre.
+  full_items:
+    - Tudo o que inclui a versão grátis
+    - Até 4 jogadores, pessoas ou computador
+    - Jogos ilimitados, todos os dias
+    - Todas as atualizações futuras incluídas
+  full_cta: Desbloquear na app
+  promise_title: A nossa promessa
+  promise_items:
+    - Sem anúncios. Nem agora, nem nunca.
+    - Sem subscrições nem planos anuais.
+    - Sem moedas, gemas, energia ou caixas de recompensa.
+  price_note: "A App Store mostra o preço na sua moeda antes de comprar."
+
+faq:
+  eyebrow: Perguntas
+  title: Convém saber
+  items:
+    - q: É mesmo grátis?
+      a: "Sim. A versão grátis tem os dois modos de jogo e todas as funcionalidades. Está limitada a {free_players} jogadores e {free_games} jogos por dia. Não há anúncios em nenhuma das versões."
+    - q: O que desbloqueia o jogo completo?
+      a: "Jogos ilimitados e até quatro jogadores, enquanto tiver a app. É uma única compra na app, não uma subscrição, e as atualizações futuras estão incluídas. A App Store mostra o preço na sua moeda."
+    - q: Como se joga Yatzy?
+      a: "Em cada jogada, lança cinco dados até três vezes e guarda os que quiser entre lançamentos. Depois, marca os dados numa casa vazia da folha de pontos, como um full house, uma sequência ou um Yatzy (cinco iguais). Quando todas as casas estiverem preenchidas, ganha o total mais alto."
+    - q: Qual é a diferença entre o Yatzy clássico e o Arco-íris?
+      a: "O Clássico é o jogo de sempre, com 13 rondas e cinco dados cor de marfim. No Arco-íris, cada dado também sai vermelho, verde ou azul, e cinco casas extra pontuam as cores: Vermelho, Verde, Azul, Full House Colorido e Yatzy Colorido. Um jogo dura 18 rondas."
+    - q: Comprei noutro iPhone. Tenho de pagar outra vez?
+      a: "Não. Abra o {app} com sessão iniciada na mesma Conta Apple e toque em Restaurar compra. O desbloqueio volta de imediato."
+    - q: Como funcionam os dados arco-íris?
+      a: "No modo Arco-íris, cada dado sai vermelho, verde ou azul ao acaso em cada lançamento, com a mesma probabilidade para cada cor. A cor não tem nada a ver com o número, por isso um 6 vermelho é tão provável como um 6 azul."
+    - q: Posso jogar contra o computador?
+      a: "Sim. Cada lugar à mesa pode ser ocupado por uma pessoa ou pelo computador, por isso pode jogar sozinho contra o computador, com amigos ou ambas as coisas. O computador escolhe a jogada com a melhor pontuação esperada."
+    - q: Posso jogar sem Internet?
+      a: "Sim. O {app} funciona totalmente offline e não precisa de conta."
+    - q: Em que dispositivos funciona?
+      a: "No iPhone com iOS 18 ou posterior. Não existe versão para Android."
+    - q: Que dados recolhem?
+      a: "Muito poucos, e nada que o identifique: relatórios de falhas anónimos para podermos corrigir erros e contagens anónimas de coisas como os jogos disputados para podermos melhorar o jogo. Não há anúncios nem rastreio."
+      link: privacy
+      link_text: Leia a política de privacidade
+
+cta:
+  title: Puxe uma cadeira
+  body: "A sua mesa está pronta. Descarregue o {app} gratuitamente no iPhone e veja quanto tempo demora a conseguir o seu primeiro Yatzy Colorido."
+
+footer:
+  privacy: Privacidade
+  support: Suporte
+  more_by: "Mais de {developer}"
+  language: Idioma
+  copyright: "© {year} {developer}. Todos os direitos reservados."
+  trademark: "Apple, o logótipo da Apple e iPhone são marcas comerciais da Apple Inc., registadas nos EUA e noutros países. App Store é uma marca de serviço da Apple Inc."
+
+privacy:
+  title: Política de privacidade
+  meta_description: "Como o {app} trata os seus dados: sem conta, sem anúncios, sem rastreio, com relatórios de falhas anónimos e contagens de utilização anónimas."
+  updated: "Última atualização: {date}"
+  body: |
+    <p><strong>Em resumo:</strong> o {app} não tem contas, anúncios nem rastreio. Os seus jogos ficam no seu dispositivo. A app envia relatórios de falhas anónimos para podermos corrigir problemas e contagens de utilização anónimas para podermos melhorar o jogo. Nenhum deles permite identificá-lo.</p>
+
+    <h2>Quem somos</h2>
+    <p>O {app} é desenvolvido por {developer}, um programador independente no Reino Unido, que é o responsável pelo tratamento dos poucos dados aqui descritos.</p>
+
+    <h2>O que fica no seu dispositivo</h2>
+    <p>Os seus jogos em curso, os nomes dos jogadores, as pontuações, a contagem de vitórias e as definições ficam guardados apenas no seu iPhone. Nós nunca os vemos.</p>
+
+    <h2>Relatórios de falhas e erros</h2>
+    <p>Se o {app} falhar ou encontrar um erro, envia um relatório para o nosso serviço de monitorização de erros, o <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). O relatório contém apenas dados técnicos: o que correu mal no código, a versão da app, o modelo do seu iPhone, a versão do iOS e o idioma. Não inclui o seu nome, os nomes dos jogadores, a sua Conta Apple, a sua localização nem qualquer identificador de publicidade. Usamos estes relatórios apenas para encontrar e corrigir erros, e não são conservados durante mais de 90 dias.</p>
+
+    <h2>Estatísticas de utilização</h2>
+    <p>Para perceber de que partes do jogo as pessoas mais gostam, o {app} conta eventos anónimos, como o início ou o fim de um jogo, o modo de jogo e o número de jogadores. Usamos o <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Alemanha), um serviço de análise que dá prioridade à privacidade e foi concebido para não conseguir identificar ninguém. Em vez de um ID de dispositivo ou de utilizador, recebe um valor aleatório ao qual é aplicado um salt e um hash no seu próprio iPhone, pelo que não pode ser associado a si, e não armazena endereços IP. As contagens não são usadas para publicidade, não são combinadas com outros dados e não são partilhadas com mais ninguém.</p>
+
+    <h2>Compras</h2>
+    <p>O desbloqueio do jogo completo é tratado inteiramente pela Apple, através da App Store. Nunca vemos os seus dados de pagamento. A Apple informa a app apenas se o desbloqueio foi ou não comprado.</p>
+
+    <h2>O que nunca fazemos</h2>
+    <p>Não mostramos anúncios, não vendemos dados, não usamos identificadores de publicidade, não o rastreamos noutras apps ou sites e não pedimos acesso aos seus contactos, fotografias, localização, câmara ou microfone.</p>
+
+    <h2>Crianças</h2>
+    <p>O {app} é adequado para todas as idades e não recolhe informações pessoais de ninguém, incluindo crianças.</p>
+
+    <h2>Este site</h2>
+    <p>Este site não define cookies nem utiliza rastreadores. Está alojado no GitHub Pages, que mantém registos de servidor normais, como endereços IP, por motivos de segurança. Consulte a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
+
+    <h2>Os seus direitos</h2>
+    <p>Como não guardamos nada que o identifique, normalmente não há nada que lhe possamos mostrar, corrigir ou apagar. Se tiver alguma questão sobre os seus dados, contacte-nos através dos dados indicados na nossa <a href="{support_url}">página de suporte</a>. Se estiver no Reino Unido ou na UE, também pode apresentar uma reclamação junto da sua autoridade de proteção de dados.</p>
+
+    <h2>Alterações</h2>
+    <p>Se esta política mudar, atualizá-la-emos aqui e alteraremos a data no topo.</p>
+
+support:
+  title: Suporte
+  meta_description: "Ajuda com o {app}: como se joga Yatzy e o modo Arco-íris, como restaurar a sua compra e como entrar em contacto connosco."
+  intro: "Alguma coisa não funciona ou tem uma dúvida sobre as regras? A maioria das respostas está aqui em baixo. Se não encontrar a sua, contacte-nos e responderemos assim que possível."
+  contact_title: Contacte-nos
+  contact_body: "Envie-nos um e-mail a indicar o modelo de iPhone e a versão do iOS que está a usar. Uma captura de ecrã também ajuda."
+  contact_cta: Enviar e-mail ao suporte
+  contact_pending: "Antes do lançamento, será adicionado aqui um endereço de e-mail de suporte."
+  restore_title: Restaurar a sua compra
+  restore_body: "Num iPhone novo ou reposto, abra o {app}, abra o menu e toque em Restaurar compra. Certifique-se de que tem sessão iniciada com a Conta Apple com que fez a compra."
+  rules_title: As regras
+  rules_body: "Em cada jogada, pode lançar os dados até três vezes. Entre lançamentos, guarde os dados que quiser e volte a lançar os restantes. Depois, marque os seus dados numa casa vazia, mesmo que isso signifique um zero. Quando todas as casas estiverem preenchidas, ganha o total mais alto. Faça 63 ou mais na linha de cima para um bónus de 35 pontos, e cada Yatzy extra depois do primeiro de 50 vale mais 100."
+  rules_rainbow: "O modo Arco-íris acrescenta Vermelho, Verde, Azul, Full House Colorido e Yatzy Colorido. Na app, mantenha premida qualquer casa para ver a respetiva regra."
+  back: "Voltar ao {app}"
+
+notfound:
+  title: Não há nada aqui
+  body: "Esta página rolou para fora da mesa."
+  back: "Voltar ao {app}"

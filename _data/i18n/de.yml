@@ -1,0 +1,261 @@
+# Deutsch. Spiegelt die Schlüssel von en.yml; Platzhalter wie {app} bleiben unverändert.
+
+meta:
+  locale: de_DE
+  title: "{app}: Kostenloses Yatzy-Würfelspiel fürs iPhone"
+  description: "Das Würfelspiel Yatzy fürs iPhone, mit echten 3D-Würfeln: klassisch oder in Rot, Grün und Blau. Gegen Computer oder Freunde. Gratis, offline, werbefrei."
+  og_title: "{app} · Fünf Würfel. Drei Farben. Ein perfekter Wurf."
+  og_description: "Das klassische Yatzy-Würfelspiel an einem edlen Spieltisch, mit farbenfrohem Dreh. Gratis fürs iPhone, ohne Werbung, ein einziger Kauf schaltet alles frei."
+  og_image_alt: "Rote, grüne und blaue Würfel auf einem Spieltisch aus Walnussholz und Filz, daneben ein Punktebuch aus Leder"
+
+nav:
+  skip: "Zum Inhalt springen"
+  home: "{app} – Startseite"
+  sections: "Bereiche"
+  play: "So wird gespielt"
+  rainbow: "Regenbogen-Modus"
+  features: "Details"
+  pricing: "Preise"
+  faq: "FAQ"
+  get: "Download"
+  menu: "Menü"
+  close: "Schließen"
+
+store:
+  badge_alt: "Laden im App Store"
+  platform: "Für iPhone"
+  language: "Sprache"
+
+hero:
+  eyebrow: "Das Yatzy-Würfelspiel, so schön wie nie"
+  tagline: "Fünf Würfel. Drei Farben. Ein perfekter Wurf."
+  lede: "Yatzy fürs iPhone, gespielt an einem edlen Spieltisch. Glänzend lackierte Würfel rollen über Walnussholz und Filz, und deine Punkte werden in Gold in ein ledernes Punktebuch eingetragen. Spiel klassisches Yatzy oder wechsle zu <em>Regenbogen</em>: Dort landet jeder Würfel zusätzlich rot, grün oder blau."
+  free_note: "Gratis spielen · Ein Kauf schaltet alles frei"
+  screenshot_alt: "Ein laufendes Spiel: oben das Punktebuch, in der Mitte die Würfel auf dem Filz und zwei behaltene Würfel in der Ablage"
+  scroll: "Probier einen Zug"
+
+demo:
+  eyebrow: "Probier einen Zug"
+  title: "Gleich hier würfeln"
+  intro: "Das ist eine echte Partie Rainbow Yatzy, direkt auf dieser Seite. Würfle bis zu dreimal, tippe die Würfel an, die du behalten willst, und wähle dann ein Feld auf dem Punkteblatt. Jedes Feld zeigt dir, wie viele Punkte deine Würfel dort bringen würden."
+  felt_hint: "Tippe auf Würfeln, um loszulegen"
+  keep_hint: "Tippe Würfel an, um sie zu behalten"
+  kept: "Behalten"
+  roll: "Würfeln"
+  roll_again: "Nochmal würfeln"
+  rolls_left_3: "Noch 3 Würfe"
+  rolls_left_2: "Noch 2 Würfe"
+  rolls_left_1: "Noch 1 Wurf"
+  rolls_left_0: "Keine Würfe mehr"
+  pick_box: "Wähle jetzt ein Feld zum Werten"
+  score_in: "Eintragen in"
+  round: "Runde"
+  of: "von"
+  upper_bonus: "Oberer Bonus"
+  total: "Gesamt"
+  new_game: "Neues Spiel"
+  game_over_title: "Spiel beendet"
+  game_over_body: "Du hast {score} Punkte erzielt. Die App speichert deine besten Spiele, lässt dich gegen einen Computergegner antreten und bis zu vier Personen reihum spielen."
+  turn_cta: "Gefällt’s dir? Das komplette Spiel hat echte 3D-Würfel, Sound, einen Computergegner und Reihum-Spiel für bis zu vier Personen."
+  dice_label: "Würfel {n}: {value}, {colour}"
+  kept_label: "behalten"
+  colour_red: "rot"
+  colour_green: "grün"
+  colour_blue: "blau"
+  score_label: "{name}: {score} Punkte"
+  scored_label: "{name}: {score} gewertet"
+  bonus_yatzy: "Yatzy-Bonus +100"
+  categories:
+    ones:      { short: "Einser",  name: "Einser",              rule: "Zähle die Einser zusammen." }
+    twos:      { short: "Zweier",  name: "Zweier",              rule: "Zähle die Zweier zusammen." }
+    threes:    { short: "Dreier",  name: "Dreier",              rule: "Zähle die Dreier zusammen." }
+    fours:     { short: "Vierer",  name: "Vierer",              rule: "Zähle die Vierer zusammen." }
+    fives:     { short: "Fünfer",  name: "Fünfer",              rule: "Zähle die Fünfer zusammen." }
+    sixes:     { short: "Sechser", name: "Sechser",             rule: "Zähle die Sechser zusammen." }
+    three_kind: { short: "3-Pasch", name: "Dreierpasch",        rule: "Drei gleiche Würfel. Zählt die Summe aller fünf Würfel." }
+    four_kind: { short: "4-Pasch", name: "Viererpasch",         rule: "Vier gleiche Würfel. Zählt die Summe aller fünf Würfel." }
+    full_house: { short: "Full H.", name: "Full House",         rule: "Drei von einer Zahl und zwei von einer anderen. 25 Punkte." }
+    small_straight: { short: "Kl.Str.", name: "Kleine Straße",  rule: "Vier Zahlen in Folge. 30 Punkte." }
+    large_straight: { short: "Gr.Str.", name: "Große Straße",   rule: "Fünf Zahlen in Folge. 40 Punkte." }
+    chance:    { short: "Chance",  name: "Chance",              rule: "Alles ist erlaubt. Zählt die Summe aller fünf Würfel." }
+    yatzy:     { short: "Yatzy",   name: "Yatzy",               rule: "Alle fünf Würfel zeigen dieselbe Zahl. 50 Punkte." }
+    red:       { short: "Rot",     name: "Rot",                 rule: "Zähle die roten Würfel zusammen." }
+    green:     { short: "Grün",    name: "Grün",                rule: "Zähle die grünen Würfel zusammen." }
+    blue:      { short: "Blau",    name: "Blau",                rule: "Zähle die blauen Würfel zusammen." }
+    colour_full: { short: "Farb-FH", name: "Farbiges Full House", rule: "Drei Würfel einer Farbe und zwei einer anderen. 15 Punkte." }
+    flush:     { short: "Farb-Y!", name: "Farb-Yatzy",          rule: "Alle fünf Würfel haben dieselbe Farbe. 35 Punkte." }
+
+modes:
+  eyebrow: "Zwei Arten zu spielen"
+  title: "Klassisches Yatzy und eine farbenfrohe neue Spielart"
+  classic_name: "Klassisch"
+  classic_meta: "5 elfenbeinfarbene Würfel · 13 Runden"
+  classic_body: "Das Würfelspiel, das jeder kennt. Würfle bis zu dreimal, behalte, was dir gefällt, und fülle dreizehn Felder mit Straßen, Full Houses und fünf Gleichen. Schaffst du 63 Punkte in der oberen Reihe, gibt es 35 Bonuspunkte."
+  rainbow_name: "Regenbogen"
+  rainbow_meta: "3 Farben · 18 Runden"
+  rainbow_body: "Bei jedem Wurf landet jeder Würfel zusätzlich zufällig rot, grün oder blau. So bekommt das Punkteblatt eine dritte Reihe, und du hast in jedem Zug ein zweites Ziel: die Zahlen, die Farben oder beides."
+
+rainbow:
+  eyebrow: "Regenbogen-Modus"
+  title: "Eine ganz neue Reihe zum Füllen"
+  intro: "Der Regenbogen-Modus behält jedes Feld aus dem klassischen Yatzy und fügt fünf weitere hinzu. Ein Wurf, der für die Zahlen nichts taugt, kann für die Farben perfekt sein. Es gibt also immer etwas, das sich lohnt."
+  colours_title: "Rot, Grün und Blau"
+  colours_body: "Zähle die Würfel einer Farbe zusammen. Drei grüne Würfel mit 6, 5 und 4 bringen 15 Punkte bei Grün."
+  colour_full_title: "Farbiges Full House"
+  colour_full_body: "Drei Würfel einer Farbe und zwei einer anderen. Bringt 15 Punkte."
+  flush_title: "Farb-Yatzy"
+  flush_body: "Alle fünf Würfel in derselben Farbe. Bringt 35 Punkte und wird gebührend gefeiert."
+  odds_note: "Jeder Würfel ist mit gleicher Wahrscheinlichkeit rot, grün oder blau, ganz egal, welche Zahl er zeigt."
+
+features:
+  eyebrow: "Liebe zum Detail"
+  title: "Gemacht wie ein richtiger Spieltisch"
+  items:
+    - icon: physics
+      title: "Echte Würfel, echte Physik"
+      body: "Die Würfel fliegen über den Tisch, prallen von der Bande ab, stoßen aneinander und kommen zur Ruhe. Die Seite, die oben liegt, ist die, die zählt."
+    - icon: flick
+      title: "Zum Werfen wischen"
+      body: "Wische auf dem Tisch nach oben, um zu werfen, oder tippe auf Würfeln. Tippe einen Würfel an, um ihn in die Ablage zu legen, und tippe ihn noch einmal an, um ihn zurückzulegen."
+    - icon: sound
+      title: "Klang, den man spürt"
+      body: "Jedes Klackern und jeder dumpfe Aufprall auf dem Filz passt genau dazu, was ein Würfel getroffen hat und wie hart, mit passendem haptischem Feedback. Vorgefertigte Sound-Schleifen gibt es nicht."
+    - icon: scorebook
+      title: "Ein Punktebuch, das mitdenkt"
+      body: "Jedes offene Feld zeigt dir in Gold, was deine Würfel dort gerade bringen würden. Wähle ein Feld und tippe zum Bestätigen noch einmal. Halte ein Feld gedrückt, um seine Regel zu sehen."
+    - icon: opponent
+      title: "Ein scharfsinniger Computergegner"
+      body: "Der Computer berechnet bei jedem Wurf und für jedes Feld die Chancen, und du kannst zusehen, wie er Würfel behält und Felder wählt. Ein würdiger Gegner."
+    - icon: friends
+      title: "Reihum spielen"
+      body: "Bis zu vier Spieler an einem Handy, Menschen und Computer beliebig gemischt. {app} merkt sich eure Namen und führt Buch über die Siege."
+    - icon: offline
+      title: "Spielt überall"
+      body: "Kein Konto, keine Anmeldung, keine Verbindung nötig. Dein Spiel wird laufend gespeichert, sodass du später einfach weitermachen kannst."
+    - icon: languages
+      title: "Spricht deine Sprache"
+      body: "Jedes Wort im Spiel ist in 60 Sprachen übersetzt, damit alle am Tisch in ihrer eigenen spielen können."
+
+pricing:
+  eyebrow: "Preise"
+  title: "Gratis spielen. Einmal freischalten, für immer behalten."
+  intro: "Probier jeden Teil des Spiels kostenlos aus. Wenn es dich nicht mehr loslässt, schalte es mit einem einzigen Kauf frei. Dann gehört es dir, auf all deinen Geräten, für immer."
+  free_name: "Gratis"
+  free_price: "Gratis"
+  free_caption: "Zum Ausprobieren"
+  free_items:
+    - "Die Modi Klassisch und Regenbogen"
+    - "Bis zu {free_players} Spieler, gegen den Computer oder gegen Freunde"
+    - "{free_games} Spiele pro Tag"
+    - "Alle Funktionen, Sounds und Siegesfeiern"
+  full_name: "Vollversion"
+  full_price: "Einmal zahlen"
+  full_caption: "Ein einziger In-App-Kauf. Für immer deins."
+  full_items:
+    - "Alles aus der Gratisversion"
+    - "Bis zu 4 Spieler, Menschen oder Computer"
+    - "Unbegrenzt viele Spiele, jeden Tag"
+    - "Alle künftigen Updates inklusive"
+  full_cta: "In der App freischalten"
+  promise_title: "Unser Versprechen"
+  promise_items:
+    - "Keine Werbung. Weder jetzt noch irgendwann."
+    - "Keine Abos und keine Jahrespläne."
+    - "Keine Münzen, Edelsteine, Energie oder Lootboxen."
+  price_note: "Der App Store zeigt dir den Preis vor dem Kauf in deiner Währung an."
+
+faq:
+  eyebrow: "Fragen"
+  title: "Gut zu wissen"
+  items:
+    - q: "Ist das Spiel wirklich kostenlos?"
+      a: "Ja. Die Gratisversion enthält beide Spielmodi und alle Funktionen. Sie ist auf {free_players} Spieler und {free_games} Spiele pro Tag begrenzt. Werbung gibt es in keiner der beiden Versionen."
+    - q: "Was schaltet die Vollversion frei?"
+      a: "Unbegrenzt viele Spiele und bis zu vier Spieler, solange du die App hast. Es ist ein einmaliger In-App-Kauf, kein Abo, und künftige Updates sind inklusive. Der App Store zeigt dir den Preis in deiner Währung an."
+    - q: "Wie spielt man Yatzy?"
+      a: "In jedem Zug würfelst du bis zu dreimal mit fünf Würfeln und behältst zwischen den Würfen beliebig viele davon. Dann trägst du das Ergebnis in ein leeres Feld des Punkteblatts ein, etwa Full House, eine Straße oder Yatzy (fünf Gleiche). Sind alle Felder gefüllt, gewinnt die höchste Gesamtpunktzahl."
+    - q: "Was ist der Unterschied zwischen klassischem Yatzy und Regenbogen?"
+      a: "Klassisch ist das bekannte Spiel über 13 Runden mit fünf elfenbeinfarbenen Würfeln. Bei Regenbogen landet jeder Würfel zusätzlich rot, grün oder blau, und fünf weitere Felder werten die Farben: Rot, Grün, Blau, Farbiges Full House und Farb-Yatzy. Eine Partie dauert 18 Runden."
+    - q: "Auf einem anderen iPhone gekauft: Muss ich noch einmal zahlen?"
+      a: "Nein. Öffne {app}, während du mit demselben Apple Account angemeldet bist, und tippe auf „Kauf wiederherstellen“. Deine Freischaltung ist sofort wieder da."
+    - q: "Wie funktionieren die Regenbogen-Würfel?"
+      a: "Im Regenbogen-Modus landet jeder Würfel bei jedem Wurf zufällig rot, grün oder blau, jede Farbe mit gleicher Wahrscheinlichkeit. Die Farbe hat nichts mit der Zahl zu tun: Eine rote 6 ist genauso wahrscheinlich wie eine blaue 6."
+    - q: "Kann ich gegen den Computer spielen?"
+      a: "Ja. Jeder Platz kann mit einem Menschen oder dem Computer besetzt werden. Du kannst also allein gegen den Computer spielen, mit Freunden oder beides. Der Computer wählt immer den Zug mit der besten zu erwartenden Punktzahl."
+    - q: "Kann ich offline spielen?"
+      a: "Ja. {app} funktioniert komplett offline, und du brauchst kein Konto."
+    - q: "Auf welchen Geräten läuft das Spiel?"
+      a: "Auf dem iPhone ab iOS 18. Eine Android-Version gibt es nicht."
+    - q: "Welche Daten werden erfasst?"
+      a: "Sehr wenige, und keine, die dich identifizieren: anonyme Absturzberichte, damit wir Fehler beheben können, und anonyme Zählungen, etwa wie viele Spiele gespielt werden, damit wir das Spiel verbessern können. Es gibt keine Werbung und kein Tracking."
+      link: privacy
+      link_text: "Datenschutzerklärung lesen"
+
+cta:
+  title: "Nimm Platz"
+  body: "Dein Tisch ist bereit. Lade {app} kostenlos aufs iPhone und finde heraus, wie lange es bis zu deinem ersten Farb-Yatzy dauert."
+
+footer:
+  privacy: "Datenschutz"
+  support: "Support"
+  more_by: "Mehr von {developer}"
+  language: "Sprache"
+  copyright: "©\u00a0{year} {developer}"
+  trademark: "Apple, das Apple Logo und iPhone sind Marken der Apple Inc., die in den USA und weiteren Ländern eingetragen sind. App Store ist eine Dienstleistungsmarke der Apple Inc."
+
+privacy:
+  title: "Datenschutzerklärung"
+  meta_description: "Wie {app} mit deinen Daten umgeht: kein Konto, keine Werbung, kein Tracking, anonyme Absturzberichte und anonyme Nutzungszählungen."
+  updated: "Zuletzt aktualisiert: {date}"
+  body: |
+    <p><strong>Kurz gesagt:</strong> {app} hat keine Konten, keine Werbung und kein Tracking. Deine Spiele bleiben auf deinem Gerät. Die App sendet anonyme Absturzberichte, damit wir Probleme beheben können, und anonyme Nutzungszählungen, damit wir das Spiel verbessern können. Beides lässt keine Rückschlüsse auf deine Person zu.</p>
+
+    <h2>Wer wir sind</h2>
+    <p>{app} wird von {developer} entwickelt, einem unabhängigen Entwickler im Vereinigten Königreich, der für die wenigen hier beschriebenen Daten der Verantwortliche ist.</p>
+
+    <h2>Was auf deinem Gerät bleibt</h2>
+    <p>Deine laufenden Spiele, Spielernamen, Punkte, Siegesbilanzen und Einstellungen werden ausschließlich auf deinem iPhone gespeichert. Wir bekommen sie nie zu sehen.</p>
+
+    <h2>Absturz- und Fehlerberichte</h2>
+    <p>Wenn {app} abstürzt oder auf einen Fehler stößt, sendet die App einen Bericht an unseren Dienst zur Fehlerüberwachung, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Ein Bericht enthält nur technische Angaben: was im Code schiefgelaufen ist, die App-Version, dein iPhone-Modell, die iOS-Version und die Sprache. Er enthält weder deinen Namen noch Spielernamen, deinen Apple Account, deinen Standort oder eine Werbe-ID. Wir verwenden diese Berichte ausschließlich, um Fehler zu finden und zu beheben, und bewahren sie höchstens 90 Tage lang auf.</p>
+
+    <h2>Nutzungsstatistiken</h2>
+    <p>Um zu erfahren, welche Teile des Spiels besonders gut ankommen, zählt {app} anonyme Ereignisse, zum Beispiel wenn ein Spiel begonnen oder beendet wird, den Spielmodus und die Zahl der Spieler. Wir nutzen dafür <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Deutschland), einen datenschutzfreundlichen Analysedienst, der so gebaut ist, dass er niemanden identifizieren kann. Statt einer Geräte- oder Nutzer-ID erhält er einen Zufallswert, der auf deinem iPhone gesalzen und gehasht wird, sodass er sich nicht auf dich zurückführen lässt, und er speichert keine IP-Adressen. Die Zählungen werden nicht für Werbung verwendet, nicht mit anderen Daten zusammengeführt und an niemanden weitergegeben.</p>
+
+    <h2>Käufe</h2>
+    <p>Die Freischaltung der Vollversion wird vollständig von Apple über den App Store abgewickelt. Deine Zahlungsdaten bekommen wir nie zu sehen. Apple teilt der App lediglich mit, ob die Freischaltung gekauft wurde.</p>
+
+    <h2>Was wir niemals tun</h2>
+    <p>Wir zeigen keine Werbung, verkaufen keine Daten, verwenden keine Werbe-IDs, verfolgen dich nicht über andere Apps oder Websites hinweg und fragen nicht nach Zugriff auf deine Kontakte, Fotos, deinen Standort, deine Kamera oder dein Mikrofon.</p>
+
+    <h2>Kinder</h2>
+    <p>{app} ist für alle Altersgruppen geeignet und erhebt von niemandem personenbezogene Daten, auch nicht von Kindern.</p>
+
+    <h2>Diese Website</h2>
+    <p>Diese Website setzt keine Cookies und verwendet keine Tracker. Sie wird auf GitHub Pages gehostet. GitHub speichert aus Sicherheitsgründen übliche Server-Logs, zum Beispiel IP-Adressen. Siehe die <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+
+    <h2>Deine Rechte</h2>
+    <p>Da wir nichts speichern, was dich identifiziert, gibt es in der Regel nichts, was wir dir zeigen, berichtigen oder löschen könnten. Wenn du Fragen zu deinen Daten hast, kontaktiere uns über die Angaben auf unserer <a href="{support_url}">Support-Seite</a>. Wenn du dich im Vereinigten Königreich oder in der EU befindest, kannst du dich außerdem bei deiner Datenschutzaufsichtsbehörde beschweren.</p>
+
+    <h2>Änderungen</h2>
+    <p>Wenn sich diese Datenschutzerklärung ändert, aktualisieren wir sie hier und passen das Datum oben an.</p>
+
+support:
+  title: "Support"
+  meta_description: "Hilfe zu {app}: So spielst du Yatzy und den Regenbogen-Modus, so stellst du deinen Kauf wieder her und so erreichst du uns."
+  intro: "Etwas funktioniert nicht oder du hast eine Frage zu den Regeln? Die meisten Antworten findest du unten. Falls deine nicht dabei ist, schreib uns, und wir melden uns so schnell wie möglich."
+  contact_title: "Kontakt"
+  contact_body: "Schreib uns eine E-Mail und sag uns, welches iPhone und welche iOS-Version du verwendest. Ein Screenshot hilft auch."
+  contact_cta: "E-Mail an den Support"
+  contact_pending: "Vor dem Start wird hier eine E-Mail-Adresse für den Support ergänzt."
+  restore_title: "Kauf wiederherstellen"
+  restore_body: "Öffne {app} auf einem neuen oder zurückgesetzten iPhone, öffne das Menü und tippe auf „Kauf wiederherstellen“. Achte darauf, dass du mit dem Apple Account angemeldet bist, mit dem du gekauft hast."
+  rules_title: "Die Regeln"
+  rules_body: "In jedem Zug würfelst du bis zu dreimal. Zwischen den Würfen behältst du beliebig viele Würfel und würfelst mit dem Rest erneut. Dann trägst du deine Würfel in ein leeres Feld ein, auch wenn das eine Null bedeutet. Sind alle Felder voll, gewinnt die höchste Gesamtpunktzahl. Mit 63 oder mehr Punkten in der oberen Reihe gibt es 35 Bonuspunkte, und jedes weitere Yatzy nach deinem ersten 50er bringt 100 Punkte extra."
+  rules_rainbow: "Der Regenbogen-Modus fügt Rot, Grün, Blau, Farbiges Full House und Farb-Yatzy hinzu. In der App kannst du ein Feld gedrückt halten, um seine Regel zu sehen."
+  back: "Zurück zu {app}"
+
+notfound:
+  title: "Hier ist nichts"
+  body: "Diese Seite ist vom Tisch gerollt."
+  back: "Zurück zu {app}"

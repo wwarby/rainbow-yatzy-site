@@ -1,0 +1,261 @@
+# Čeština. Klíče a pořadí jako v en.yml.
+
+meta:
+  locale: cs_CZ
+  title: "{app}: kostková hra Yatzy zdarma pro iPhone"
+  description: "Hra v kostky Yatzy pro iPhone: realistické 3D kostky, klasická pravidla i barevný Duhový režim. Proti počítači i s přáteli. Zdarma, offline, bez reklam."
+  og_title: "{app} · Pět kostek. Tři barvy. Jeden dokonalý hod."
+  og_description: "Klasická kostková hra Yatzy na luxusním herním stole, s barevným zpestřením. Zdarma pro iPhone, bez reklam a jedna platba odemkne vše."
+  og_image_alt: "Červené, zelené a modré kostky na herním stole z ořechového dřeva a sukna vedle kožené knihy skóre"
+
+nav:
+  skip: Přeskočit na obsah
+  home: "{app} – úvodní stránka"
+  sections: Sekce
+  play: Jak se hraje
+  rainbow: Duhový režim
+  features: Podrobnosti
+  pricing: Ceny
+  faq: Časté dotazy
+  get: Stáhnout
+  menu: Nabídka
+  close: Zavřít
+
+store:
+  badge_alt: Stáhnout v App Store
+  platform: Pro iPhone
+  language: Jazyk
+
+hero:
+  eyebrow: Kostková hra Yatzy v nejkrásnější podobě
+  tagline: Pět kostek. Tři barvy. Jeden dokonalý hod.
+  lede: "Yatzy pro iPhone na luxusním herním stole. Lesklé lakované kostky se kutálejí po ořechovém dřevě a suknu a vaše body se zlatem zapisují do kožené knihy skóre. Hrajte klasické Yatzy, nebo přepněte do <em>Duhového</em> režimu, ve kterém každá kostka padne navíc červená, zelená, nebo modrá."
+  free_note: "Hrajte zdarma · Jeden nákup odemkne vše"
+  screenshot_alt: "Rozehraná hra: kniha skóre nahoře, kostky na suknu uprostřed a dvě ponechané kostky v přihrádce"
+  scroll: Zkuste si tah
+
+demo:
+  eyebrow: Zkuste si tah
+  title: Házejte přímo tady
+  intro: "Tohle je skutečná hra Rainbow Yatzy přímo na této stránce. Házejte až třikrát, klepnutím si ponechte kostky, které chcete, a pak vyberte políčko v tabulce skóre. Každé políčko ukazuje, kolik bodů by vaše kostky daly."
+  felt_hint: Klepněte na Hodit a hoďte kostkami
+  keep_hint: Klepnutím si kostky ponecháte
+  kept: Drženo
+  roll: Hodit
+  roll_again: Hodit znovu
+  rolls_left_3: Zbývají 3 hody
+  rolls_left_2: Zbývají 2 hody
+  rolls_left_1: Zbývá 1 hod
+  rolls_left_0: Už žádný hod
+  pick_box: Teď vyberte políčko k zápisu
+  score_in: Zapsat do
+  round: Kolo
+  of: z
+  upper_bonus: Horní bonus
+  total: Celkem
+  new_game: Nová hra
+  game_over_title: Konec hry
+  game_over_body: "Vaše skóre: {score}. Aplikace si pamatuje vaše nejlepší hry, postaví vás proti počítači a nechá se u hry střídat až čtyři hráče."
+  turn_cta: "Baví vás to? Plná hra nabízí skutečné 3D kostky, zvuk, počítačového soupeře a hru na jednom telefonu až pro čtyři."
+  dice_label: "Kostka {n}: {value}, {colour}"
+  kept_label: držená
+  colour_red: červená
+  colour_green: zelená
+  colour_blue: modrá
+  score_label: "{name}, dalo by {score}"
+  scored_label: "{name}, zapsáno {score}"
+  bonus_yatzy: "Bonus za Yatzy +100"
+  categories:
+    ones:      { short: "Jedn.",    name: "Jedničky",           rule: "Sečtěte jedničky." }
+    twos:      { short: "Dvojky",   name: "Dvojky",             rule: "Sečtěte dvojky." }
+    threes:    { short: "Trojky",   name: "Trojky",             rule: "Sečtěte trojky." }
+    fours:     { short: "Čtyřky",   name: "Čtyřky",             rule: "Sečtěte čtyřky." }
+    fives:     { short: "Pětky",    name: "Pětky",              rule: "Sečtěte pětky." }
+    sixes:     { short: "Šestky",   name: "Šestky",             rule: "Sečtěte šestky." }
+    three_kind: { short: "Trojice", name: "Trojice",            rule: "Tři stejné kostky. Počítá se součet všech pěti kostek." }
+    four_kind: { short: "Čtveř.", name: "Čtveřice",           rule: "Čtyři stejné kostky. Počítá se součet všech pěti kostek." }
+    full_house: { short: "Full H.", name: "Full House",         rule: "Tři kostky s jedním číslem a dvě s jiným. 25 bodů." }
+    small_straight: { short: "M.post.", name: "Malá postupka", rule: "Čtyři čísla za sebou. 30 bodů." }
+    large_straight: { short: "V.post.", name: "Velká postupka", rule: "Pět čísel za sebou. 40 bodů." }
+    chance:    { short: "Šance",    name: "Šance",              rule: "Cokoli. Počítá se součet všech pěti kostek." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",              rule: "Všech pět kostek se stejným číslem. 50 bodů." }
+    red:       { short: "Červená",  name: "Červená",            rule: "Sečtěte červené kostky." }
+    green:     { short: "Zelená",   name: "Zelená",             rule: "Sečtěte zelené kostky." }
+    blue:      { short: "Modrá",    name: "Modrá",              rule: "Sečtěte modré kostky." }
+    colour_full: { short: "B.Full", name: "Barevný Full House", rule: "Tři kostky jedné barvy a dvě jiné. 15 bodů." }
+    flush:     { short: "B.Yatzy", name: "Barevné Yatzy",      rule: "Všech pět kostek stejné barvy. 35 bodů." }
+
+modes:
+  eyebrow: Dva způsoby hry
+  title: Klasické Yatzy a nový, barevný způsob hry
+  classic_name: Klasika
+  classic_meta: 5 slonovinových kostek · 13 kol
+  classic_body: "Kostková hra, kterou zná každý. Házejte až třikrát, nechte si, co se vám hodí, a zaplňte třináct políček postupkami, full housy a pěti stejnými. Když v horní řadě získáte 63 bodů, dostanete bonus 35 bodů."
+  rainbow_name: Duhová
+  rainbow_meta: 3 barvy · 18 kol
+  rainbow_body: "Každá kostka navíc při každém hodu náhodně padne červená, zelená, nebo modrá. Tabulka skóre tak získá třetí řadu a vy v každém tahu druhý cíl: čísla, barvy, nebo obojí."
+
+rainbow:
+  eyebrow: Duhový režim
+  title: Celá nová řada k vyplnění
+  intro: "Duhový režim zachovává všechna políčka klasického Yatzy a přidává pět nových. Hod, který je pro čísla k ničemu, může být pro barvy ideální, takže je vždycky o co hrát."
+  colours_title: Červená, zelená a modrá
+  colours_body: "Sečtěte kostky jedné barvy. Tři zelené s čísly 6, 5 a 4 dají v políčku Zelená 15 bodů."
+  colour_full_title: Barevný Full House
+  colour_full_body: "Tři kostky jedné barvy a dvě jiné. Za 15 bodů."
+  flush_title: Barevné Yatzy
+  flush_body: "Všech pět kostek stejné barvy. Za 35 bodů a s pořádnou oslavou."
+  odds_note: "Každá kostka padne červená, zelená, nebo modrá se stejnou pravděpodobností, ať ukazuje jakékoli číslo."
+
+features:
+  eyebrow: Do detailu
+  title: Jako skutečný herní stůl
+  items:
+    - icon: physics
+      title: Skutečné kostky, skutečná fyzika
+      body: "Kostky letí, odrážejí se od mantinelů, narážejí do sebe a nakonec se zastaví. Počítá se ta stěna, která skončí nahoře."
+    - icon: flick
+      title: Švihněte a hoďte
+      body: "Švihnutím prstu nahoru po stole hodíte, nebo klepněte na Hodit. Klepnutím na kostku ji odložíte do přihrádky, dalším klepnutím ji vrátíte zpět."
+    - icon: sound
+      title: Zvuk, který cítíte
+      body: "Každé cvaknutí i tlumený dopad na sukno odpovídá tomu, do čeho a jak silně kostka narazila, a doprovází je odpovídající haptická odezva. Žádné nahrané smyčky."
+    - icon: scorebook
+      title: Kniha skóre, která myslí dopředu
+      body: "Každé volné políčko zlatě ukazuje, kolik bodů by vaše kostky daly právě teď. Vyberte políčko a dalším klepnutím volbu potvrďte. Podržením prstu na kterémkoli políčku zobrazíte jeho pravidlo."
+    - icon: opponent
+      title: Bystrý počítačový soupeř
+      body: "Počítač propočítává šance při každém hodu a pro každé políčko a vy můžete sledovat, které kostky si nechává a kam zapisuje. Je to důstojný soupeř."
+    - icon: friends
+      title: Hra na jednom telefonu
+      body: "Až čtyři hráči na jednom telefonu, v libovolné kombinaci lidí a počítačů. {app} si pamatuje vaše jména a průběžně počítá výhry."
+    - icon: offline
+      title: Hrajte kdekoli
+      body: "Bez účtu, bez přihlašování a bez připojení. Hra se průběžně ukládá, takže v ní můžete pokračovat později."
+    - icon: languages
+      title: Mluví vaším jazykem
+      body: "Každé slovo ve hře je přeloženo do 60 jazyků, takže každý u stolu může hrát ve své řeči."
+
+pricing:
+  eyebrow: Ceny
+  title: Hrajte zdarma. Odemkněte jednou, navždy.
+  intro: "Vyzkoušejte zdarma každou část hry. Pokud vás chytne, odemkněte ji jediným nákupem a bude vaše – na všech vašich zařízeních, napořád."
+  free_name: Verze zdarma
+  free_price: "Zdarma"
+  free_caption: Na vyzkoušení
+  free_items:
+    - Režimy Klasika a Duhová
+    - "Až {free_players} hráči, proti počítači nebo s kamarádem"
+    - "Hrajte {free_games}× denně"
+    - Všechny funkce, zvuky i oslavy
+  full_name: Plná hra
+  full_price: Zaplaťte jednou
+  full_caption: Jediný nákup v aplikaci. Vaše navždy.
+  full_items:
+    - Vše z verze zdarma
+    - Až 4 hráči, lidé i počítač
+    - Neomezený počet her každý den
+    - Všechny budoucí aktualizace v ceně
+  full_cta: Odemknout v aplikaci
+  promise_title: Náš slib
+  promise_items:
+    - Žádné reklamy. Ani teď, ani nikdy.
+    - Žádná předplatná ani roční plány.
+    - Žádné mince, drahokamy, energie ani lootboxy.
+  price_note: "Před nákupem vám App Store ukáže cenu ve vaší měně."
+
+faq:
+  eyebrow: Otázky
+  title: Dobré vědět
+  items:
+    - q: Je hra opravdu zdarma?
+      a: "Ano. Verze zdarma obsahuje oba herní režimy a všechny funkce. Hrát v ní můžete nanejvýš ve {free_players} a {free_games}× denně. Reklamy nejsou v žádné verzi."
+    - q: Co odemkne plná verze hry?
+      a: "Neomezený počet her a až čtyři hráče, a to tak dlouho, dokud budete aplikaci mít. Jde o jednorázový nákup v aplikaci, ne o předplatné, a budoucí aktualizace jsou v ceně. App Store vám ukáže cenu ve vaší měně."
+    - q: Jak se hraje Yatzy?
+      a: "V každém tahu házíte pěti kostkami až třikrát a mezi hody si můžete libovolné kostky ponechat. Pak hod zapíšete do jednoho prázdného políčka v tabulce skóre, například jako full house, postupku nebo Yatzy (pět stejných). Až budou všechna políčka vyplněná, vyhrává nejvyšší součet."
+    - q: Jaký je rozdíl mezi klasickým Yatzy a Duhovým režimem?
+      a: "Klasika je známá hra na 13 kol s pěti slonovinovými kostkami. V Duhovém režimu každá kostka navíc padne červená, zelená, nebo modrá a pět políček navíc boduje barvy: Červená, Zelená, Modrá, Barevný Full House a Barevné Yatzy. Hra trvá 18 kol."
+    - q: Musím hru na dalším iPhonu kupovat znovu?
+      a: "Ne. Použijte stejný účet Apple, otevřete {app} a klepněte na Obnovit nákup. Odemčená hra se vám hned vrátí."
+    - q: Jak fungují duhové kostky?
+      a: "V Duhovém režimu padne každá kostka při každém hodu náhodně červená, zelená, nebo modrá, každá barva se stejnou pravděpodobností. Barva nijak nesouvisí s číslem, takže červená šestka je stejně pravděpodobná jako modrá."
+    - q: Můžu hrát proti počítači?
+      a: "Ano. Na každém místě může hrát člověk, nebo počítač, takže můžete hrát sami proti počítači, s přáteli, nebo obojí. Počítač volí tah s nejvyšším očekávaným počtem bodů."
+    - q: Dá se hrát offline?
+      a: "Ano. {app} funguje zcela offline a nepotřebujete žádný účet."
+    - q: Na jakých zařízeních hra běží?
+      a: "Na iPhonu se systémem iOS 18 nebo novějším. Verze pro Android neexistuje."
+    - q: Jaká data shromažďujete?
+      a: "Velmi málo a nic, co by vás identifikovalo: anonymní zprávy o pádech, abychom mohli opravovat chyby, a anonymní počty, například odehraných her, abychom mohli hru vylepšovat. Žádné reklamy ani sledování."
+      link: privacy
+      link_text: Přečtěte si zásady ochrany osobních údajů
+
+cta:
+  title: Přisedněte si
+  body: "Stůl je připravený. Stáhněte si {app} zdarma do iPhonu a uvidíte, jak dlouho vám potrvá hodit první Barevné Yatzy."
+
+footer:
+  privacy: Soukromí
+  support: Podpora
+  more_by: "Další aplikace: {developer}"
+  language: Jazyk
+  copyright: "© {year} {developer}. Všechna práva vyhrazena."
+  trademark: "Apple, logo Apple a iPhone jsou ochranné známky společnosti Apple Inc., registrované v USA a dalších zemích. App Store je servisní známka společnosti Apple Inc."
+
+privacy:
+  title: Zásady ochrany osobních údajů
+  meta_description: "Jak {app} nakládá s vašimi daty: žádný účet, žádné reklamy, žádné sledování, jen anonymní zprávy o pádech a anonymní statistiky používání."
+  updated: "Poslední aktualizace: {date}"
+  body: |
+    <p><strong>Ve zkratce:</strong> {app} nemá žádné účty, reklamy ani sledování. Vaše hry zůstávají ve vašem zařízení. Aplikace odesílá anonymní zprávy o pádech, abychom mohli opravovat problémy, a anonymní statistiky používání, abychom mohli hru vylepšovat. Ani jedno z toho vás nedokáže identifikovat.</p>
+
+    <h2>Kdo jsme</h2>
+    <p>{app} vytváří {developer}, nezávislý vývojář ze Spojeného království, který je správcem těch několika málo údajů popsaných v tomto dokumentu.</p>
+
+    <h2>Co zůstává ve vašem zařízení</h2>
+    <p>Rozehrané hry, jména hráčů, skóre, počty výher a nastavení jsou uloženy pouze ve vašem iPhonu. Nikdy je nevidíme.</p>
+
+    <h2>Zprávy o pádech a chybách</h2>
+    <p>Pokud {app} spadne nebo narazí na chybu, odešle zprávu naší službě pro sledování chyb <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Zpráva obsahuje pouze technické údaje: co se v kódu pokazilo, verzi aplikace, model vašeho iPhonu, verzi iOS a jazyk. Neobsahuje vaše jméno, jména hráčů, váš účet Apple, vaši polohu ani reklamní identifikátor. Tyto zprávy používáme výhradně k vyhledávání a opravám chyb a uchováváme je nejvýše 90 dní.</p>
+
+    <h2>Statistiky používání</h2>
+    <p>Abychom věděli, které části hry hráče baví, {app} počítá anonymní události, například zahájení nebo dokončení hry, herní režim a počet hráčů. Používáme <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Německo), analytickou službu zaměřenou na soukromí, která je navržena tak, aby nikoho nedokázala identifikovat. Místo identifikátoru zařízení nebo uživatele dostává náhodnou hodnotu, která se osolí a zahašuje přímo ve vašem iPhonu, takže ji nelze zpětně spojit s vámi, a neukládá IP adresy. Statistiky se nepoužívají k reklamě, nekombinují se s jinými daty a s nikým dalším se nesdílejí.</p>
+
+    <h2>Nákupy</h2>
+    <p>Odemčení plné hry vyřizuje výhradně Apple prostřednictvím App Storu. Vaše platební údaje nikdy nevidíme. Apple aplikaci sděluje pouze to, zda bylo odemčení zakoupeno.</p>
+
+    <h2>Co nikdy neděláme</h2>
+    <p>Nezobrazujeme reklamy, neprodáváme data, nepoužíváme reklamní identifikátory, nesledujeme vás v jiných aplikacích ani na webech a nežádáme o přístup ke kontaktům, fotkám, poloze, fotoaparátu ani mikrofonu.</p>
+
+    <h2>Děti</h2>
+    <p>Aplikace {app} je vhodná pro všechny věkové kategorie a od nikoho, včetně dětí, neshromažďuje žádné osobní údaje.</p>
+
+    <h2>Tento web</h2>
+    <p>Tento web nepoužívá soubory cookie ani sledovací nástroje. Běží na službě GitHub Pages, která z bezpečnostních důvodů vede standardní serverové záznamy, například IP adresy. Viz <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">prohlášení GitHubu o ochraně osobních údajů</a>.</p>
+
+    <h2>Vaše práva</h2>
+    <p>Protože o vás neuchováváme nic, co by vás identifikovalo, obvykle vám nemáme co ukázat, opravit ani smazat. Pokud máte jakýkoli dotaz ohledně svých údajů, kontaktujte nás prostřednictvím údajů na naší <a href="{support_url}">stránce podpory</a>. Pokud se nacházíte ve Spojeném království nebo v EU, můžete také podat stížnost u svého dozorového úřadu pro ochranu osobních údajů.</p>
+
+    <h2>Změny</h2>
+    <p>Pokud se tyto zásady změní, aktualizujeme je zde a změníme datum nahoře.</p>
+
+support:
+  title: Podpora
+  meta_description: "Pomoc s {app}: jak hrát Yatzy a Duhový režim, jak obnovit nákup a jak nás kontaktovat."
+  intro: "Něco nefunguje, nebo máte dotaz k pravidlům? Většinu odpovědí najdete níže. Pokud tu ta vaše není, ozvěte se nám a odpovíme co nejdřív."
+  contact_title: Kontaktujte nás
+  contact_body: "Napište nám e-mail a uveďte, jaký iPhone a jakou verzi iOS používáte. Pomůže i snímek obrazovky."
+  contact_cta: Napsat podpoře
+  contact_pending: "E-mailovou adresu podpory sem doplníme před spuštěním."
+  restore_title: Obnovení nákupu
+  restore_body: "Na novém nebo resetovaném iPhonu otevřete {app}, otevřete nabídku a klepněte na Obnovit nákup. Ujistěte se, že jste přihlášeni ke stejnému účtu Apple, pod kterým byla hra zakoupena."
+  rules_title: Pravidla
+  rules_body: "V každém tahu házíte až třikrát. Mezi hody si nechte libovolné kostky a se zbytkem hoďte znovu. Pak kostky zapište do jednoho prázdného políčka, i kdyby to mělo znamenat nulu. Když jsou všechna políčka plná, vyhrává nejvyšší součet. Za 63 a více bodů v horní řadě získáte bonus 35 bodů a každé další Yatzy po prvním (za 50 bodů) má hodnotu dalších 100 bodů."
+  rules_rainbow: "Duhový režim přidává políčka Červená, Zelená, Modrá, Barevný Full House a Barevné Yatzy. V aplikaci zobrazíte pravidlo kteréhokoli políčka podržením prstu."
+  back: "Zpět na {app}"
+
+notfound:
+  title: Tady nic není
+  body: "Tahle stránka se skutálela ze stolu."
+  back: "Zpět na {app}"

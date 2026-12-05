@@ -1,0 +1,261 @@
+# Slovenščina. Ključi in vrstni red kot v en.yml.
+
+meta:
+  locale: sl_SI
+  title: "{app}: brezplačna igra s kockami za iPhone"
+  description: "Igra s kockami Yatzy za iPhone: 3D kocke, klasična pravila in Mavrični način. Proti računalniku ali s prijatelji. Brezplačno, brez povezave, brez oglasov."
+  og_title: "{app} · Pet kock. Tri barve. En popoln met."
+  og_description: "Klasična igra s kockami Yatzy na razkošni igralni mizi, z barvitim preobratom. Brezplačno za iPhone, brez oglasov, en sam nakup odklene vse."
+  og_image_alt: "Rdeče, zelene in modre kocke na igralni mizi iz orehovega lesa in sukna, ob usnjenem točkovniku"
+
+nav:
+  skip: Preskoči na vsebino
+  home: "{app} – domača stran"
+  sections: Razdelki
+  play: Kako se igra
+  rainbow: Mavrični način
+  features: Podrobnosti
+  pricing: Cene
+  faq: Pogosta vprašanja
+  get: Prenesi
+  menu: Meni
+  close: Zapri
+
+store:
+  badge_alt: Prenesite iz trgovine App Store
+  platform: Za iPhone
+  language: Jezik
+
+hero:
+  eyebrow: Igra s kockami Yatzy v vsem svojem sijaju
+  tagline: Pet kock. Tri barve. En popoln met.
+  lede: "Yatzy za iPhone na razkošni igralni mizi. Bleščeče lakirane kocke se kotalijo po orehovem lesu in suknu, vaše točke pa se z zlatom vpisujejo v usnjen točkovnik. Igrajte klasični Yatzy ali preklopite na <em>Mavrični</em> način, v katerem vsaka kocka pade tudi rdeča, zelena ali modra."
+  free_note: "Igrajte brezplačno · En nakup odklene vse"
+  screenshot_alt: "Igra v teku: točkovnik zgoraj, kocke na suknu na sredini in dve zadržani kocki v stojalu"
+  scroll: Poskusite potezo
+
+demo:
+  eyebrow: Poskusite potezo
+  title: Mečite kar tukaj
+  intro: "To je prava igra Rainbow Yatzy, ki jo igrate kar na tej strani. Mečite do trikrat, tapnite kocke, ki jih želite obdržati, nato izberite polje v točkovniku. Vsako polje pokaže, koliko točk bi prinesle vaše kocke."
+  felt_hint: Tapnite Vrzi in vrzite kocke
+  keep_hint: Tapnite kocke, da jih obdržite
+  kept: Zadržane
+  roll: Vrzi
+  roll_again: Vrzi znova
+  rolls_left_3: Še 3 meti
+  rolls_left_2: Še 2 meta
+  rolls_left_1: Še 1 met
+  rolls_left_0: Ni več metov
+  pick_box: Zdaj izberite polje za vpis
+  score_in: Vpiši v
+  round: Krog
+  of: od
+  upper_bonus: Zgornji bonus
+  total: Skupaj
+  new_game: Nova igra
+  game_over_title: Konec igre
+  game_over_body: "Vaš rezultat: {score}. Aplikacija si zapomni vaše najboljše igre, vas pomeri z računalniškim nasprotnikom in omogoča, da se pri igri izmenjujejo do štirje igralci."
+  turn_cta: "Vam je všeč? Polna igra ima prave 3D kocke, zvok, računalniškega nasprotnika in igro na enem telefonu za do štiri igralce."
+  dice_label: "Kocka {n}: {value}, {colour}"
+  kept_label: zadržana
+  colour_red: rdeča
+  colour_green: zelena
+  colour_blue: modra
+  score_label: "{name}, bi prineslo {score}"
+  scored_label: "{name}, vpisano {score}"
+  bonus_yatzy: "Bonus za Yatzy +100"
+  categories:
+    ones:      { short: "Enke",     name: "Enke",              rule: "Seštejte enke." }
+    twos:      { short: "Dvojke",   name: "Dvojke",            rule: "Seštejte dvojke." }
+    threes:    { short: "Trojke",   name: "Trojke",            rule: "Seštejte trojke." }
+    fours:     { short: "Štirice",  name: "Štirice",           rule: "Seštejte štirice." }
+    fives:     { short: "Petice",   name: "Petice",            rule: "Seštejte petice." }
+    sixes:     { short: "Šestice",  name: "Šestice",           rule: "Seštejte šestice." }
+    three_kind: { short: "3 enake", name: "3 enake",           rule: "Tri enake kocke. Šteje vsota vseh petih kock." }
+    four_kind: { short: "4 enake",  name: "4 enake",           rule: "Štiri enake kocke. Šteje vsota vseh petih kock." }
+    full_house: { short: "Full H.", name: "Full House",        rule: "Tri kocke z enim številom in dve z drugim. 25 točk." }
+    small_straight: { short: "M.lest.", name: "Mala lestvica", rule: "Štiri zaporedna števila. 30 točk." }
+    large_straight: { short: "V.lest.", name: "Velika lestvica", rule: "Pet zaporednih števil. 40 točk." }
+    chance:    { short: "Prilož.",  name: "Priložnost",        rule: "Karkoli. Šteje vsota vseh petih kock." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",             rule: "Vseh pet kock z istim številom. 50 točk." }
+    red:       { short: "Rdeča",    name: "Rdeča",             rule: "Seštejte rdeče kocke." }
+    green:     { short: "Zelena",   name: "Zelena",            rule: "Seštejte zelene kocke." }
+    blue:      { short: "Modra",    name: "Modra",             rule: "Seštejte modre kocke." }
+    colour_full: { short: "B.Full", name: "Barvni Full House", rule: "Tri kocke ene barve in dve druge. 15 točk." }
+    flush:     { short: "B.Yatzy", name: "Barvni Yatzy",      rule: "Vseh pet kock iste barve. 35 točk." }
+
+modes:
+  eyebrow: Dva načina igre
+  title: Klasični Yatzy in nov, barvit način igre
+  classic_name: Klasično
+  classic_meta: 5 kock barve slonovine · 13 krogov
+  classic_body: "Igra s kockami, ki jo pozna vsak. Mečite do trikrat, obdržite, kar vam ustreza, in zapolnite trinajst polj z lestvicami, full housi in petimi enakimi. Zberite 63 točk v zgornji vrstici in prejmete bonus 35 točk."
+  rainbow_name: Mavrično
+  rainbow_meta: 3 barve · 18 krogov
+  rainbow_body: "Vsaka kocka pri vsakem metu naključno pade tudi rdeča, zelena ali modra. Tako točkovnik dobi tretjo vrstico, vi pa pri vsaki potezi še en cilj: števila, barve ali oboje."
+
+rainbow:
+  eyebrow: Mavrični način
+  title: Povsem nova vrstica za vpisovanje
+  intro: "Mavrični način ohrani vsa polja klasičnega Yatzyja in doda pet novih. Met, ki je za števila neuporaben, je lahko kot nalašč za barve, zato je vedno za kaj igrati."
+  colours_title: Rdeča, zelena in modra
+  colours_body: "Seštejte kocke ene barve. Tri zelene s številkami 6, 5 in 4 prinesejo 15 točk v polju Zelena."
+  colour_full_title: Barvni Full House
+  colour_full_body: "Tri kocke ene barve in dve druge. Vredno 15 točk."
+  flush_title: Barvni Yatzy
+  flush_body: "Vseh pet kock iste barve. Vredno 35 točk – in pravega slavja."
+  odds_note: "Vsaka kocka pade rdeča, zelena ali modra z enako verjetnostjo, ne glede na to, katero število kaže."
+
+features:
+  eyebrow: Do potankosti
+  title: Kot prava igralna miza
+  items:
+    - icon: physics
+      title: Prave kocke, prava fizika
+      body: "Kocke poletijo, se odbijejo od robov, trčijo druga v drugo in se umirijo. Šteje ploskev, ki pristane zgoraj."
+    - icon: flick
+      title: Podrsajte in vrzite
+      body: "Za met podrsajte po mizi navzgor ali tapnite Vrzi. Tapnite kocko, da jo odložite v stojalo, in jo tapnite znova, da jo vrnete v igro."
+    - icon: sound
+      title: Zvok, ki ga začutite
+      body: "Vsak klik in zamolkel udarec ob sukno ustreza temu, ob kaj in kako močno je kocka udarila, spremlja pa ju ujemajoč haptični odziv. Brez posnetih zank."
+    - icon: scorebook
+      title: Točkovnik, ki razmišlja vnaprej
+      body: "Vsako prosto polje z zlatom pokaže, koliko točk bi vaše kocke prinesle v tem trenutku. Izberite polje in ga za potrditev tapnite še enkrat. Pridržite katero koli polje, da vidite njegovo pravilo."
+    - icon: opponent
+      title: Oster računalniški nasprotnik
+      body: "Računalnik pri vsakem metu in za vsako polje izračuna verjetnosti, vi pa lahko spremljate, katere kocke zadrži in kam vpisuje. Je vreden tekmec."
+    - icon: friends
+      title: Igra na enem telefonu
+      body: "Do štirje igralci na enem telefonu, v poljubni kombinaciji ljudi in računalnika. {app} si zapomni vaša imena in sproti šteje zmage."
+    - icon: offline
+      title: Igrajte kjer koli
+      body: "Brez računa, brez prijave in brez povezave. Igra se sproti shranjuje, zato jo lahko nadaljujete pozneje."
+    - icon: languages
+      title: Govori vaš jezik
+      body: "Vsaka beseda v igri je prevedena v 60 jezikov, zato lahko vsak za mizo igra v svojem."
+
+pricing:
+  eyebrow: Cene
+  title: Igrajte brezplačno. Odklenite enkrat, za vedno.
+  intro: "Brezplačno preizkusite vse dele igre. Če vas zasvoji, jo odklenite z enim samim nakupom in vaša je – na vseh vaših napravah, za vedno."
+  free_name: Brezplačna različica
+  free_price: "Brezplačno"
+  free_caption: Za preizkus
+  free_items:
+    - Načina Klasično in Mavrično
+    - "Do {free_players} igralcev, proti računalniku ali prijatelju"
+    - "Do {free_games} iger na dan"
+    - Vse funkcije, zvoki in slavja
+  full_name: Polna igra
+  full_price: Plačate enkrat
+  full_caption: En sam nakup v aplikaciji. Vaša za vedno.
+  full_items:
+    - Vse iz brezplačne različice
+    - Do 4 igralci, ljudje ali računalnik
+    - Neomejeno iger, vsak dan
+    - Vse prihodnje posodobitve vključene
+  full_cta: Odklenite v aplikaciji
+  promise_title: Naša obljuba
+  promise_items:
+    - Brez oglasov. Ne zdaj ne nikoli.
+    - Brez naročnin in letnih paketov.
+    - Brez kovancev, draguljev, energije in skrinjic s plenom.
+  price_note: "App Store vam pred nakupom pokaže ceno v vaši valuti."
+
+faq:
+  eyebrow: Vprašanja
+  title: Dobro je vedeti
+  items:
+    - q: Je igra res brezplačna?
+      a: "Da. Brezplačna različica vključuje oba načina igre in vse funkcije. Omejena je na igro do {free_players} igralcev in do {free_games} iger na dan. V nobeni različici ni oglasov."
+    - q: Kaj odklene polna igra?
+      a: "Neomejeno število iger in do štiri igralce, dokler imate aplikacijo. Gre za enkraten nakup v aplikaciji, ne za naročnino, prihodnje posodobitve pa so vključene. App Store pokaže ceno v vaši valuti."
+    - q: Kako se igra Yatzy?
+      a: "V vsaki potezi vržete pet kock do trikrat in med meti obdržite tiste, ki jih želite. Nato kocke vpišete v eno prazno polje v točkovniku, na primer kot full house, lestvico ali Yatzy (pet enakih). Ko so vsa polja izpolnjena, zmaga najvišji seštevek."
+    - q: Kakšna je razlika med klasičnim Yatzyjem in Mavričnim načinom?
+      a: "Klasično je znana igra s 13 krogi in petimi kockami barve slonovine. V Mavričnem načinu vsaka kocka pade tudi rdeča, zelena ali modra, pet dodatnih polj pa točkuje barve: Rdeča, Zelena, Modra, Barvni Full House in Barvni Yatzy. Igra traja 18 krogov."
+    - q: Ali moram igro na drugem iPhonu kupiti znova?
+      a: "Ne. Uporabite isti Apple račun, odprite {app} in tapnite Obnovi nakup. Odklenjena igra se takoj vrne."
+    - q: Kako delujejo mavrične kocke?
+      a: "V Mavričnem načinu vsaka kocka pri vsakem metu naključno pade rdeča, zelena ali modra, vsaka barva z enako verjetnostjo. Barva nima nobene zveze s številom, zato je rdeča šestica enako verjetna kot modra."
+    - q: Ali lahko igram proti računalniku?
+      a: "Da. Vsako mesto lahko zasede človek ali računalnik, zato lahko igrate sami proti računalniku, s prijatelji ali oboje. Računalnik izbere potezo z najvišjim pričakovanim izkupičkom točk."
+    - q: Ali lahko igram brez povezave?
+      a: "Da. {app} deluje povsem brez povezave in ne potrebujete računa."
+    - q: Na katerih napravah deluje igra?
+      a: "Na iPhonu z iOS 18 ali novejšim. Različice za Android ni."
+    - q: Katere podatke zbirate?
+      a: "Zelo malo in nič, kar bi vas identificiralo: anonimna poročila o zrušitvah, da lahko odpravljamo napake, in anonimna štetja, na primer odigranih iger, da lahko igro izboljšujemo. Brez oglasov in brez sledenja."
+      link: privacy
+      link_text: Preberite pravilnik o zasebnosti
+
+cta:
+  title: Prisedite
+  body: "Miza je pripravljena. Brezplačno prenesite {app} na iPhone in preverite, koliko časa potrebujete za svoj prvi Barvni Yatzy."
+
+footer:
+  privacy: Zasebnost
+  support: Podpora
+  more_by: "Več aplikacij: {developer}"
+  language: Jezik
+  copyright: "© {year} {developer}. Vse pravice pridržane."
+  trademark: "Apple, logotip Apple in iPhone so blagovne znamke družbe Apple Inc., registrirane v ZDA in drugih državah. App Store je storitvena znamka družbe Apple Inc."
+
+privacy:
+  title: Pravilnik o zasebnosti
+  meta_description: "Kako {app} ravna z vašimi podatki: brez računa, brez oglasov, brez sledenja, le anonimna poročila o zrušitvah in anonimna statistika uporabe."
+  updated: "Zadnja posodobitev: {date}"
+  body: |
+    <p><strong>Na kratko:</strong> {app} nima računov, oglasov ali sledenja. Vaše igre ostanejo v vaši napravi. Aplikacija pošilja anonimna poročila o zrušitvah, da lahko odpravljamo težave, in anonimna štetja uporabe, da lahko igro izboljšujemo. Nič od tega vas ne more identificirati.</p>
+
+    <h2>Kdo smo</h2>
+    <p>{app} ustvarja {developer}, neodvisni razvijalec iz Združenega kraljestva, ki je upravljavec tistih nekaj podatkov, opisanih v tem pravilniku.</p>
+
+    <h2>Kaj ostane v vaši napravi</h2>
+    <p>Nedokončane igre, imena igralcev, rezultati, število zmag in nastavitve so shranjeni samo v vašem iPhonu. Nikoli jih ne vidimo.</p>
+
+    <h2>Poročila o zrušitvah in napakah</h2>
+    <p>Če se {app} zruši ali naleti na napako, pošlje poročilo naši storitvi za spremljanje napak <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Poročilo vsebuje le tehnične podatke: kaj je šlo v kodi narobe, različico aplikacije, model vašega iPhona, različico iOS in jezik. Ne vsebuje vašega imena, imen igralcev, vašega Apple računa, vaše lokacije ali oglaševalskega identifikatorja. Ta poročila uporabljamo izključno za iskanje in odpravljanje napak in jih hranimo največ 90 dni.</p>
+
+    <h2>Statistika uporabe</h2>
+    <p>Da bi vedeli, kateri deli igre so igralcem všeč, {app} šteje anonimne dogodke, na primer začetek ali konec igre, način igre in število igralcev. Uporabljamo <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Nemčija), analitično storitev, ki daje prednost zasebnosti in je zasnovana tako, da nikogar ne more identificirati. Namesto identifikatorja naprave ali uporabnika prejme naključno vrednost, ki je v vašem iPhonu posoljena in zgoščena, zato je ni mogoče povezati z vami, IP-naslovov pa ne shranjuje. Štetja se ne uporabljajo za oglaševanje, se ne združujejo z drugimi podatki in se ne delijo z nikomer drugim.</p>
+
+    <h2>Nakupi</h2>
+    <p>Odklepanje polne igre v celoti ureja Apple prek trgovine App Store. Vaših plačilnih podatkov nikoli ne vidimo. Apple aplikaciji sporoči le, ali je bilo odklepanje kupljeno.</p>
+
+    <h2>Česa nikoli ne počnemo</h2>
+    <p>Ne prikazujemo oglasov, ne prodajamo podatkov, ne uporabljamo oglaševalskih identifikatorjev, vam ne sledimo v drugih aplikacijah ali na spletnih mestih in ne zahtevamo dostopa do vaših stikov, fotografij, lokacije, kamere ali mikrofona.</p>
+
+    <h2>Otroci</h2>
+    <p>Aplikacija {app} je primerna za vse starosti in od nikogar, tudi od otrok, ne zbira osebnih podatkov.</p>
+
+    <h2>To spletno mesto</h2>
+    <p>To spletno mesto ne nastavlja piškotkov in ne uporablja sledilnikov. Gostuje na storitvi GitHub Pages, ki zaradi varnosti vodi običajne strežniške dnevnike, na primer IP-naslove. Glejte <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubovo izjavo o zasebnosti</a>.</p>
+
+    <h2>Vaše pravice</h2>
+    <p>Ker ne hranimo ničesar, kar bi vas identificiralo, vam običajno nimamo česa pokazati, popraviti ali izbrisati. Če imate kakršno koli vprašanje o svojih podatkih, se obrnite na nas prek podatkov na naši <a href="{support_url}">strani za podporo</a>. Če ste v Združenem kraljestvu ali EU, lahko vložite pritožbo tudi pri svojem nadzornem organu za varstvo podatkov.</p>
+
+    <h2>Spremembe</h2>
+    <p>Če se ta pravilnik spremeni, ga bomo posodobili tukaj in spremenili datum na vrhu.</p>
+
+support:
+  title: Podpora
+  meta_description: "Pomoč za {app}: kako igrati Yatzy in Mavrični način, kako obnoviti nakup in kako nas kontaktirati."
+  intro: "Nekaj ne deluje ali imate vprašanje o pravilih? Večino odgovorov najdete spodaj. Če vašega ni, nam pišite in odgovorili vam bomo čim prej."
+  contact_title: Pišite nam
+  contact_body: "Pošljite nam e-pošto in navedite, kateri iPhone in katero različico iOS uporabljate. Pomaga tudi posnetek zaslona."
+  contact_cta: Pišite podpori
+  contact_pending: "E-poštni naslov za podporo bomo tukaj dodali pred izidom."
+  restore_title: Obnovitev nakupa
+  restore_body: "Na novem ali ponastavljenem iPhonu odprite {app}, odprite meni in tapnite Obnovi nakup. Prepričajte se, da ste prijavljeni z Apple računom, s katerim je bila igra kupljena."
+  rules_title: Pravila
+  rules_body: "V vsaki potezi lahko mečete do trikrat. Med meti obdržite poljubne kocke in ostale vrzite znova. Nato kocke vpišite v eno prazno polje, tudi če to pomeni ničlo. Ko so vsa polja polna, zmaga najvišji seštevek. Za 63 ali več točk v zgornji vrstici dobite bonus 35 točk, vsak dodatni Yatzy po prvem (vrednem 50 točk) pa prinese še 100 točk."
+  rules_rainbow: "Mavrični način doda polja Rdeča, Zelena, Modra, Barvni Full House in Barvni Yatzy. V aplikaciji pridržite katero koli polje, da vidite njegovo pravilo."
+  back: "Nazaj na {app}"
+
+notfound:
+  title: Tukaj ni ničesar
+  body: "Ta stran se je skotalila z mize."
+  back: "Nazaj na {app}"

@@ -1,0 +1,261 @@
+# Română. Mirrors en.yml key for key.
+
+meta:
+  locale: ro_RO
+  title: "{app}: joc de zaruri Yatzy gratuit pentru iPhone"
+  description: "Yatzy pe iPhone cu zaruri 3D reale: clasic sau Curcubeu (zaruri roșii, verzi și albastre), cu calculatorul sau cu prietenii. Gratuit, offline, fără reclame."
+  og_title: "{app} · Cinci zaruri. Trei culori. O aruncare perfectă."
+  og_description: "Clasicul joc de zaruri Yatzy, pe o masă de joc luxoasă, cu o notă de culoare. Gratuit pe iPhone, fără reclame, iar o singură plată deblochează totul."
+  og_image_alt: "Zaruri roșii, verzi și albastre pe o masă de joc din nuc și postav, lângă un carnet de scor din piele"
+
+nav:
+  skip: "Salt la conținut"
+  home: "Pagina principală {app}"
+  sections: "Secțiuni"
+  play: "Cum se joacă"
+  rainbow: "Modul Curcubeu"
+  features: "Detalii"
+  pricing: "Preț"
+  faq: "Întrebări"
+  get: "Descarcă"
+  menu: "Meniu"
+  close: "Închide"
+
+store:
+  badge_alt: "Descarcă din App Store"
+  platform: "Pentru iPhone"
+  language: "Limbă"
+
+hero:
+  eyebrow: "Jocul de zaruri Yatzy, mai frumos ca oricând"
+  tagline: "Cinci zaruri. Trei culori. O aruncare perfectă."
+  lede: "Yatzy pentru iPhone, jucat pe o masă de joc luxoasă. Zaruri lăcuite și lucioase se rostogolesc pe nuc și postav, iar punctele tale sunt scrise cu auriu într-un carnet de scor din piele. Joacă Yatzy clasic sau treci la modul <em>Curcubeu</em>, în care fiecare zar cade și roșu, verde sau albastru."
+  free_note: "Gratuit · O singură achiziție deblochează totul"
+  screenshot_alt: "Un joc în desfășurare: carnetul de scor sus, zarurile pe postav la mijloc și două zaruri păstrate în suport"
+  scroll: "Încearcă o tură"
+
+demo:
+  eyebrow: "Încearcă o tură"
+  title: "Aruncă chiar aici"
+  intro: "Acesta este un joc adevărat de Rainbow Yatzy, chiar pe această pagină. Aruncă de cel mult trei ori, atinge zarurile pe care vrei să le păstrezi, apoi alege o căsuță din foaia de scor. Fiecare căsuță îți arată câte puncte ar aduce zarurile tale."
+  felt_hint: "Atinge Aruncă pentru a da cu zarurile"
+  keep_hint: "Atinge zarurile ca să le păstrezi"
+  kept: "Păstrat"
+  roll: "Aruncă"
+  roll_again: "Aruncă din nou"
+  rolls_left_3: "Mai ai 3 aruncări"
+  rolls_left_2: "Mai ai 2 aruncări"
+  rolls_left_1: "Mai ai o aruncare"
+  rolls_left_0: "Nu mai ai aruncări"
+  pick_box: "Acum alege o căsuță de notat"
+  score_in: "Notează la"
+  round: "Runda"
+  of: "din"
+  upper_bonus: "Bonus superior"
+  total: "Total"
+  new_game: "Joc nou"
+  game_over_title: "Joc terminat"
+  game_over_body: "Scorul tău: {score}. Aplicația îți păstrează cele mai bune jocuri, te pune să joci contra calculatorului și le permite până la patru persoane să joace pe rând."
+  turn_cta: "Îți place? Jocul complet are zaruri 3D reale, sunet, un adversar controlat de calculator și joc pe rând, pe același telefon, pentru până la patru jucători."
+  dice_label: "Zarul {n}: {value}, {colour}"
+  kept_label: "păstrat"
+  colour_red: "roșu"
+  colour_green: "verde"
+  colour_blue: "albastru"
+  score_label: "{name}: punctaj {score}"
+  scored_label: "{name}: notat {score}"
+  bonus_yatzy: "Bonus Yatzy +100"
+  categories:
+    ones:      { short: "1",        name: "Unari",            rule: "Adună toți de unu." }
+    twos:      { short: "2",        name: "Dublari",          rule: "Adună toți de doi." }
+    threes:    { short: "3",        name: "Triplari",         rule: "Adună toți de trei." }
+    fours:     { short: "4",        name: "Cvartet",          rule: "Adună toți de patru." }
+    fives:     { short: "5",        name: "Chintă",           rule: "Adună toți de cinci." }
+    sixes:     { short: "6",        name: "Sextet",           rule: "Adună toți de șase." }
+    three_kind: { short: "3 egale", name: "3 de același fel", rule: "Trei zaruri la fel. Se notează totalul celor cinci zaruri." }
+    four_kind: { short: "4 egale",  name: "4 de același fel", rule: "Patru zaruri la fel. Se notează totalul celor cinci zaruri." }
+    full_house: { short: "Full H.", name: "Full house",       rule: "Trei de un număr și două de altul. 25 de puncte." }
+    small_straight: { short: "S. mică", name: "Suită mică",   rule: "Patru numere consecutive. 30 de puncte." }
+    large_straight: { short: "S. mare", name: "Suită mare",   rule: "Cinci numere consecutive. 40 de puncte." }
+    chance:    { short: "Șansă",    name: "Șansă",            rule: "Orice merge. Se notează totalul celor cinci zaruri." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",            rule: "Toate cele cinci zaruri cu același număr. 50 de puncte." }
+    red:       { short: "Roșu",     name: "Roșu",             rule: "Adună zarurile roșii." }
+    green:     { short: "Verde",    name: "Verde",            rule: "Adună zarurile verzi." }
+    blue:      { short: "Albastru", name: "Albastru",         rule: "Adună zarurile albastre." }
+    colour_full: { short: "Full C.", name: "Full house colorat", rule: "Trei zaruri de o culoare și două de alta. 15 puncte." }
+    flush:     { short: "Yat C.",   name: "Yatzy colorat",    rule: "Toate cele cinci zaruri de aceeași culoare. 35 de puncte." }
+
+modes:
+  eyebrow: "Două moduri de joc"
+  title: "Yatzy clasic și un mod nou de joc, plin de culoare"
+  classic_name: "Clasic"
+  classic_meta: "5 zaruri ivoriu · 13 runde"
+  classic_body: "Jocul de zaruri pe care îl știe toată lumea. Aruncă de cel mult trei ori, păstrează ce-ți place și completează treisprezece căsuțe cu suite, full house-uri și cinci zaruri la fel. Fă 63 pe rândul de sus pentru un bonus de 35 de puncte."
+  rainbow_name: "Curcubeu"
+  rainbow_meta: "3 culori · 18 runde"
+  rainbow_body: "La fiecare aruncare, fiecare zar cade și roșu, verde sau albastru, la întâmplare. Asta adaugă un al treilea rând în foaia de scor și un al doilea obiectiv la fiecare tură: numerele, culorile sau amândouă."
+
+rainbow:
+  eyebrow: "Modul Curcubeu"
+  title: "Un rând întreg în plus de completat"
+  intro: "Modul Curcubeu păstrează toate căsuțele din Yatzy clasic și mai adaugă cinci. O aruncare inutilă pentru numere poate fi perfectă pentru culori, așa că există mereu ceva pentru care merită să joci."
+  colours_title: "Roșu, verde și albastru"
+  colours_body: "Adună zarurile de aceeași culoare. Trei zaruri verzi cu 6, 5 și 4 aduc 15 puncte la Verde."
+  colour_full_title: "Full house colorat"
+  colour_full_body: "Trei zaruri de o culoare și două de alta. Valorează 15 puncte."
+  flush_title: "Yatzy colorat"
+  flush_body: "Toate cele cinci zaruri de aceeași culoare. Valorează 35 de puncte și declanșează o adevărată sărbătoare."
+  odds_note: "Fiecare zar are aceeași șansă să fie roșu, verde sau albastru, indiferent de numărul pe care îl arată."
+
+features:
+  eyebrow: "În detalii"
+  title: "Făcut ca o adevărată masă de joc"
+  items:
+    - icon: physics
+      title: "Zaruri reale, fizică reală"
+      body: "Zarurile sunt aruncate, ricoșează din margini, se ciocnesc între ele și se opresc. Fața care rămâne deasupra este cea pe care o notezi."
+    - icon: flick
+      title: "Glisează pentru a arunca"
+      body: "Glisează în sus pe masă ca să arunci sau atinge Aruncă. Atinge un zar ca să-l păstrezi în suport și atinge-l din nou ca să-l pui înapoi în joc."
+    - icon: sound
+      title: "Un sunet pe care îl simți"
+      body: "Fiecare clinchet și fiecare bufnitură pe postav se potrivesc cu ce a lovit fiecare zar și cât de tare, însoțite de vibrații haptice pe măsură. Nu există bucle de sunet înregistrate."
+    - icon: scorebook
+      title: "Un carnet de scor care gândește înainte"
+      body: "Fiecare căsuță liberă îți arată cu auriu câte puncte ar aduce zarurile chiar acum. Alege o căsuță, apoi atinge-o din nou pentru a confirma. Ține apăsat pe orice căsuță ca să-i vezi regula."
+    - icon: opponent
+      title: "Un adversar isteț"
+      body: "Calculatorul estimează șansele la fiecare aruncare și pentru fiecare căsuță, iar tu îl poți urmări cum păstrează zaruri și alege punctaje în timp ce joacă. E un rival pe măsură."
+    - icon: friends
+      title: "Pe rând, pe același telefon"
+      body: "Până la patru jucători pe un singur telefon, în orice combinație de oameni și calculator. {app} vă ține minte numele și ține evidența victoriilor."
+    - icon: offline
+      title: "Joacă oriunde"
+      body: "Nu ai nevoie de cont, autentificare sau conexiune la internet. Jocul se salvează pe parcurs, așa că îl poți relua mai târziu."
+    - icon: languages
+      title: "Vorbește limba ta"
+      body: "Fiecare cuvânt din joc este tradus în 60 de limbi, așa că toți cei din jurul mesei pot juca în limba lor."
+
+pricing:
+  eyebrow: "Preț"
+  title: "Gratuit de jucat. Îl deblochezi o dată și e al tău pe viață."
+  intro: "Încearcă gratuit fiecare parte a jocului. Dacă devine un obicei, deblochează-l printr-o singură achiziție și e al tău, pe toate dispozitivele tale, pentru totdeauna."
+  free_name: "Gratuit"
+  free_price: "Gratuit"
+  free_caption: "Ca să-l încerci"
+  free_items:
+    - "Modurile Clasic și Curcubeu"
+    - "Până la {free_players} jucători, contra calculatorului sau cu un prieten"
+    - "{free_games} jocuri pe zi"
+    - "Toate funcțiile, sunetele și sărbătorile"
+  full_name: "Jocul complet"
+  full_price: "Plătești o dată"
+  full_caption: "O singură achiziție în aplicație. Al tău pe viață."
+  full_items:
+    - "Tot ce include varianta gratuită"
+    - "Până la 4 jucători, oameni sau calculator"
+    - "Jocuri nelimitate, în fiecare zi"
+    - "Toate actualizările viitoare incluse"
+  full_cta: "Deblochează în aplicație"
+  promise_title: "Promisiunea noastră"
+  promise_items:
+    - "Fără reclame. Nici acum, nici vreodată."
+    - "Fără abonamente sau planuri anuale."
+    - "Fără monede, nestemate, energie sau cutii cu recompense."
+  price_note: "App Store îți arată prețul în moneda ta înainte să cumperi."
+
+faq:
+  eyebrow: "Întrebări"
+  title: "Bine de știut"
+  items:
+    - q: "Este chiar gratuit?"
+      a: "Da. Varianta gratuită include ambele moduri de joc și toate funcțiile. Este limitată la {free_players} jucători și {free_games} jocuri pe zi. Niciuna dintre variante nu are reclame."
+    - q: "Ce deblochează jocul complet?"
+      a: "Jocuri nelimitate și până la patru jucători, cât timp ai aplicația. Este o singură achiziție în aplicație, nu un abonament, iar actualizările viitoare sunt incluse. App Store îți arată prețul în moneda ta."
+    - q: "Cum se joacă Yatzy?"
+      a: "La fiecare tură arunci cinci zaruri de cel mult trei ori și păstrezi între aruncări pe care le vrei. Apoi notezi zarurile într-o căsuță goală din foaia de scor, de exemplu full house, suită sau Yatzy (cinci zaruri la fel). După ce toate căsuțele sunt completate, câștigă totalul cel mai mare."
+    - q: "Care este diferența dintre Yatzy clasic și Curcubeu?"
+      a: "Clasic este jocul cunoscut, de 13 runde, cu cinci zaruri ivoriu. În Curcubeu, fiecare zar cade și roșu, verde sau albastru, iar cinci căsuțe în plus punctează culorile: Roșu, Verde, Albastru, Full house colorat și Yatzy colorat. Un joc durează 18 runde."
+    - q: "L-am cumpărat pe alt iPhone. Trebuie să plătesc din nou?"
+      a: "Nu. Deschide {app} fiind conectat cu același Cont Apple și atinge Restaurează achiziția. Deblocarea revine imediat."
+    - q: "Cum funcționează zarurile colorate?"
+      a: "În modul Curcubeu, la fiecare aruncare fiecare zar cade la întâmplare roșu, verde sau albastru, cu șanse egale pentru fiecare culoare. Culoarea nu are nicio legătură cu numărul, așa că un 6 roșu este la fel de probabil ca un 6 albastru."
+    - q: "Pot juca contra calculatorului?"
+      a: "Da. Orice loc poate fi ocupat de o persoană sau de calculator, așa că poți juca singur contra calculatorului, cu prietenii sau amândouă. Calculatorul alege mutarea cu cel mai bun scor așteptat."
+    - q: "Pot juca offline?"
+      a: "Da. {app} funcționează complet offline și nu ai nevoie de cont."
+    - q: "Pe ce dispozitive funcționează?"
+      a: "Pe iPhone cu iOS 18 sau o versiune ulterioară. Nu există versiune pentru Android."
+    - q: "Ce date colectați?"
+      a: "Foarte puține și nimic care să te identifice: rapoarte anonime de blocare, ca să putem repara erorile, și numărători anonime, de exemplu ale jocurilor jucate, ca să putem îmbunătăți jocul. Fără reclame și fără urmărire."
+      link: privacy
+      link_text: "Citește politica de confidențialitate"
+
+cta:
+  title: "Ia loc la masă"
+  body: "Masa ta te așteaptă. Descarcă {app} gratuit pe iPhone și vezi cât îți ia să obții primul tău Yatzy colorat."
+
+footer:
+  privacy: "Confidențialitate"
+  support: "Asistență"
+  more_by: "Mai multe de la {developer}"
+  language: "Limbă"
+  copyright: "© {year} {developer}. Toate drepturile rezervate."
+  trademark: "Apple, sigla Apple și iPhone sunt mărci comerciale ale Apple Inc., înregistrate în SUA și în alte țări. App Store este o marcă de serviciu a Apple Inc."
+
+privacy:
+  title: "Politica de confidențialitate"
+  meta_description: "Cum tratează {app} datele tale: fără cont, fără reclame, fără urmărire, cu rapoarte anonime de blocare și statistici anonime de utilizare."
+  updated: "Ultima actualizare: {date}"
+  body: |
+    <p><strong>Pe scurt:</strong> {app} nu are conturi, reclame sau urmărire. Jocurile tale rămân pe dispozitivul tău. Aplicația trimite rapoarte anonime de blocare, ca să putem remedia problemele, și statistici anonime de utilizare, ca să putem îmbunătăți jocul. Niciunele nu te pot identifica.</p>
+
+    <h2>Cine suntem</h2>
+    <p>{app} este realizat de {developer}, un dezvoltator independent din Regatul Unit, care este operatorul de date pentru puținele date descrise aici.</p>
+
+    <h2>Ce rămâne pe dispozitivul tău</h2>
+    <p>Jocurile în desfășurare, numele jucătorilor, scorurile, evidența victoriilor și setările sunt stocate doar pe iPhone-ul tău. Noi nu le vedem niciodată.</p>
+
+    <h2>Rapoarte de blocare și de eroare</h2>
+    <p>Dacă {app} se blochează sau întâmpină o eroare, trimite un raport către serviciul nostru de monitorizare a erorilor, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Un raport conține doar detalii tehnice: ce nu a funcționat în cod, versiunea aplicației, modelul iPhone-ului, versiunea iOS și limba. Nu include numele tău, numele jucătorilor, Contul tău Apple, locația ta sau vreun identificator de publicitate. Folosim aceste rapoarte doar pentru a găsi și a repara erori, iar ele sunt păstrate cel mult 90 de zile.</p>
+
+    <h2>Statistici de utilizare</h2>
+    <p>Pentru a afla ce părți ale jocului le plac oamenilor, {app} numără evenimente anonime, cum ar fi începerea sau terminarea unui joc, modul de joc și numărul de jucători. Folosim <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Germania), un serviciu de analiză care pune confidențialitatea pe primul loc, conceput astfel încât să nu poată identifica pe nimeni. În locul unui ID de dispozitiv sau de utilizator, primește o valoare aleatorie care este „sărată” și trecută printr-o funcție hash pe iPhone-ul tău, așa că nu poate fi asociată cu tine, și nu stochează adrese IP. Numărătorile nu sunt folosite în scopuri publicitare, nu sunt combinate cu alte date și nu sunt partajate cu nimeni altcineva.</p>
+
+    <h2>Achiziții</h2>
+    <p>Deblocarea jocului complet este gestionată în întregime de Apple, prin App Store. Nu vedem niciodată detaliile tale de plată. Apple îi comunică aplicației doar dacă deblocarea a fost cumpărată.</p>
+
+    <h2>Ce nu facem niciodată</h2>
+    <p>Nu afișăm reclame, nu vindem date, nu folosim identificatori de publicitate, nu te urmărim în alte aplicații sau site-uri web și nu îți cerem acces la contacte, fotografii, locație, cameră sau microfon.</p>
+
+    <h2>Copii</h2>
+    <p>{app} este potrivit pentru toate vârstele și nu colectează informații personale de la nimeni, inclusiv de la copii.</p>
+
+    <h2>Acest site web</h2>
+    <p>Acest site nu setează cookie-uri și nu folosește instrumente de urmărire. Este găzduit pe GitHub Pages, care păstrează jurnale standard de server, cum ar fi adresele IP, din motive de securitate. Consultă <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declarația de confidențialitate a GitHub</a>.</p>
+
+    <h2>Drepturile tale</h2>
+    <p>Deoarece nu deținem nimic care să te identifice, de obicei nu avem nimic ce să-ți arătăm, să corectăm sau să ștergem. Dacă ai orice întrebare despre datele tale, contactează-ne folosind datele de pe <a href="{support_url}">pagina noastră de asistență</a>. Dacă te afli în Regatul Unit sau în UE, poți depune și o plângere la autoritatea ta de protecție a datelor.</p>
+
+    <h2>Modificări</h2>
+    <p>Dacă această politică se schimbă, o vom actualiza aici și vom modifica data din partea de sus.</p>
+
+support:
+  title: "Asistență"
+  meta_description: "Ajutor pentru {app}: cum se joacă Yatzy și modul Curcubeu, cum îți restaurezi achiziția și cum ne poți contacta."
+  intro: "Ceva nu funcționează sau ai o întrebare despre reguli? Majoritatea răspunsurilor sunt mai jos. Dacă nu îl găsești pe al tău, scrie-ne și îți răspundem cât de repede putem."
+  contact_title: "Contactează-ne"
+  contact_body: "Trimite-ne un e-mail și spune-ne ce model de iPhone și ce versiune iOS folosești. O captură de ecran ajută și ea."
+  contact_cta: "Scrie la asistență"
+  contact_pending: "Înainte de lansare, aici va fi adăugată o adresă de e-mail pentru asistență."
+  restore_title: "Restaurarea achiziției"
+  restore_body: "Pe un iPhone nou sau resetat, deschide {app}, deschide meniul și atinge Restaurează achiziția. Asigură-te că ești conectat cu Contul Apple cu care ai făcut cumpărătura."
+  rules_title: "Regulile"
+  rules_body: "La fiecare tură, aruncă de cel mult trei ori. Între aruncări, păstrează zarurile pe care le vrei și aruncă-le din nou pe celelalte. Apoi notează zarurile într-o căsuță goală, chiar dacă asta înseamnă un zero. Când toate căsuțele sunt completate, câștigă totalul cel mai mare. Fă 63 sau mai mult pe rândul de sus pentru un bonus de 35 de puncte, iar fiecare Yatzy în plus după primul, de 50, mai aduce 100 de puncte."
+  rules_rainbow: "Modul Curcubeu adaugă Roșu, Verde, Albastru, Full house colorat și Yatzy colorat. În aplicație, ține apăsat pe orice căsuță ca să-i vezi regula."
+  back: "Înapoi la {app}"
+
+notfound:
+  title: "Nu e nimic aici"
+  body: "Pagina asta s-a rostogolit de pe masă."
+  back: "Înapoi la {app}"

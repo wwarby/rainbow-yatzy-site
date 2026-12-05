@@ -1,0 +1,261 @@
+# Icelandic (íslenska). Mirrors the keys of en.yml.
+
+meta:
+  locale: is_IS
+  title: "{app}: Ókeypis Yatzy-teningaleikur fyrir iPhone"
+  description: "Yatzy-teningaleikur í iPhone með alvöru 3D-teningum: klassískar reglur eða Regnbogahamur með litum. Gegn tölvunni eða vinum. Ókeypis, án nets og auglýsinga."
+  og_title: "{app} · Fimm teningar. Þrír litir. Eitt fullkomið kast."
+  og_description: "Klassíski Yatzy-teningaleikurinn á glæsilegu spilaborði, með litríku ívafi. Ókeypis í iPhone, engar auglýsingar og ein greiðsla opnar allt."
+  og_image_alt: "Rauðir, grænir og bláir teningar á spilaborði úr hnotu og filti, við hliðina á stigabók úr leðri"
+
+nav:
+  skip: "Fara beint í efni"
+  home: "Forsíða {app}"
+  sections: "Hlutar"
+  play: "Svona spilarðu"
+  rainbow: "Regnbogahamur"
+  features: "Smáatriðin"
+  pricing: "Verð"
+  faq: "Algengar spurningar"
+  get: "Sækja"
+  menu: "Valmynd"
+  close: "Loka"
+
+store:
+  badge_alt: "Sæktu í App Store"
+  platform: "Fyrir iPhone"
+  language: "Tungumál"
+
+hero:
+  eyebrow: "Yatzy-teningaleikurinn í sinni fegurstu mynd"
+  tagline: "Fimm teningar. Þrír litir. Eitt fullkomið kast."
+  lede: "Yatzy fyrir iPhone, spilað á glæsilegu spilaborði. Gljáandi lakkaðir teningar velta yfir hnotu og filt og stigin þín eru skráð með gylltu letri í stigabók úr leðri. Spilaðu klassískt Yatzy eða skiptu yfir í <em>Regnboga</em>, þar sem hver teningur lendir líka rauður, grænn eða blár."
+  free_note: "Ókeypis að spila · Ein kaup opna allt"
+  screenshot_alt: "Leikur í gangi: stigabókin efst, teningar á filtinu í miðjunni og tveir teningar geymdir í rekkanum"
+  scroll: "Prófaðu eina umferð"
+
+demo:
+  eyebrow: "Prófaðu eina umferð"
+  title: "Kastaðu hér og nú"
+  intro: "Þetta er alvöru leikur af Rainbow Yatzy, spilaður beint á þessari síðu. Kastaðu allt að þrisvar, ýttu á þá teninga sem þú vilt halda og veldu svo reit á stigablaðinu. Hver reitur sýnir hvað teningarnir þínir myndu gefa."
+  felt_hint: "Ýttu á Kasta til að kasta teningunum"
+  keep_hint: "Ýttu á teninga til að halda þeim"
+  kept: "Geymt"
+  roll: "Kasta"
+  roll_again: "Kasta aftur"
+  rolls_left_3: "3 köst eftir"
+  rolls_left_2: "2 köst eftir"
+  rolls_left_1: "1 kast eftir"
+  rolls_left_0: "Engin köst eftir"
+  pick_box: "Veldu nú reit til að skrá"
+  score_in: "Skrá í"
+  round: "Umferð"
+  of: "af"
+  upper_bonus: "Efri bónus"
+  total: "Samtals"
+  new_game: "Nýr leikur"
+  game_over_title: "Leik lokið"
+  game_over_body: "Þú fékkst {score} stig. Appið geymir bestu leikina þína, lætur þig keppa við tölvuna og leyfir allt að fjórum að skiptast á."
+  turn_cta: "Gaman? Í fulla leiknum eru alvöru 3D-teningar, hljóð, tölvuandstæðingur og allt að fjórir geta skipst á í sama símanum."
+  dice_label: "Teningur {n}: {value}, {colour}"
+  kept_label: "geymdur"
+  colour_red: "rauður"
+  colour_green: "grænn"
+  colour_blue: "blár"
+  score_label: "{name}: {score} stig"
+  scored_label: "{name}: {score} skráð"
+  bonus_yatzy: "Yatzy-bónus +100"
+  categories:
+    ones:      { short: "Einar",   name: "Einar",          rule: "Leggðu saman alla ása." }
+    twos:      { short: "Tveir",   name: "Tveir",          rule: "Leggðu saman allar tvennur." }
+    threes:    { short: "Þrír",    name: "Þrír",           rule: "Leggðu saman allar þrennur." }
+    fours:     { short: "Fjarkar", name: "Fjarkar",        rule: "Leggðu saman alla fjarka." }
+    fives:     { short: "Fimmur",  name: "Fimmur",         rule: "Leggðu saman allar fimmur." }
+    sixes:     { short: "Sexur",   name: "Sexur",          rule: "Leggðu saman allar sexur." }
+    three_kind: { short: "Þrenna", name: "Þrenna",         rule: "Minnst þrír eins teningar. Gefur summu allra fimm teninganna." }
+    four_kind: { short: "Fernt",   name: "Fernt",          rule: "Minnst fjórir eins teningar. Gefur summu allra fimm teninganna." }
+    full_house: { short: "F. hús", name: "Fullt hús",      rule: "Þrír af einni tölu og tveir af annarri. Gefur 25." }
+    small_straight: { short: "L. röð", name: "Lítil röð",  rule: "Fjórar tölur í röð. Gefur 30." }
+    large_straight: { short: "St. röð", name: "Stór röð",  rule: "Fimm tölur í röð. Gefur 40." }
+    chance:    { short: "Séns",    name: "Séns",           rule: "Allt gildir. Gefur summu allra fimm teninganna." }
+    yatzy:     { short: "Yatzy",   name: "Yatzy",          rule: "Allir fimm teningarnir sýna sömu tölu. Gefur 50." }
+    red:       { short: "Rauður",  name: "Rauður",         rule: "Leggðu saman rauðu teningana." }
+    green:     { short: "Grænn",   name: "Grænn",          rule: "Leggðu saman grænu teningana." }
+    blue:      { short: "Blár",    name: "Blár",           rule: "Leggðu saman bláu teningana." }
+    colour_full: { short: "Litahús", name: "Litafullt hús", rule: "Þrír teningar í einum lit og tveir í öðrum. Gefur 15." }
+    flush:     { short: "L-Yatzy", name: "Litayatzy",      rule: "Allir fimm teningarnir í sama lit. Gefur 35." }
+
+modes:
+  eyebrow: "Tvær leiðir til að spila"
+  title: "Klassískt Yatzy og ný, litrík leið til að spila"
+  classic_name: "Klassískt"
+  classic_meta: "5 hvítir teningar · 13 umferðir"
+  classic_body: "Teningaleikurinn sem allir þekkja. Kastaðu allt að þrisvar, haltu því sem þér líst á og fylltu þrettán reiti með röðum, fullum húsum og fimm eins. Náðu 63 í efri hlutanum og fáðu 35 stiga bónus."
+  rainbow_name: "Regnbogi"
+  rainbow_meta: "3 litir · 18 umferðir"
+  rainbow_body: "Í hverju kasti lendir hver teningur líka rauður, grænn eða blár, af handahófi. Þannig bætist þriðja röðin við stigablaðið og annað markmið í hverri umferð: tölurnar, litirnir eða hvort tveggja."
+
+rainbow:
+  eyebrow: "Regnbogahamur"
+  title: "Heil ný röð til að fylla"
+  intro: "Regnbogahamurinn heldur öllum reitum klassíska Yatzy og bætir fimm við. Kast sem gagnast ekkert fyrir tölurnar getur verið fullkomið fyrir litina, svo það er alltaf eitthvað þess virði að eltast við."
+  colours_title: "Rauður, grænn og blár"
+  colours_body: "Leggðu saman teningana í einum lit. Þrír grænir sem sýna 6, 5 og 4 gefa 15 í reitinn „Grænn“."
+  colour_full_title: "Litafullt hús"
+  colour_full_body: "Þrír teningar í einum lit og tveir í öðrum. Gefur 15."
+  flush_title: "Litayatzy"
+  flush_body: "Allir fimm teningarnir í sama lit. Gefur 35 og því er fagnað með látum."
+  odds_note: "Hver teningur er rauður, grænn eða blár með jöfnum líkum, sama hvaða tölu hann sýnir."
+
+features:
+  eyebrow: "Í smáatriðunum"
+  title: "Smíðað eins og alvöru spilaborð"
+  items:
+    - icon: physics
+      title: "Alvöru teningar, alvöru eðlisfræði"
+      body: "Teningunum er kastað, þeir skoppa af brúnunum, rekast hver á annan og nema staðar. Hliðin sem snýr upp er sú sem gildir."
+    - icon: flick
+      title: "Strjúktu til að kasta"
+      body: "Strjúktu upp eftir borðinu til að kasta eða ýttu á Kasta. Ýttu á tening til að geyma hann í rekkanum og ýttu aftur til að setja hann til baka."
+    - icon: sound
+      title: "Hljóð sem þú finnur"
+      body: "Hvert smell og hver dynkur á filtinu ræðst af því hvað hver teningur rakst á og hversu fast, með snertisvörun í stíl. Engar uppteknar hljóðlykkjur."
+    - icon: scorebook
+      title: "Stigabók sem hugsar fram í tímann"
+      body: "Hver opinn reitur sýnir með gylltu letri hvað teningarnir þínir myndu gefa núna. Veldu reit og ýttu aftur til að staðfesta. Haltu fingri á hvaða reit sem er til að sjá regluna."
+    - icon: opponent
+      title: "Klókur tölvuandstæðingur"
+      body: "Tölvan reiknar út líkurnar í hverju kasti og fyrir hvern reit og þú getur fylgst með henni geyma teninga og velja reiti á meðan hún spilar. Verðugur keppinautur."
+    - icon: friends
+      title: "Skiptist á"
+      body: "Allt að fjórir leikmenn í einum síma, hvaða blanda sem er af fólki og tölvuspilurum. {app} man nöfnin ykkar og heldur utan um sigrana."
+    - icon: offline
+      title: "Spilaðu hvar sem er"
+      body: "Enginn aðgangur, engin innskráning og engin nettenging. Leikurinn vistast jafnóðum svo þú getur haldið áfram seinna."
+    - icon: languages
+      title: "Talar þitt tungumál"
+      body: "Hvert orð í leiknum er þýtt á 60 tungumál, svo allir við borðið geta spilað á sínu eigin."
+
+pricing:
+  eyebrow: "Verð"
+  title: "Ókeypis að spila. Opnaðu einu sinni og eigðu að eilífu."
+  intro: "Prófaðu allt í leiknum ókeypis. Ef hann verður að vana geturðu opnað hann með einum kaupum og þá er hann þinn, í öllum tækjunum þínum, fyrir fullt og allt."
+  free_name: "Ókeypis"
+  free_price: "Ókeypis"
+  free_caption: "Til að prófa"
+  free_items:
+    - "Klassískt og Regnbogi"
+    - "Allt að {free_players} leikmenn, gegn tölvunni eða vini"
+    - "{free_games} leikir á dag"
+    - "Allir eiginleikar, hljóð og fagnaðarlæti"
+  full_name: "Fulli leikurinn"
+  full_price: "Greitt einu sinni"
+  full_caption: "Ein kaup í appinu. Þitt að eilífu."
+  full_items:
+    - "Allt sem er í ókeypis útgáfunni"
+    - "Allt að 4 leikmenn, fólk eða tölva"
+    - "Ótakmarkaðir leikir, alla daga"
+    - "Allar framtíðaruppfærslur innifaldar"
+  full_cta: "Opnaðu allt í appinu"
+  promise_title: "Loforð okkar"
+  promise_items:
+    - "Engar auglýsingar. Hvorki núna né nokkurn tímann."
+    - "Engar áskriftir, hvorki mánaðarlegar né árlegar."
+    - "Ekkert gull, engir gimsteinar, engin orka og engir lukkukassar."
+  price_note: "App Store sýnir verðið í þínum gjaldmiðli áður en þú kaupir."
+
+faq:
+  eyebrow: "Spurningar"
+  title: "Gott að vita"
+  items:
+    - q: "Er leikurinn virkilega ókeypis?"
+      a: "Já. Ókeypis útgáfan er með báða leikhamina og alla eiginleika. Hún takmarkast við {free_players} leikmenn og {free_games} leiki á dag. Engar auglýsingar eru í hvorugri útgáfunni."
+    - q: "Hvað opnar fulli leikurinn?"
+      a: "Ótakmarkaða leiki og allt að fjóra leikmenn, eins lengi og þú átt appið. Þetta eru ein kaup í appinu, ekki áskrift, og framtíðaruppfærslur eru innifaldar. App Store sýnir verðið í þínum gjaldmiðli."
+    - q: "Hvernig spilar maður Yatzy?"
+      a: "Í hverri umferð kastarðu fimm teningum allt að þrisvar og heldur þeim sem þú vilt á milli kasta. Svo skráirðu teningana í einn tóman reit á stigablaðinu, til dæmis fullt hús, röð eða Yatzy (fimm eins). Þegar allir reitir eru fullir vinnur hæsta summan."
+    - q: "Hver er munurinn á klassísku Yatzy og Regnboga?"
+      a: "Klassískt er hefðbundni leikurinn með 13 umferðum og fimm hvítum teningum. Í Regnboga lendir hver teningur líka rauður, grænn eða blár og fimm aukareitir gefa stig fyrir liti: Rauður, Grænn, Blár, Litafullt hús og Litayatzy. Leikurinn stendur í 18 umferðir."
+    - q: "Ég keypti leikinn á öðrum iPhone. Þarf ég að borga aftur?"
+      a: "Nei. Skráðu þig inn með sama Apple-reikningi, opnaðu {app} og ýttu á Endurheimta kaup. Leikurinn opnast strax aftur."
+    - q: "Hvernig virka regnbogateningarnir?"
+      a: "Í Regnbogaham lendir hver teningur rauður, grænn eða blár af handahófi í hverju kasti, með jöfnum líkum á hverjum lit. Liturinn hefur ekkert með töluna að gera, svo rauð 6 er alveg jafn líkleg og blá 6."
+    - q: "Get ég spilað á móti tölvunni?"
+      a: "Já. Hvert sæti getur verið manneskja eða tölvuspilari, svo þú getur spilað upp á eigin spýtur á móti tölvunni, með vinum eða hvort tveggja. Tölvan velur leikinn sem gefur bestu væntanlegu stigin."
+    - q: "Get ég spilað án nettengingar?"
+      a: "Já. {app} virkar alveg án nettengingar og þú þarft engan aðgang."
+    - q: "Í hvaða tækjum virkar leikurinn?"
+      a: "Í iPhone með iOS 18 eða nýrra. Það er engin Android-útgáfa."
+    - q: "Hvaða gögnum safnið þið?"
+      a: "Mjög litlu og engu sem auðkennir þig: nafnlausum hrunskýrslum svo við getum lagað villur og nafnlausum talningum, til dæmis á spiluðum leikjum, svo við getum bætt leikinn. Engar auglýsingar og engin rakning."
+      link: privacy
+      link_text: "Lestu persónuverndarstefnuna"
+
+cta:
+  title: "Fáðu þér sæti"
+  body: "Borðið bíður þín. Sæktu {app} ókeypis í iPhone og sjáðu hversu langan tíma það tekur þig að kasta fyrsta Litayatzy-inu."
+
+footer:
+  privacy: "Persónuvernd"
+  support: "Aðstoð"
+  more_by: "Meira frá {developer}"
+  language: "Tungumál"
+  copyright: "Höfundarréttur © {year} {developer}"
+  trademark: "Apple, Apple-merkið og iPhone eru vörumerki Apple Inc., skráð í Bandaríkjunum og öðrum löndum. App Store er þjónustumerki Apple Inc."
+
+privacy:
+  title: "Persónuverndarstefna"
+  meta_description: "Hvernig {app} fer með gögnin þín: enginn aðgangur, engar auglýsingar, engin rakning, nafnlausar hrunskýrslur og nafnlausar notkunartalningar."
+  updated: "Síðast uppfært: {date}"
+  body: |
+    <p><strong>Í stuttu máli:</strong> {app} er án aðganga, auglýsinga og rakningar. Leikirnir þínir verða eftir í tækinu þínu. Appið sendir nafnlausar hrunskýrslur svo við getum lagað vandamál og nafnlausar notkunartalningar svo við getum bætt leikinn. Hvorugt getur auðkennt þig.</p>
+
+    <h2>Hver við erum</h2>
+    <p>{app} er gert af {developer}, sjálfstæðum forritara í Bretlandi, sem er ábyrgðaraðili þeirra litlu gagna sem lýst er hér.</p>
+
+    <h2>Það sem verður eftir í tækinu þínu</h2>
+    <p>Leikir í gangi, nöfn leikmanna, stig, sigrafjöldi og stillingar eru aðeins geymd í iPhone-símanum þínum. Við sjáum þau aldrei.</p>
+
+    <h2>Hrun- og villuskýrslur</h2>
+    <p>Ef {app} hrynur eða lendir í villu sendir það skýrslu til villuvöktunarþjónustunnar okkar, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Skýrslan inniheldur aðeins tæknilegar upplýsingar: hvað fór úrskeiðis í kóðanum, útgáfu appsins, gerð iPhone-símans, iOS-útgáfu og tungumál. Hún inniheldur ekki nafnið þitt, nöfn leikmanna, Apple-reikninginn þinn, staðsetningu þína eða auglýsingaauðkenni. Við notum þessar skýrslur eingöngu til að finna og laga villur og þær eru ekki geymdar lengur en í 90 daga.</p>
+
+    <h2>Notkunartölfræði</h2>
+    <p>Til að komast að því hvaða hlutar leiksins falla fólki í geð telur {app} nafnlausa atburði, til dæmis þegar leikur hefst eða lýkur, leikhaminn og fjölda leikmanna. Við notum <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Þýskalandi), greiningarþjónustu sem setur persónuvernd í fyrsta sæti og er hönnuð þannig að hún getur ekki auðkennt neinn. Í stað tækis- eða notandaauðkennis fær hún slembigildi sem er saltað og tætt (hashed) í iPhone-símanum þínum, svo ekki er hægt að rekja það til þín, og hún geymir ekki IP-tölur. Talningarnar eru ekki notaðar í auglýsingaskyni, ekki samkeyrðar við önnur gögn og ekki deilt með neinum öðrum.</p>
+
+    <h2>Kaup</h2>
+    <p>Apple sér alfarið um kaupin sem opna fulla leikinn, í gegnum App Store. Við sjáum aldrei greiðsluupplýsingarnar þínar. Apple segir appinu aðeins hvort opnunin hafi verið keypt.</p>
+
+    <h2>Það sem við gerum aldrei</h2>
+    <p>Við birtum ekki auglýsingar, seljum ekki gögn, notum ekki auglýsingaauðkenni, rekjum þig ekki á milli annarra appa eða vefsvæða og biðjum ekki um aðgang að tengiliðum, myndum, staðsetningu, myndavél eða hljóðnema.</p>
+
+    <h2>Börn</h2>
+    <p>{app} hentar öllum aldurshópum og safnar engum persónuupplýsingum frá neinum, börnum þar með töldum.</p>
+
+    <h2>Þessi vefsíða</h2>
+    <p>Þessi síða notar engar vafrakökur og enga rekjara. Hún er hýst á GitHub Pages, sem geymir hefðbundna netþjónaskrá, svo sem IP-tölur, af öryggisástæðum. Sjá <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">persónuverndaryfirlýsingu GitHub</a>.</p>
+
+    <h2>Réttindi þín</h2>
+    <p>Þar sem við geymum ekkert sem auðkennir þig er yfirleitt ekkert sem við getum sýnt, leiðrétt eða eytt. Ef þú hefur einhverjar spurningar um gögnin þín skaltu hafa samband við okkur með upplýsingunum á <a href="{support_url}">aðstoðarsíðunni</a> okkar. Ef þú ert í Bretlandi eða ESB geturðu einnig lagt fram kvörtun hjá persónuverndarstofnun í þínu landi.</p>
+
+    <h2>Breytingar</h2>
+    <p>Ef þessi stefna breytist uppfærum við hana hér og breytum dagsetningunni efst.</p>
+
+support:
+  title: "Aðstoð"
+  meta_description: "Aðstoð við {app}: hvernig á að spila Yatzy og Regnbogaham, endurheimta kaupin og hafa samband."
+  intro: "Virkar eitthvað ekki, eða ertu með spurningu um reglurnar? Flest svörin eru hér fyrir neðan. Ef þitt svar er ekki þar skaltu hafa samband og við svörum eins fljótt og við getum."
+  contact_title: "Hafðu samband"
+  contact_body: "Sendu okkur tölvupóst og segðu okkur hvaða iPhone og hvaða iOS-útgáfu þú notar. Skjámynd hjálpar líka."
+  contact_cta: "Senda aðstoð tölvupóst"
+  contact_pending: "Netfangi fyrir aðstoð verður bætt við hér fyrir útgáfu."
+  restore_title: "Að endurheimta kaupin"
+  restore_body: "Á nýjum eða endurstilltum iPhone skaltu opna {app}, opna valmyndina og ýta á Endurheimta kaup. Gakktu úr skugga um að Apple-reikningurinn sem þú keyptir leikinn með sé innskráður."
+  rules_title: "Reglurnar"
+  rules_body: "Í hverri umferð kastarðu allt að þrisvar. Á milli kasta heldurðu þeim teningum sem þú vilt og kastar hinum aftur. Svo skráirðu teningana í einn tóman reit, jafnvel þótt það þýði núll. Þegar allir reitir eru fullir vinnur hæsta summan. Náðu 63 eða meira í efri hlutanum fyrir 35 stiga bónus, og hvert aukalegt Yatzy eftir fyrstu 50 stigin gefur 100 í viðbót."
+  rules_rainbow: "Regnbogahamur bætir við Rauður, Grænn, Blár, Litafullt hús og Litayatzy. Í appinu geturðu haldið fingri á hvaða reit sem er til að sjá regluna."
+  back: "Aftur í {app}"
+
+notfound:
+  title: "Hér er ekkert"
+  body: "Þessi síða valt út af borðinu."
+  back: "Aftur í {app}"

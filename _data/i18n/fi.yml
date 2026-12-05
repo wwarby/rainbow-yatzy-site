@@ -1,0 +1,261 @@
+# Finnish. Mirrors en.yml key for key.
+
+meta:
+  locale: fi_FI
+  title: "{app}: ilmainen Yatzy-noppapeli iPhonelle"
+  description: "Pelaa Yatzya iPhonella aidoilla 3D-nopilla: klassiset säännöt ja värikäs Sateenkaari-tila. Konetta tai kavereita vastaan. Ilmainen, offline, ei mainoksia."
+  og_title: "{app} · Viisi noppaa. Kolme väriä. Yksi täydellinen heitto."
+  og_description: "Klassinen Yatzy-noppapeli ylellisellä pelipöydällä, nyt värikkäällä lisämausteella. Ilmainen iPhonelle, ei mainoksia, ja yksi maksu avaa kaiken."
+  og_image_alt: "Punaisia, vihreitä ja sinisiä noppia pähkinäpuisella, veralla päällystetyllä pelipöydällä nahkakantisen pistekirjan vieressä"
+
+nav:
+  skip: Siirry sisältöön
+  home: "{app} – etusivu"
+  sections: Osiot
+  play: Pelin kulku
+  rainbow: Sateenkaari-tila
+  features: Yksityiskohdat
+  pricing: Hinnoittelu
+  faq: UKK
+  get: Lataa
+  menu: Valikko
+  close: Sulje
+
+store:
+  badge_alt: Lataa App Storesta
+  platform: iPhonelle
+  language: Kieli
+
+hero:
+  eyebrow: Yatzy-noppapeli kauneimmillaan
+  tagline: Viisi noppaa. Kolme väriä. Yksi täydellinen heitto.
+  lede: "Yatzy iPhonelle, pelattuna ylellisellä pelipöydällä. Kiiltävät lakatut nopat vierivät pähkinäpuun ja veran yli, ja pisteesi kirjataan kullalla nahkakantiseen pistekirjaan. Pelaa klassista Yatzya tai vaihda <em>Sateenkaari</em>-tilaan, jossa jokainen noppa saa lisäksi värin: punaisen, vihreän tai sinisen."
+  free_note: "Pelaa ilmaiseksi · Yksi osto avaa kaiken"
+  screenshot_alt: "Peli käynnissä: pistekirja ylhäällä, nopat veralla keskellä ja kaksi pidettyä noppaa telineessä"
+  scroll: Kokeile yhtä vuoroa
+
+demo:
+  eyebrow: Kokeile yhtä vuoroa
+  title: Heitä tässä ja nyt
+  intro: "Tämä on oikea Rainbow Yatzy -peli, jota pelataan suoraan tällä sivulla. Heitä enintään kolme kertaa, napauta noppia, jotka haluat pitää, ja valitse sitten ruutu pistetaulukosta. Jokaisessa ruudussa näkyy, montako pistettä nopistasi saisi."
+  felt_hint: Napauta Heitä heittääksesi nopat
+  keep_hint: Napauta noppia pitääksesi ne
+  kept: Pidetty
+  roll: Heitä
+  roll_again: Heitä uudelleen
+  rolls_left_3: 3 heittoa jäljellä
+  rolls_left_2: 2 heittoa jäljellä
+  rolls_left_1: 1 heitto jäljellä
+  rolls_left_0: Ei heittoja jäljellä
+  pick_box: Valitse nyt merkittävä ruutu
+  score_in: Kirjaa kohtaan
+  round: Kierros
+  of: "/"
+  upper_bonus: Yläosan bonus
+  total: Yhteensä
+  new_game: Uusi peli
+  game_over_title: Peli päättyi
+  game_over_body: "Sait {score} pistettä. Sovellus tallentaa parhaat pelisi, tarjoaa tietokonevastustajan ja antaa jopa neljän pelaajan pelata vuorotellen."
+  turn_cta: "Maistuiko? Täydessä pelissä on aidot 3D-nopat, äänet, tietokonevastustaja ja vuorottelupeli samalla puhelimella jopa neljälle."
+  dice_label: "Noppa {n}: {value}, {colour}"
+  kept_label: pidetty
+  colour_red: punainen
+  colour_green: vihreä
+  colour_blue: sininen
+  score_label: "{name}: antaisi {score}"
+  scored_label: "{name}: merkitty {score}"
+  bonus_yatzy: "Yatzy-bonus +100"
+  categories:
+    ones:      { short: "1:t",      name: "Ykköset",      rule: "Laske yhteen kaikki ykköset." }
+    twos:      { short: "2:t",      name: "Kakkoset",     rule: "Laske yhteen kaikki kakkoset." }
+    threes:    { short: "3:t",      name: "Kolmoset",     rule: "Laske yhteen kaikki kolmoset." }
+    fours:     { short: "4:t",      name: "Neloset",      rule: "Laske yhteen kaikki neloset." }
+    fives:     { short: "5:t",      name: "Vitoset",      rule: "Laske yhteen kaikki vitoset." }
+    sixes:     { short: "6:t",      name: "Kutoset",      rule: "Laske yhteen kaikki kutoset." }
+    three_kind: { short: "3 samaa", name: "Kolmiluku",    rule: "Vähintään kolme samaa noppaa. Pisteet ovat kaikkien viiden nopan summa." }
+    four_kind: { short: "4 samaa",  name: "Neliluku",     rule: "Vähintään neljä samaa noppaa. Pisteet ovat kaikkien viiden nopan summa." }
+    full_house: { short: "Täysk.", name: "Täyskäsi",    rule: "Kolme yhtä lukua ja kaksi toista. 25 pistettä." }
+    small_straight: { short: "P.suora", name: "Pieni suora", rule: "Neljä peräkkäistä lukua. 30 pistettä." }
+    large_straight: { short: "S.suora", name: "Suuri suora", rule: "Viisi peräkkäistä lukua. 40 pistettä." }
+    chance:    { short: "Sattuma",  name: "Sattuma",      rule: "Mikä tahansa käy. Pisteet ovat kaikkien viiden nopan summa." }
+    yatzy:     { short: "Yatzy",    name: "Yatzy",        rule: "Kaikissa viidessä nopassa sama luku. 50 pistettä." }
+    red:       { short: "Punainen", name: "Punainen",     rule: "Laske yhteen punaiset nopat." }
+    green:     { short: "Vihreä",   name: "Vihreä",       rule: "Laske yhteen vihreät nopat." }
+    blue:      { short: "Sininen",  name: "Sininen",      rule: "Laske yhteen siniset nopat." }
+    colour_full: { short: "V-täysk", name: "Väritäyskäsi", rule: "Kolme noppaa yhtä väriä ja kaksi toista. 15 pistettä." }
+    flush:     { short: "V-yatzy",  name: "Väriyatzy",    rule: "Kaikki viisi noppaa samaa väriä. 35 pistettä." }
+
+modes:
+  eyebrow: Kaksi tapaa pelata
+  title: Klassinen Yatzy – ja uusi, värikäs tapa pelata
+  classic_name: Klassinen
+  classic_meta: 5 valkoista noppaa · 13 kierrosta
+  classic_body: "Noppapeli, jonka kaikki tuntevat. Heitä enintään kolme kertaa, pidä mieleisesi nopat ja täytä kolmetoista ruutua suorilla, täyskäsillä ja viidellä samalla. Kun yläosaan kertyy 63 pistettä, saat 35 pisteen bonuksen."
+  rainbow_name: Sateenkaari
+  rainbow_meta: 3 väriä · 18 kierrosta
+  rainbow_body: "Jokainen noppa saa joka heitolla lisäksi sattumanvaraisen värin: punaisen, vihreän tai sinisen. Pistetaulukkoon tulee kolmas rivi ja jokaiseen vuoroon toinen tavoite: luvut, värit tai molemmat."
+
+rainbow:
+  eyebrow: Sateenkaari-tila
+  title: Kokonainen uusi rivi täytettäväksi
+  intro: "Sateenkaari-tilassa ovat mukana kaikki klassisen Yatzyn ruudut ja lisäksi viisi uutta. Heitto, josta ei ole iloa lukujen kannalta, voi olla täydellinen värien kannalta, joten tavoiteltavaa riittää aina."
+  colours_title: Punainen, vihreä ja sininen
+  colours_body: "Laske yhteen yhden värin nopat. Kolme vihreää noppaa, joissa on 6, 5 ja 4, tuo Vihreä-ruutuun 15 pistettä."
+  colour_full_title: Väritäyskäsi
+  colour_full_body: "Kolme noppaa yhtä väriä ja kaksi toista. Tuo 15 pistettä."
+  flush_title: Väriyatzy
+  flush_body: "Kaikki viisi noppaa samaa väriä. Tuo 35 pistettä – ja juhlat alkavat."
+  odds_note: "Jokainen noppa on yhtä todennäköisesti punainen, vihreä tai sininen, näyttipä se mitä lukua tahansa."
+
+features:
+  eyebrow: Yksityiskohdissa
+  title: Tehty kuin oikea pelipöytä
+  items:
+    - icon: physics
+      title: Aidot nopat, aito fysiikka
+      body: "Nopat lentävät, kimpoavat laidoista, kolahtavat toisiinsa ja asettuvat paikoilleen. Päällimmäiseksi jäävä silmäluku on se, josta saat pisteet."
+    - icon: flick
+      title: Heitä pyyhkäisemällä
+      body: "Pyyhkäise pöydällä ylöspäin heittääksesi tai napauta Heitä. Napauta noppaa siirtääksesi sen telineeseen ja napauta uudelleen palauttaaksesi sen pöydälle."
+    - icon: sound
+      title: Ääni, jonka tuntee
+      body: "Jokainen kolahdus ja pehmeä tömähdys veralla syntyy sen mukaan, mihin kukin noppa osui ja kuinka lujaa, ja haptinen palaute seuraa perässä. Valmiiksi nauhoitettuja äänisilmukoita ei ole."
+    - icon: scorebook
+      title: Pistekirja, joka ajattelee eteenpäin
+      body: "Jokaisessa vapaassa ruudussa näkyy kullalla, montako pistettä nopistasi saisi juuri nyt. Valitse ruutu ja vahvista napauttamalla uudelleen. Pidä mitä tahansa ruutua painettuna, niin näet sen säännön."
+    - icon: opponent
+      title: Terävä tietokonevastustaja
+      body: "Tietokone laskee todennäköisyydet jokaiselle heitolle ja jokaiselle ruudulle, ja voit seurata, miten se pitää noppia ja valitsee pisteitä pelin edetessä. Se on arvoisesi vastus."
+    - icon: friends
+      title: Vuorotellen samalla puhelimella
+      body: "Jopa neljä pelaajaa yhdellä puhelimella, ihmisiä ja tietokonepelaajia missä yhdistelmässä tahansa. {app} muistaa nimenne ja pitää kirjaa voitoista."
+    - icon: offline
+      title: Pelaa missä vain
+      body: "Ei tiliä, ei kirjautumista eikä verkkoyhteyttä. Peli tallentuu sitä mukaa kuin pelaat, joten voit jatkaa myöhemmin."
+    - icon: languages
+      title: Puhuu sinun kieltäsi
+      body: "Pelin jokainen sana on käännetty 60 kielelle, joten jokainen pöydän ääressä voi pelata omalla kielellään."
+
+pricing:
+  eyebrow: Hinnoittelu
+  title: Pelaa ilmaiseksi. Avaa kerran, omasi ikuisesti.
+  intro: "Kokeile pelin kaikkia osia ilmaiseksi. Jos peli vie mukanaan, avaa se yhdellä ostolla, ja se on sinun – kaikilla laitteillasi, pysyvästi."
+  free_name: Ilmainen
+  free_price: "Ilmainen"
+  free_caption: Tutustumiseen
+  free_items:
+    - Klassinen ja Sateenkaari-tila
+    - "Enintään {free_players} pelaajaa, tietokonetta tai kaveria vastaan"
+    - "{free_games} peliä päivässä"
+    - Kaikki ominaisuudet, äänet ja juhlahetket
+  full_name: Täysi peli
+  full_price: Maksa kerran
+  full_caption: Yksi sovelluksen sisäinen osto. Sinun ikuisesti.
+  full_items:
+    - Kaikki ilmaisversion sisältö
+    - Enintään 4 pelaajaa, ihmisiä tai tietokoneita
+    - Rajattomasti pelejä joka päivä
+    - Kaikki tulevat päivitykset mukana
+  full_cta: Avaa sovelluksessa
+  promise_title: Lupauksemme
+  promise_items:
+    - Ei mainoksia. Ei nyt eikä koskaan.
+    - Ei tilauksia eikä vuosimaksuja.
+    - Ei kolikoita, jalokiviä, energiaa eikä yllätyslaatikoita.
+  price_note: "App Store näyttää hinnan omassa valuutassasi ennen ostoa."
+
+faq:
+  eyebrow: Kysymykset
+  title: Hyvä tietää
+  items:
+    - q: Onko peli oikeasti ilmainen?
+      a: "On. Ilmaisversiossa on molemmat pelitilat ja kaikki ominaisuudet. Rajoituksena on enintään {free_players} pelaajaa ja {free_games} peliä päivässä. Kummassakaan versiossa ei ole mainoksia."
+    - q: Mitä täysi peli avaa?
+      a: "Rajattomasti pelejä ja enintään neljä pelaajaa niin kauan kuin sovellus on sinulla. Kyse on yhdestä sovelluksen sisäisestä ostosta, ei tilauksesta, ja tulevat päivitykset sisältyvät hintaan. App Store näyttää hinnan omassa valuutassasi."
+    - q: Miten Yatzya pelataan?
+      a: "Joka vuorolla heität viittä noppaa enintään kolme kertaa ja voit pitää haluamasi nopat heittojen välissä. Sitten merkitset nopat yhteen pistetaulukon tyhjään ruutuun, esimerkiksi täyskäteen, suoraan tai Yatzyyn (viisi samaa). Kun kaikki ruudut on täytetty, suurin yhteispistemäärä voittaa."
+    - q: Mitä eroa on klassisella Yatzylla ja Sateenkaari-tilalla?
+      a: "Klassinen on tuttu 13 kierroksen peli viidellä norsunluunvärisellä nopalla. Sateenkaari-tilassa jokainen noppa saa lisäksi punaisen, vihreän tai sinisen värin, ja viisi lisäruutua antaa pisteitä väreistä: Punainen, Vihreä, Sininen, Väritäyskäsi ja Väriyatzy. Peli kestää 18 kierrosta."
+    - q: Ostin pelin toisella iPhonella. Pitääkö minun maksaa uudelleen?
+      a: "Ei. Avaa {app} samalla Apple-tilillä kirjautuneena ja napauta Palauta osto. Täysi peli avautuu saman tien uudelleen."
+    - q: Miten sateenkaarinopat toimivat?
+      a: "Sateenkaari-tilassa jokainen noppa on joka heitolla sattumanvaraisesti punainen, vihreä tai sininen, ja jokainen väri on yhtä todennäköinen. Väri ei liity silmälukuun mitenkään, joten punainen kutonen on yhtä todennäköinen kuin sininen kutonen."
+    - q: Voiko tietokonetta vastaan pelata?
+      a: "Voi. Jokaisella paikalla voi pelata ihminen tai tietokone, joten voit pelata yksin tietokonetta vastaan, kavereiden kanssa tai molempia yhtä aikaa. Tietokone valitsee siirron, jonka odotettu pistemäärä on paras."
+    - q: Voiko peliä pelata ilman nettiä?
+      a: "Voi. {app} toimii täysin ilman verkkoyhteyttä, eikä tiliä tarvita."
+    - q: Millä laitteilla peli toimii?
+      a: "iPhonella, jossa on iOS 18 tai uudempi. Android-versiota ei ole."
+    - q: Mitä tietoja keräätte?
+      a: "Hyvin vähän, eikä mitään, mistä sinut voisi tunnistaa: anonyymejä kaatumisraportteja, jotta voimme korjata virheitä, ja anonyymejä laskureita esimerkiksi pelattujen pelien määrästä, jotta voimme parantaa peliä. Mainoksia tai seurantaa ei ole."
+      link: privacy
+      link_text: Lue tietosuojakäytäntö
+
+cta:
+  title: Vedä tuoli pöytään
+  body: "Pöytä on katettu. Lataa {app} iPhonelle ilmaiseksi ja katso, kauanko kestää heittää ensimmäinen Väriyatzysi."
+
+footer:
+  privacy: Tietosuoja
+  support: Tuki
+  more_by: "Lisää tekijältä {developer}"
+  language: Kieli
+  copyright: "© {year} {developer}"
+  trademark: "Apple, Apple-logo ja iPhone ovat Apple Inc:n Yhdysvalloissa ja muissa maissa rekisteröityjä tavaramerkkejä. App Store on Apple Inc:n palvelumerkki."
+
+privacy:
+  title: Tietosuojakäytäntö
+  meta_description: "Miten {app} käsittelee tietojasi: ei tiliä, ei mainoksia, ei seurantaa – vain anonyymit kaatumisraportit ja anonyymit käyttötilastot."
+  updated: "Päivitetty viimeksi: {date}"
+  body: |
+    <p><strong>Lyhyesti:</strong> {app} ei käytä tilejä, mainoksia eikä seurantaa. Pelisi pysyvät laitteellasi. Sovellus lähettää anonyymejä kaatumisraportteja, jotta voimme korjata ongelmia, ja anonyymejä käyttötilastoja, jotta voimme parantaa peliä. Kummastakaan ei voi tunnistaa sinua.</p>
+
+    <h2>Keitä olemme</h2>
+    <p>{app} -pelin on tehnyt {developer}, itsenäinen kehittäjä Yhdistyneestä kuningaskunnasta. Hän toimii rekisterinpitäjänä niille vähäisille tiedoille, jotka tässä kuvataan.</p>
+
+    <h2>Mitkä tiedot pysyvät laitteellasi</h2>
+    <p>Keskeneräiset pelisi, pelaajien nimet, pisteet, voittotilastot ja asetukset tallennetaan vain iPhonellesi. Me emme koskaan näe niitä.</p>
+
+    <h2>Kaatumis- ja virheraportit</h2>
+    <p>Jos {app} kaatuu tai kohtaa virheen, se lähettää raportin käyttämäämme virheenseurantapalveluun, joka on <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Raportti sisältää vain teknisiä tietoja: mikä koodissa meni vikaan, sovelluksen version, iPhonesi mallin, iOS-version ja kielen. Siinä ei ole nimeäsi, pelaajien nimiä, Apple-tiliäsi, sijaintiasi eikä mainostunnistetta. Käytämme raportteja ainoastaan virheiden löytämiseen ja korjaamiseen, ja niitä säilytetään enintään 90 päivää.</p>
+
+    <h2>Käyttötilastot</h2>
+    <p>Saadaksemme selville, mistä pelin osista pelaajat pitävät, {app} laskee anonyymejä tapahtumia, kuten pelin aloittamisen tai päättymisen, pelitilan ja pelaajien määrän. Käytämme <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>-palvelua (TelemetryDeck GmbH, Saksa). Se on yksityisyyttä korostava analytiikkapalvelu, joka on rakennettu niin, ettei se pysty tunnistamaan ketään. Laite- tai käyttäjätunnisteen sijaan palvelu saa satunnaisen arvon, joka suolataan ja tiivistetään (hash) iPhonellasi, joten sitä ei voi jäljittää sinuun, eikä palvelu tallenna IP-osoitteita. Laskentatietoja ei käytetä mainontaan, niitä ei yhdistetä muihin tietoihin eikä niitä jaeta kenellekään muulle.</p>
+
+    <h2>Ostot</h2>
+    <p>Täyden pelin avaamisen hoitaa kokonaan Apple App Storen kautta. Emme koskaan näe maksutietojasi. Apple kertoo sovellukselle ainoastaan, onko täysi peli ostettu.</p>
+
+    <h2>Mitä emme koskaan tee</h2>
+    <p>Emme näytä mainoksia, myy tietoja, käytä mainostunnisteita, seuraa sinua muissa sovelluksissa tai verkkosivustoilla emmekä pyydä pääsyä yhteystietoihisi, kuviisi, sijaintiisi, kameraasi tai mikrofoniisi.</p>
+
+    <h2>Lapset</h2>
+    <p>{app} sopii kaikenikäisille, eikä se kerää henkilötietoja keneltäkään, ei myöskään lapsilta.</p>
+
+    <h2>Tämä verkkosivusto</h2>
+    <p>Tämä sivusto ei aseta evästeitä eikä käytä seurantatyökaluja. Sivuston palvelimena toimii GitHub Pages, joka tallentaa tietoturvasyistä tavanomaiset palvelinlokit, kuten IP-osoitteet. Lisätietoja on <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubin tietosuojaselosteessa</a>.</p>
+
+    <h2>Oikeutesi</h2>
+    <p>Koska meillä ei ole mitään sinut tunnistavaa tietoa, meillä ei yleensä ole mitään näytettävää, korjattavaa tai poistettavaa. Jos sinulla on kysyttävää tiedoistasi, ota meihin yhteyttä <a href="{support_url}">tukisivullamme</a> olevien yhteystietojen kautta. Jos asut Yhdistyneessä kuningaskunnassa tai EU:ssa, voit myös tehdä valituksen tietosuojaviranomaiselle.</p>
+
+    <h2>Muutokset</h2>
+    <p>Jos tämä käytäntö muuttuu, päivitämme sen tälle sivulle ja muutamme sivun yläosassa olevan päivämäärän.</p>
+
+support:
+  title: Tuki
+  meta_description: "Apua {app} -peliin: Yatzyn ja Sateenkaari-tilan säännöt, oston palauttaminen ja yhteydenotto."
+  intro: "Eikö jokin toimi, vai onko sinulla kysyttävää säännöistä? Useimmat vastaukset löytyvät alta. Jos omaasi ei löydy, ota yhteyttä, niin vastaamme mahdollisimman pian."
+  contact_title: Ota yhteyttä
+  contact_body: "Lähetä meille sähköpostia ja kerro, mikä iPhone ja mikä iOS-versio sinulla on. Myös kuvakaappaus auttaa."
+  contact_cta: Lähetä sähköpostia tukeen
+  contact_pending: "Tuen sähköpostiosoite lisätään tähän ennen julkaisua."
+  restore_title: Oston palauttaminen
+  restore_body: "Avaa {app} uudella tai nollatulla iPhonella, avaa valikko ja napauta Palauta osto. Varmista, että olet kirjautunut sillä Apple-tilillä, jolla teit oston."
+  rules_title: Säännöt
+  rules_body: "Joka vuorolla saat heittää enintään kolme kertaa. Heittojen välissä voit pitää haluamasi nopat ja heittää loput uudelleen. Merkitse sitten nopat yhteen tyhjään ruutuun, vaikka tulos olisi nolla. Kun kaikki ruudut ovat täynnä, suurin yhteispistemäärä voittaa. Kun yläosaan kertyy vähintään 63 pistettä, saat 35 pisteen bonuksen, ja jokainen ylimääräinen Yatzy ensimmäisen 50 pisteen Yatzyn jälkeen tuo 100 pistettä lisää."
+  rules_rainbow: "Sateenkaari-tila lisää ruudut Punainen, Vihreä, Sininen, Väritäyskäsi ja Väriyatzy. Sovelluksessa näet minkä tahansa ruudun säännön pitämällä sitä painettuna."
+  back: "Takaisin {app} -etusivulle"
+
+notfound:
+  title: Täällä ei ole mitään
+  body: "Tämä sivu vierähti pöydän alle."
+  back: "Takaisin {app} -etusivulle"

@@ -1,0 +1,261 @@
+# Malay. Mirrors the keys of en.yml.
+
+meta:
+  locale: ms_MY
+  title: "{app}: Permainan Dadu Yatzy Percuma untuk iPhone"
+  description: "Main Yatzy di iPhone dengan dadu 3D realistik. Peraturan klasik serta mod Pelangi tiga warna. Lawan komputer atau rakan. Percuma, luar talian, tanpa iklan."
+  og_title: "{app} · Lima dadu. Tiga warna. Satu balingan sempurna."
+  og_description: "Permainan dadu Yatzy klasik di atas meja permainan mewah, dengan kelainan penuh warna. Percuma di iPhone, tanpa iklan, sekali bayar untuk membuka semuanya."
+  og_image_alt: "Dadu merah, hijau dan biru di atas meja permainan kayu walnut berlapik kain felt, di sebelah buku skor berkulit"
+
+nav:
+  skip: Langkau ke kandungan
+  home: "Laman utama {app}"
+  sections: Bahagian
+  play: Cara bermain
+  rainbow: Mod Pelangi
+  features: Butiran
+  pricing: Harga
+  faq: Soalan lazim
+  get: Muat turun
+  menu: Menu
+  close: Tutup
+
+store:
+  badge_alt: Muat turun pada App Store
+  platform: Untuk iPhone
+  language: Bahasa
+
+hero:
+  eyebrow: Permainan dadu Yatzy, kini lebih indah
+  tagline: Lima dadu. Tiga warna. Satu balingan sempurna.
+  lede: "Yatzy untuk iPhone, dimainkan di atas meja permainan mewah. Dadu bersalut lakuer berkilat bergolek di atas kayu walnut dan kain felt, dan skor anda ditulis dengan warna emas dalam buku skor berkulit. Main Yatzy klasik, atau tukar ke mod <em>Pelangi</em>, di mana setiap dadu juga jatuh berwarna merah, hijau atau biru."
+  free_note: "Percuma untuk dimainkan · Sekali beli, semuanya terbuka"
+  screenshot_alt: "Permainan sedang berlangsung: buku skor di atas, dadu di atas kain felt di tengah, dan dua dadu disimpan di rak"
+  scroll: Cuba satu giliran
+
+demo:
+  eyebrow: Cuba satu giliran
+  title: Baling terus di sini
+  intro: "Ini permainan Rainbow Yatzy yang sebenar, dimainkan terus di halaman ini. Baling sehingga tiga kali, ketik mana-mana dadu yang anda mahu simpan, kemudian pilih petak pada kad skor. Setiap petak menunjukkan skor yang akan diperoleh dadu anda."
+  felt_hint: Ketik Baling untuk membaling dadu
+  keep_hint: Ketik dadu untuk menyimpannya
+  kept: Disimpan
+  roll: Baling
+  roll_again: Baling lagi
+  rolls_left_3: 3 balingan tinggal
+  rolls_left_2: 2 balingan tinggal
+  rolls_left_1: 1 balingan tinggal
+  rolls_left_0: Tiada balingan lagi
+  pick_box: Sekarang pilih petak untuk dicatat
+  score_in: Catat dalam
+  round: Pusingan
+  of: daripada
+  upper_bonus: Bonus atas
+  total: Jumlah
+  new_game: Permainan baharu
+  game_over_title: Permainan tamat
+  game_over_body: "Skor anda {score}. Aplikasi ini menyimpan permainan terbaik anda, membolehkan anda melawan komputer dan membenarkan sehingga empat orang bermain secara bergilir-gilir."
+  turn_cta: "Seronok? Permainan penuh ada dadu 3D sebenar, bunyi, lawan komputer dan main bergilir untuk sehingga empat orang."
+  dice_label: "Dadu {n}: {value}, {colour}"
+  kept_label: disimpan
+  colour_red: merah
+  colour_green: hijau
+  colour_blue: biru
+  score_label: "{name}: {score} mata"
+  scored_label: "{name}: dicatat {score}"
+  bonus_yatzy: "Bonus Yatzy +100"
+  categories:
+    ones:      { short: "Satu", name: "Satu", rule: "Jumlahkan semua satu." }
+    twos:      { short: "Dua", name: "Dua", rule: "Jumlahkan semua dua." }
+    threes:    { short: "Tiga", name: "Tiga", rule: "Jumlahkan semua tiga." }
+    fours:     { short: "Empat", name: "Empat", rule: "Jumlahkan semua empat." }
+    fives:     { short: "Lima", name: "Lima", rule: "Jumlahkan semua lima." }
+    sixes:     { short: "Enam", name: "Enam", rule: "Jumlahkan semua enam." }
+    three_kind: { short: "3 Sama", name: "3 Sedondon", rule: "Tiga dadu sama. Skornya jumlah kelima-lima dadu." }
+    four_kind: { short: "4 Sama", name: "4 Sedondon", rule: "Empat dadu sama. Skornya jumlah kelima-lima dadu." }
+    full_house: { short: "Full H.", name: "Full House", rule: "Tiga daripada satu nombor dan dua daripada nombor lain. Skor 25." }
+    small_straight: { short: "Str Kcl", name: "Straight Kecil", rule: "Empat nombor berturutan. Skor 30." }
+    large_straight: { short: "Str Bsr", name: "Straight Besar", rule: "Lima nombor berturutan. Skor 40." }
+    chance:    { short: "Peluang", name: "Peluang", rule: "Apa sahaja. Skornya jumlah kelima-lima dadu." }
+    yatzy:     { short: "Yatzy", name: "Yatzy", rule: "Kelima-lima dadu nombor sama. Skor 50." }
+    red:       { short: "Merah", name: "Merah", rule: "Jumlahkan dadu merah." }
+    green:     { short: "Hijau", name: "Hijau", rule: "Jumlahkan dadu hijau." }
+    blue:      { short: "Biru", name: "Biru", rule: "Jumlahkan dadu biru." }
+    colour_full: { short: "Full W.", name: "Color Full House", rule: "Tiga dadu satu warna dan dua dadu warna lain. Skor 15." }
+    flush:     { short: "Yat W.", name: "Color Yatzy", rule: "Kelima-lima dadu warna sama. Skor 35." }
+
+modes:
+  eyebrow: Dua cara bermain
+  title: Yatzy klasik, dan cara bermain baharu yang penuh warna
+  classic_name: Klasik
+  classic_meta: 5 dadu gading · 13 pusingan
+  classic_body: "Permainan dadu yang semua orang kenal. Baling sehingga tiga kali, simpan yang anda suka, dan isi tiga belas petak dengan straight, full house dan lima dadu sama. Kumpul 63 di baris atas untuk bonus 35 mata."
+  rainbow_name: Pelangi
+  rainbow_meta: 3 warna · 18 pusingan
+  rainbow_body: "Pada setiap balingan, setiap dadu juga jatuh berwarna merah, hijau atau biru secara rawak. Kad skor pun mendapat baris ketiga, dan setiap giliran ada sasaran kedua untuk dikejar: nombor, warna, atau kedua-duanya."
+
+rainbow:
+  eyebrow: Mod Pelangi
+  title: Satu baris baharu untuk diisi
+  intro: "Mod Pelangi mengekalkan setiap petak Yatzy klasik dan menambah lima lagi. Balingan yang tidak berguna untuk nombor mungkin sempurna untuk warna, jadi sentiasa ada sesuatu yang berbaloi untuk dikejar."
+  colours_title: Merah, hijau dan biru
+  colours_body: "Jumlahkan dadu yang sama warna. Tiga dadu hijau yang menunjukkan 6, 5 dan 4 mendapat 15 dalam petak Hijau."
+  colour_full_title: Color Full House
+  colour_full_body: "Tiga dadu satu warna dan dua dadu warna lain. Bernilai 15."
+  flush_title: Color Yatzy
+  flush_body: "Kelima-lima dadu warna sama. Bernilai 35, disertai sambutan yang meriah."
+  odds_note: "Setiap dadu mempunyai peluang yang sama untuk berwarna merah, hijau atau biru, tidak kira nombor apa yang ditunjukkannya."
+
+features:
+  eyebrow: Hingga butiran terkecil
+  title: Dibuat seperti meja permainan yang sebenar
+  items:
+    - icon: physics
+      title: Dadu sebenar, fizik sebenar
+      body: "Dadu dibaling, melantun dari tepi meja, berlaga sesama sendiri dan kemudian berhenti. Muka yang berada di atas itulah yang anda catat."
+    - icon: flick
+      title: Jentik untuk membaling
+      body: "Leret ke atas di meja untuk membaling, atau ketik Baling. Ketik dadu untuk menyimpannya di rak, dan ketik sekali lagi untuk mengembalikannya."
+    - icon: sound
+      title: Bunyi yang boleh dirasa
+      body: "Setiap bunyi ketak dan debuk di atas felt dihasilkan mengikut apa yang dilanggar oleh setiap dadu dan sekuat mana, dengan haptik yang sepadan. Tiada rakaman yang diulang-ulang."
+    - icon: scorebook
+      title: Buku skor yang berfikir ke hadapan
+      body: "Setiap petak kosong menunjukkan skor yang akan diperoleh dadu anda pada saat itu, dalam warna emas. Pilih petak, kemudian ketik sekali lagi untuk mengesahkan. Tekan lama mana-mana petak untuk melihat peraturannya."
+    - icon: opponent
+      title: Lawan komputer yang bijak
+      body: "Komputer mengira kebarangkalian pada setiap balingan dan setiap petak, dan anda boleh melihatnya menyimpan dadu dan memilih skor semasa ia bermain. Lawan yang benar-benar setanding."
+    - icon: friends
+      title: Main bergilir
+      body: "Sehingga empat pemain pada satu telefon, sebarang gabungan manusia dan pemain komputer. {app} mengingati nama anda dan terus mengira jumlah kemenangan."
+    - icon: offline
+      title: Main di mana-mana
+      body: "Tiada akaun, tiada log masuk dan tiada sambungan diperlukan. Permainan anda disimpan sepanjang masa, jadi anda boleh menyambungnya kemudian."
+    - icon: languages
+      title: Bertutur dalam bahasa anda
+      body: "Setiap perkataan dalam permainan ini diterjemahkan ke dalam 60 bahasa, jadi semua orang di sekeliling meja boleh bermain dalam bahasa sendiri."
+
+pricing:
+  eyebrow: Harga
+  title: Percuma untuk dimainkan. Buka sekali, milik anda selamanya.
+  intro: "Cuba setiap bahagian permainan secara percuma. Jika anda sudah ketagih, bukanya dengan satu pembelian sahaja dan ia milik anda, pada semua peranti anda, untuk selamanya."
+  free_name: Percuma
+  free_price: "Percuma"
+  free_caption: Untuk mencubanya
+  free_items:
+    - Mod Klasik dan Pelangi
+    - "Sehingga {free_players} pemain, menentang komputer atau rakan"
+    - "{free_games} permainan sehari"
+    - Setiap ciri, bunyi dan sambutan
+  full_name: Permainan penuh
+  full_price: Bayar sekali
+  full_caption: Satu pembelian dalam aplikasi. Milik anda selamanya.
+  full_items:
+    - Semua yang ada dalam versi Percuma
+    - Sehingga 4 pemain, manusia atau komputer
+    - Permainan tanpa had, setiap hari
+    - Semua kemas kini akan datang disertakan
+  full_cta: Buka dalam aplikasi
+  promise_title: Janji kami
+  promise_items:
+    - Tiada iklan. Bukan sekarang, bukan selamanya.
+    - Tiada langganan atau pelan tahunan.
+    - Tiada syiling, permata, tenaga atau kotak ganjaran rawak.
+  price_note: "App Store menunjukkan harga dalam mata wang anda sebelum anda membeli."
+
+faq:
+  eyebrow: Soalan
+  title: Perlu tahu
+  items:
+    - q: Betulkah ia percuma?
+      a: "Ya. Versi percuma mempunyai kedua-dua mod permainan dan setiap ciri. Hadnya {free_players} pemain dan {free_games} permainan sehari. Tiada iklan dalam mana-mana versi."
+    - q: Apakah yang dibuka oleh permainan penuh?
+      a: "Permainan tanpa had dan sehingga empat pemain, selagi anda memiliki aplikasi ini. Ia satu pembelian dalam aplikasi, bukan langganan, dan kemas kini akan datang disertakan. App Store menunjukkan harga dalam mata wang anda."
+    - q: Bagaimana cara bermain Yatzy?
+      a: "Pada setiap giliran, anda membaling lima dadu sehingga tiga kali, dan boleh menyimpan mana-mana dadu antara balingan. Kemudian anda mencatat dadu dalam satu petak kosong pada kad skor, seperti full house, straight atau Yatzy (lima dadu sama). Setelah semua petak diisi, jumlah tertinggi menang."
+    - q: Apakah beza antara Yatzy klasik dan Pelangi?
+      a: "Klasik ialah permainan 13 pusingan yang biasa dengan lima dadu gading. Dalam Pelangi, setiap dadu juga jatuh berwarna merah, hijau atau biru, dan lima petak tambahan mengira skor warna: Merah, Hijau, Biru, Color Full House dan Color Yatzy. Satu permainan berlangsung selama 18 pusingan."
+    - q: Saya sudah membelinya pada iPhone lain. Perlukah saya bayar lagi?
+      a: "Tidak. Buka {app} semasa log masuk dengan Akaun Apple yang sama dan ketik Pulihkan Pembelian. Akses penuh anda akan kembali serta-merta."
+    - q: Bagaimanakah dadu pelangi berfungsi?
+      a: "Dalam mod Pelangi, setiap dadu jatuh berwarna merah, hijau atau biru secara rawak pada setiap balingan, dengan peluang yang sama bagi setiap warna. Warna tiada kaitan dengan nombor, jadi 6 merah sama mungkin dengan 6 biru."
+    - q: Bolehkah saya bermain menentang komputer?
+      a: "Boleh. Setiap tempat duduk boleh diisi oleh manusia atau pemain komputer, jadi anda boleh bermain seorang diri menentang komputer, bersama rakan, atau kedua-duanya. Komputer memilih langkah dengan skor jangkaan terbaik."
+    - q: Bolehkah saya bermain di luar talian?
+      a: "Boleh. {app} boleh dimainkan sepenuhnya di luar talian, dan anda tidak memerlukan akaun."
+    - q: Peranti apakah yang disokong?
+      a: "iPhone dengan iOS 18 atau lebih baharu. Tiada versi Android."
+    - q: Data apakah yang dikumpul?
+      a: "Sangat sedikit, dan tiada yang mengenal pasti anda: laporan ranap tanpa nama supaya kami boleh membaiki pepijat, dan kiraan tanpa nama seperti bilangan permainan yang dimainkan supaya kami boleh menambah baik permainan. Tiada iklan dan tiada penjejakan."
+      link: privacy
+      link_text: Baca dasar privasi
+
+cta:
+  title: Silakan duduk
+  body: "Meja anda sudah sedia. Muat turun {app} secara percuma di iPhone dan lihat berapa lama masa yang anda perlukan untuk membaling Color Yatzy pertama anda."
+
+footer:
+  privacy: Privasi
+  support: Sokongan
+  more_by: "Lagi daripada {developer}"
+  language: Bahasa
+  copyright: "Hak cipta © {year} {developer}"
+  trademark: "Apple, logo Apple dan iPhone ialah tanda dagangan Apple Inc., yang didaftarkan di A.S. dan negara lain. App Store ialah tanda perkhidmatan Apple Inc."
+
+privacy:
+  title: Dasar privasi
+  meta_description: "Cara {app} mengendalikan data anda: tiada akaun, tiada iklan, tiada penjejakan, hanya laporan ranap tanpa nama dan kiraan penggunaan tanpa nama."
+  updated: "Kali terakhir dikemas kini: {date}"
+  body: |
+    <p><strong>Ringkasnya:</strong> {app} tidak mempunyai akaun, iklan atau penjejakan. Permainan anda kekal pada peranti anda. Aplikasi ini menghantar laporan ranap tanpa nama supaya kami boleh membaiki masalah, dan kiraan penggunaan tanpa nama supaya kami boleh menambah baik permainan. Kedua-duanya tidak boleh mengenal pasti anda.</p>
+
+    <h2>Siapa kami</h2>
+    <p>{app} dibangunkan oleh {developer}, pembangun bebas di United Kingdom, yang merupakan pengawal data bagi sedikit data yang diterangkan di sini.</p>
+
+    <h2>Apa yang kekal pada peranti anda</h2>
+    <p>Permainan anda yang sedang berlangsung, nama pemain, skor, kiraan kemenangan dan tetapan disimpan pada iPhone anda sahaja. Kami tidak pernah melihatnya.</p>
+
+    <h2>Laporan ranap dan ralat</h2>
+    <p>Jika {app} ranap atau mengalami ralat, ia menghantar laporan kepada perkhidmatan pemantauan ralat kami, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Laporan hanya mengandungi butiran teknikal: apa yang tidak kena dalam kod, versi aplikasi, model iPhone, versi iOS dan bahasa anda. Laporan tidak termasuk nama anda, nama pemain, Akaun Apple anda, lokasi anda atau pengecam pengiklanan. Kami menggunakan laporan ini hanya untuk mencari dan membaiki pepijat, dan laporan disimpan tidak lebih daripada 90 hari.</p>
+
+    <h2>Statistik penggunaan</h2>
+    <p>Untuk mengetahui bahagian permainan yang digemari pemain, {app} mengira peristiwa tanpa nama, seperti permainan yang dimulakan atau ditamatkan, mod permainan dan bilangan pemain. Kami menggunakan <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Jerman), perkhidmatan analitik yang mengutamakan privasi dan direka supaya tidak dapat mengenal pasti sesiapa. Sebagai ganti ID peranti atau ID pengguna, ia menerima nilai rawak yang diberi salt dan dicincang (hash) pada iPhone anda, jadi ia tidak dapat dikesan kembali kepada anda, dan ia tidak menyimpan alamat IP. Kiraan ini tidak digunakan untuk pengiklanan, tidak digabungkan dengan data lain dan tidak dikongsi dengan sesiapa pun.</p>
+
+    <h2>Pembelian</h2>
+    <p>Pembukaan permainan penuh dikendalikan sepenuhnya oleh Apple melalui App Store. Kami tidak pernah melihat butiran pembayaran anda. Apple hanya memberitahu aplikasi sama ada pembukaan itu telah dibeli atau belum.</p>
+
+    <h2>Apa yang kami tidak pernah lakukan</h2>
+    <p>Kami tidak memaparkan iklan, tidak menjual data, tidak menggunakan pengecam pengiklanan, tidak menjejaki anda merentas aplikasi atau laman web lain, dan tidak meminta akses kepada kenalan, foto, lokasi, kamera atau mikrofon anda.</p>
+
+    <h2>Kanak-kanak</h2>
+    <p>{app} sesuai untuk semua peringkat umur dan tidak mengumpul maklumat peribadi daripada sesiapa, termasuk kanak-kanak.</p>
+
+    <h2>Laman web ini</h2>
+    <p>Laman ini tidak menetapkan kuki dan tidak menggunakan penjejak. Ia dihoskan di GitHub Pages, yang menyimpan log pelayan standard, seperti alamat IP, untuk tujuan keselamatan. Lihat <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">pernyataan privasi GitHub</a>.</p>
+
+    <h2>Hak anda</h2>
+    <p>Oleh sebab kami tidak menyimpan apa-apa yang mengenal pasti anda, biasanya tiada apa-apa untuk kami tunjukkan, betulkan atau padamkan. Jika anda mempunyai sebarang soalan tentang data anda, hubungi kami menggunakan butiran di <a href="{support_url}">halaman sokongan</a> kami. Jika anda berada di UK atau EU, anda juga boleh membuat aduan kepada pihak berkuasa perlindungan data anda.</p>
+
+    <h2>Perubahan</h2>
+    <p>Jika dasar ini berubah, kami akan mengemas kininya di sini dan menukar tarikh di bahagian atas.</p>
+
+support:
+  title: Sokongan
+  meta_description: "Bantuan untuk {app}: cara bermain Yatzy dan mod Pelangi, memulihkan pembelian anda, dan cara menghubungi kami."
+  intro: "Ada yang tidak berfungsi, atau ada soalan tentang peraturan? Kebanyakan jawapan ada di bawah. Jika jawapan anda tiada, hubungi kami dan kami akan membalas secepat mungkin."
+  contact_title: Hubungi kami
+  contact_body: "E-mel kami dan beritahu iPhone serta versi iOS yang anda gunakan. Tangkapan skrin juga sangat membantu."
+  contact_cta: E-mel sokongan
+  contact_pending: "Alamat e-mel sokongan akan ditambah di sini sebelum pelancaran."
+  restore_title: Memulihkan pembelian anda
+  restore_body: "Pada iPhone baharu atau yang telah ditetapkan semula, buka {app}, buka menu dan ketik Pulihkan Pembelian. Pastikan anda telah log masuk dengan Akaun Apple yang digunakan untuk membelinya."
+  rules_title: Peraturan
+  rules_body: "Pada setiap giliran, baling sehingga tiga kali. Antara balingan, simpan mana-mana dadu yang anda mahu dan baling selebihnya. Kemudian catat dadu anda dalam satu petak kosong, walaupun skornya sifar. Apabila semua petak penuh, jumlah tertinggi menang. Dapatkan 63 atau lebih di baris atas untuk bonus 35 mata, dan setiap Yatzy tambahan selepas Yatzy pertama anda yang bernilai 50 memberi 100 mata lagi."
+  rules_rainbow: "Mod Pelangi menambah Merah, Hijau, Biru, Color Full House dan Color Yatzy. Dalam aplikasi, tekan lama mana-mana petak untuk melihat peraturannya."
+  back: "Kembali ke {app}"
+
+notfound:
+  title: Tiada apa-apa di sini
+  body: "Halaman ini sudah tergolek jatuh dari meja."
+  back: "Kembali ke {app}"
