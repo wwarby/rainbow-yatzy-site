@@ -189,7 +189,7 @@ faq:
     - q: Which devices does it run on?
       a: "iPhone with iOS 18 or later."
     - q: What data do you collect?
-      a: "Very little, and nothing that identifies you. If the app crashes it can send an anonymous crash report so we can fix it. There are no ads and no tracking."
+      a: "Very little, and nothing that identifies you: anonymous crash reports so we can fix bugs, and anonymous counts of things like games played so we can improve the game. There are no ads and no tracking."
       link: privacy
       link_text: Read the privacy policy
 
@@ -206,10 +206,10 @@ footer:
 
 privacy:
   title: Privacy policy
-  meta_description: "How {app} handles your data: no account, no ads, no tracking, and anonymous crash reports only."
+  meta_description: "How {app} handles your data: no account, no ads, no tracking, anonymous crash reports and anonymous usage counts."
   updated: "Last updated: {date}"
   body: |
-    <p><strong>The short version:</strong> {app} has no accounts, no ads and no tracking. Your games stay on your device. If the app crashes, it may send an anonymous crash report so we can fix the problem.</p>
+    <p><strong>The short version:</strong> {app} has no accounts, no ads and no tracking. Your games stay on your device. The app sends anonymous crash reports so we can fix problems, and anonymous usage counts so we can make the game better. Neither can identify you.</p>
 
     <h2>Who we are</h2>
     <p>{app} is made by {developer}, an independent developer in the United Kingdom, who is the data controller for the little data described here.</p>
@@ -221,7 +221,7 @@ privacy:
     <p>If {app} crashes or hits an error, it sends a report to our error-monitoring service, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). A report contains technical details only: what went wrong in the code, the app version, your iPhone model, iOS version and language. It doesn't include your name, player names, your Apple Account, your location or an advertising identifier. We use these reports only to find and fix bugs, and they are kept for no more than 90 days.</p>
 
     <h2>Usage statistics</h2>
-    <p>We may count anonymous events, such as a game being started or finished, to learn which parts of the game people enjoy. These counts aren't linked to you or to your device, aren't used for advertising and aren't shared with anyone else.</p>
+    <p>To learn which parts of the game people enjoy, {app} counts anonymous events, such as a game being started or finished, the game mode and the number of players. We use <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Germany), a privacy-first analytics service built so that it can't identify anyone. Instead of a device or user ID it receives a random value that is salted and hashed on your iPhone, so it can't be traced back to you, and it doesn't store IP addresses. The counts aren't used for advertising, aren't combined with other data and aren't shared with anyone else.</p>
 
     <h2>Purchases</h2>
     <p>The full-game unlock is handled entirely by Apple through the App Store. We never see your payment details. Apple tells the app only whether the unlock has been bought.</p>
