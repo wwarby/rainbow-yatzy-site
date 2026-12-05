@@ -181,12 +181,10 @@
       var startX = g.felt.x + g.felt.w * (0.3 + Math.random() * 0.4) - g.size / 2, startY = g.felt.y + g.felt.h + g.size;
       var midX = (startX + endX) / 2 + (Math.random() - 0.5) * g.size * 2, midY = Math.min(startY, endY) - g.size * (0.6 + Math.random());
       var spin = (Math.random() < 0.5 ? -1 : 1) * (360 + rand(360));
-      var finalV = d.v, finalC = d.c;
+      // The die keeps the face and colour it lands on for the whole throw, and tumbles onto it.
+      drawFace(d);
       place(d, g, false);
       if (duration && d.el.animate) {
-        var flicker = setInterval(function () {
-          d.v = 1 + rand(6); d.c = COLOURS[rand(3)]; drawFace(d);
-        }, 75);
         var anim = d.el.animate([
           { transform: 'translate(' + startX + 'px,' + startY + 'px) rotate(' + (d.rot - spin) + 'deg) scale(1.1)' },
           { transform: 'translate(' + midX + 'px,' + midY + 'px) rotate(' + (d.rot - spin * 0.35) + 'deg) scale(1.18)', offset: 0.45 },
@@ -194,12 +192,9 @@
           { transform: 'translate(' + endX + 'px,' + endY + 'px) rotate(' + d.rot + 'deg) scale(1)' }
         ], { duration: duration + i * 70, easing: 'cubic-bezier(.25,.7,.3,1)' });
         anim.onfinish = function () {
-          clearInterval(flicker);
-          d.v = finalV; d.c = finalC; drawFace(d);
           if (++done === loose.length) settle();
         };
       } else {
-        drawFace(d);
         if (++done === loose.length) settle();
       }
     });
