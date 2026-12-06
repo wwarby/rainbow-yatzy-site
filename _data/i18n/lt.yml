@@ -83,7 +83,7 @@ demo:
     green:     { short: "Žalia",    name: "Žalia",        rule: "Sudėkite žalius kauliukus." }
     blue:      { short: "Mėlyna",   name: "Mėlyna",       rule: "Sudėkite mėlynus kauliukus." }
     colour_full: { short: "Sp.troba", name: "Spalvota pilna troba", rule: "Trys vienos spalvos kauliukai ir du kitos. 15 taškų." }
-    flush:     { short: "Sp.jacas", name: "Spalvotas jacas",     rule: "Visi penki kauliukai tos pačios spalvos. 35 taškai." }
+    flush:     { short: "Jacas", name: "Spalvotas jacas",     rule: "Visi penki kauliukai tos pačios spalvos. 35 taškai." }
 
 modes:
   eyebrow: Du žaidimo būdai

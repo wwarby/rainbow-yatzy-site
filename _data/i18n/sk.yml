@@ -83,7 +83,7 @@ demo:
     green:     { short: "Zelená",   name: "Zelená",             rule: "Sčítajte zelené kocky." }
     blue:      { short: "Modrá",    name: "Modrá",              rule: "Sčítajte modré kocky." }
     colour_full: { short: "F.Full", name: "Farebný Full House", rule: "Tri kocky jednej farby a dve inej. 15 bodov." }
-    flush:     { short: "F.Yatzy", name: "Farebný Yatzy",      rule: "Všetkých päť kociek rovnakej farby. 35 bodov." }
+    flush:     { short: "Yatzy", name: "Farebný Yatzy",      rule: "Všetkých päť kociek rovnakej farby. 35 bodov." }
 
 modes:
   eyebrow: Dva spôsoby hry

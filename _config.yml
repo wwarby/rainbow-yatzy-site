@@ -12,7 +12,7 @@ app:
   developer: William Warby
   developer_url: https://wwarby.com
   bundle_id: com.wwarby.rainbow-yatzy
-  support_email:               # e.g. support@wwarby.com. The support page hides the email link while empty.
+  support_email: wgwarby+rainbowyatzy@gmail.com   # Gmail alias, filtered into its own label
   launched: 2026
 
 # App Store details. The download buttons link to store.url: update it (and

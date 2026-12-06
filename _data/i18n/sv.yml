@@ -83,7 +83,7 @@ demo:
     green:     { short: "Grön",     name: "Grön",              rule: "Summera de gröna tärningarna." }
     blue:      { short: "Blå",      name: "Blå",               rule: "Summera de blå tärningarna." }
     colour_full: { short: "Färgkåk", name: "Färgkåk",          rule: "Tre tärningar av en färg och två av en annan. 15 poäng." }
-    flush:     { short: "Färg-Y!",  name: "Färgyatzy",         rule: "Alla fem tärningar har samma färg. 35 poäng." }
+    flush:     { short: "Yatzy",  name: "Färgyatzy",         rule: "Alla fem tärningar har samma färg. 35 poäng." }
 
 modes:
   eyebrow: "Två sätt att spela"

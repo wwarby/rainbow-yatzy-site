@@ -11,6 +11,7 @@ path_suffix: support/
 {%- if site.app.support_email %}
 <p>{{ t.support.contact_body }}</p>
 <p><a class="btn btn--bone" href="mailto:{{ site.app.support_email }}?subject={app}">{{ t.support.contact_cta }}</a></p>
+<p><a href="mailto:{{ site.app.support_email }}">{{ site.app.support_email }}</a></p>
 {%- else %}
 <p>{{ t.support.contact_pending }}</p>
 {%- endif %}

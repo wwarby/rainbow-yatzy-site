@@ -83,7 +83,7 @@ demo:
     green:     { short: "Verde",    name: "Verde",            rule: "Adună zarurile verzi." }
     blue:      { short: "Albastru", name: "Albastru",         rule: "Adună zarurile albastre." }
     colour_full: { short: "Full C.", name: "Full house colorat", rule: "Trei zaruri de o culoare și două de alta. 15 puncte." }
-    flush:     { short: "Yat C.",   name: "Yatzy colorat",    rule: "Toate cele cinci zaruri de aceeași culoare. 35 de puncte." }
+    flush:     { short: "Yatzy",   name: "Yatzy colorat",    rule: "Toate cele cinci zaruri de aceeași culoare. 35 de puncte." }
 
 modes:
   eyebrow: "Două moduri de joc"

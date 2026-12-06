@@ -83,7 +83,7 @@ demo:
     green:     { short: "Zaļš",     name: "Zaļš",         rule: "Saskaitiet zaļos kauliņus." }
     blue:      { short: "Zils",     name: "Zils",         rule: "Saskaitiet zilos kauliņus." }
     colour_full: { short: "K. māja", name: "Krāsu pilna māja", rule: "Trīs kauliņi vienā krāsā un divi citā. 15 punkti." }
-    flush:     { short: "K.Yatzy",  name: "Krāsu Yatzy",     rule: "Visi pieci kauliņi vienā krāsā. 35 punkti." }
+    flush:     { short: "Yatzy",  name: "Krāsu Yatzy",     rule: "Visi pieci kauliņi vienā krāsā. 35 punkti." }
 
 modes:
   eyebrow: Divi spēles veidi

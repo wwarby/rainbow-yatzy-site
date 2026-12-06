@@ -3,8 +3,12 @@ layout: page
 lang: am
 key: privacy
 path_suffix: privacy/
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 {%- include i18n.html -%}
 <p class="doc__updated smallcaps">{%- assign updated = page.updated | date: '%-d %B %Y' -%}{{ t.privacy.updated | replace: ph_date, updated }}</p>
 {{ t.privacy.body }}
+{%- if site.app.support_email %}
+<h2>{{ t.support.contact_title }}</h2>
+<p><a href="mailto:{{ site.app.support_email }}">{{ site.app.support_email }}</a></p>
+{%- endif %}

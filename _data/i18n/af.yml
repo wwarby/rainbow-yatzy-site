@@ -83,7 +83,7 @@ demo:
     green:     { short: "Groen",   name: "Groen",               rule: "Tel die groen stene bymekaar." }
     blue:      { short: "Blou",    name: "Blou",                rule: "Tel die blou stene bymekaar." }
     colour_full: { short: "Kl. vol", name: "Kleur Volhuis",     rule: "Drie stene van een kleur en twee van ’n ander. Gee 15." }
-    flush:     { short: "K-Yatzy", name: "Kleur Yatzy",         rule: "Al vyf stene dieselfde kleur. Gee 35." }
+    flush:     { short: "Yatzy", name: "Kleur Yatzy",         rule: "Al vyf stene dieselfde kleur. Gee 35." }
 
 modes:
   eyebrow: "Twee maniere om te speel"

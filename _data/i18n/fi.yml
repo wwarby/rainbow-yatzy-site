@@ -83,7 +83,7 @@ demo:
     green:     { short: "Vihreä",   name: "Vihreä",       rule: "Laske yhteen vihreät nopat." }
     blue:      { short: "Sininen",  name: "Sininen",      rule: "Laske yhteen siniset nopat." }
     colour_full: { short: "V-täysk", name: "Väritäyskäsi", rule: "Kolme noppaa yhtä väriä ja kaksi toista. 15 pistettä." }
-    flush:     { short: "V-yatzy",  name: "Väriyatzy",    rule: "Kaikki viisi noppaa samaa väriä. 35 pistettä." }
+    flush:     { short: "Yatzy",  name: "Väriyatzy",    rule: "Kaikki viisi noppaa samaa väriä. 35 pistettä." }
 
 modes:
   eyebrow: Kaksi tapaa pelata

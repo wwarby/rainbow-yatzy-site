@@ -83,7 +83,7 @@ demo:
     green:     { short: "Zöld",     name: "Zöld",         rule: "Add össze a zöld kockákat." }
     blue:      { short: "Kék",      name: "Kék",          rule: "Add össze a kék kockákat." }
     colour_full: { short: "Sz.Full", name: "Szín Full House", rule: "Három kocka egy színből és kettő egy másikból. 15 pont." }
-    flush:     { short: "Sz.Yatzy", name: "Szín Yatzy",      rule: "Mind az öt kocka azonos színű. 35 pont." }
+    flush:     { short: "Yatzy", name: "Szín Yatzy",      rule: "Mind az öt kocka azonos színű. 35 pont." }
 
 modes:
   eyebrow: Kétféle játék

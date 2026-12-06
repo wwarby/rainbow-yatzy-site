@@ -83,7 +83,7 @@ demo:
     green:     { short: "Lục", name: "Lục", rule: "Cộng các xúc xắc xanh lá." }
     blue:      { short: "Lam", name: "Lam", rule: "Cộng các xúc xắc xanh dương." }
     colour_full: { short: "Cù lũ", name: "Cù lũ màu", rule: "Ba xúc xắc cùng một màu và hai viên cùng màu khác. Được 15 điểm." }
-    flush:     { short: "Y. màu", name: "Yatzy màu", rule: "Cả năm xúc xắc cùng màu. Được 35 điểm." }
+    flush:     { short: "Yatzy", name: "Yatzy màu", rule: "Cả năm xúc xắc cùng màu. Được 35 điểm." }
 
 modes:
   eyebrow: Hai cách chơi

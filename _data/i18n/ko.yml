@@ -83,7 +83,7 @@ demo:
     green:     { short: "초록색", name: "초록색", rule: "초록 주사위를 더합니다." }
     blue:      { short: "파란색", name: "파란색", rule: "파란 주사위를 더합니다." }
     colour_full: { short: "컬러 풀", name: "컬러 풀하우스", rule: "한 색 세 개와 다른 색 두 개. 15점." }
-    flush:     { short: "컬러 야찌", name: "컬러 야찌", rule: "주사위 다섯 개가 모두 같은 색. 35점." }
+    flush:     { short: "야찌", name: "컬러 야찌", rule: "주사위 다섯 개가 모두 같은 색. 35점." }
 
 modes:
   eyebrow: "두 가지 플레이 방식"

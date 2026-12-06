@@ -83,7 +83,7 @@ demo:
     green:     { short: "Zelena",   name: "Zelena",            rule: "Seštejte zelene kocke." }
     blue:      { short: "Modra",    name: "Modra",             rule: "Seštejte modre kocke." }
     colour_full: { short: "B.Full", name: "Barvni Full House", rule: "Tri kocke ene barve in dve druge. 15 točk." }
-    flush:     { short: "B.Yatzy", name: "Barvni Yatzy",      rule: "Vseh pet kock iste barve. 35 točk." }
+    flush:     { short: "Yatzy", name: "Barvni Yatzy",      rule: "Vseh pet kock iste barve. 35 točk." }
 
 modes:
   eyebrow: Dva načina igre

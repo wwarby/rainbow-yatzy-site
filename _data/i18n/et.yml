@@ -83,7 +83,7 @@ demo:
     green:     { short: "Roheline", name: "Roheline",   rule: "Liida kokku rohelised täringud." }
     blue:      { short: "Sinine",   name: "Sinine",     rule: "Liida kokku sinised täringud." }
     colour_full: { short: "V-täism", name: "Värviline täismaja", rule: "Kolm täringut ühte värvi ja kaks teist. Annab 15 punkti." }
-    flush:     { short: "V-Yatzy",  name: "Värviline Yatzy",    rule: "Kõik viis täringut sama värvi. Annab 35 punkti." }
+    flush:     { short: "Yatzy",  name: "Värviline Yatzy",    rule: "Kõik viis täringut sama värvi. Annab 35 punkti." }
 
 modes:
   eyebrow: Kaks mänguviisi

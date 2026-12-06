@@ -83,7 +83,7 @@ demo:
     green:     { short: "綠色", name: "綠色", rule: "將綠色骰子相加。" }
     blue:      { short: "藍色", name: "藍色", rule: "將藍色骰子相加。" }
     colour_full: { short: "彩色葫蘆", name: "彩色葫蘆", rule: "一種顏色三粒，另一種顏色兩粒。得 15 分。" }
-    flush:     { short: "同色快艇", name: "彩色快艇骰子", rule: "五粒骰子顏色全部相同。得 35 分。" }
+    flush:     { short: "快艇骰子", name: "彩色快艇骰子", rule: "五粒骰子顏色全部相同。得 35 分。" }
 
 modes:
   eyebrow: "兩種玩法"

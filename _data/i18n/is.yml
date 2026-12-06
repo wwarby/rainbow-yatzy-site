@@ -83,7 +83,7 @@ demo:
     green:     { short: "Grænn",   name: "Grænn",          rule: "Leggðu saman grænu teningana." }
     blue:      { short: "Blár",    name: "Blár",           rule: "Leggðu saman bláu teningana." }
     colour_full: { short: "Litahús", name: "Litafullt hús", rule: "Þrír teningar í einum lit og tveir í öðrum. Gefur 15." }
-    flush:     { short: "L-Yatzy", name: "Litayatzy",      rule: "Allir fimm teningarnir í sama lit. Gefur 35." }
+    flush:     { short: "Yatzy", name: "Litayatzy",      rule: "Allir fimm teningarnir í sama lit. Gefur 35." }
 
 modes:
   eyebrow: "Tvær leiðir til að spila"

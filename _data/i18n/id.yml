@@ -83,7 +83,7 @@ demo:
     green:     { short: "Hijau", name: "Hijau", rule: "Jumlahkan dadu hijau." }
     blue:      { short: "Biru", name: "Biru", rule: "Jumlahkan dadu biru." }
     colour_full: { short: "Full W.", name: "Color Full House", rule: "Tiga dadu satu warna dan dua dadu warna lain. Skor 15." }
-    flush:     { short: "Yat W.", name: "Color Yatzy", rule: "Kelima dadu berwarna sama. Skor 35." }
+    flush:     { short: "Yatzy", name: "Color Yatzy", rule: "Kelima dadu berwarna sama. Skor 35." }
 
 modes:
   eyebrow: Dua cara bermain

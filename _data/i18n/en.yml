@@ -90,7 +90,7 @@ demo:
     green:     { short: "Green",   name: Green,             rule: "Add up the green dice." }
     blue:      { short: "Blue",    name: Blue,              rule: "Add up the blue dice." }
     colour_full: { short: "Full",  name: Colour full house, rule: "Three dice of one colour and two of another. 15 points." }
-    flush:     { short: "Flush",   name: Colour Yatzy,      rule: "All five dice the same colour. 35 points." }
+    flush:     { short: "Yatzy",   name: Colour Yatzy,      rule: "All five dice the same colour. 35 points." }
 
 modes:
   eyebrow: Two ways to play

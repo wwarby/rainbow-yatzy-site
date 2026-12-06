@@ -83,7 +83,7 @@ demo:
     green:     { short: "Groen",    name: "Groen",             rule: "Tel de groene stenen op." }
     blue:      { short: "Blauw",    name: "Blauw",             rule: "Tel de blauwe stenen op." }
     colour_full: { short: "Kleur FH", name: "Kleur Full House", rule: "Drie stenen van de ene kleur en twee van een andere. 15 punten." }
-    flush:     { short: "Kleur Y!", name: "Kleur Yatzy",       rule: "Alle vijf stenen dezelfde kleur. 35 punten." }
+    flush:     { short: "Yatzy", name: "Kleur Yatzy",       rule: "Alle vijf stenen dezelfde kleur. 35 punten." }
 
 modes:
   eyebrow: "Twee manieren om te spelen"

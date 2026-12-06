@@ -83,7 +83,7 @@ demo:
     green:     { short: "緑", name: "緑", rule: "緑のダイスを足します。" }
     blue:      { short: "青", name: "青", rule: "青のダイスを足します。" }
     colour_full: { short: "カラーフル", name: "カラーフルハウス", rule: "同じ色3つと別の同じ色2つ。15点。" }
-    flush:     { short: "カラーY!", name: "カラーヤッツィー", rule: "5つすべて同じ色。35点。" }
+    flush:     { short: "ヤッツィー", name: "カラーヤッツィー", rule: "5つすべて同じ色。35点。" }
 
 modes:
   eyebrow: "2つの遊び方"

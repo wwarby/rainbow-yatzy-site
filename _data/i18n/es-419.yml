@@ -83,7 +83,7 @@ demo:
     green:     { short: "Verde",   name: "Verde",               rule: "Suma los dados verdes." }
     blue:      { short: "Azul",    name: "Azul",                rule: "Suma los dados azules." }
     colour_full: { short: "Full C.", name: "Full House de Color", rule: "Tres dados de un color y dos de otro. 15 puntos." }
-    flush:     { short: "Yat Col", name: "Yatzy de Color",      rule: "Los cinco dados del mismo color. 35 puntos." }
+    flush:     { short: "Yatzy", name: "Yatzy de Color",      rule: "Los cinco dados del mismo color. 35 puntos." }
 
 modes:
   eyebrow: Dos formas de jugar

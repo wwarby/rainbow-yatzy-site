@@ -83,7 +83,7 @@ demo:
     green:     { short: "Ziel.",   name: "Zielony",          rule: "Zsumuj zielone kości." }
     blue:      { short: "Nieb.",   name: "Niebieski",        rule: "Zsumuj niebieskie kości." }
     colour_full: { short: "K. Full", name: "Kolorowy Full",  rule: "Trzy kości jednego koloru i dwie innego. 15 punktów." }
-    flush:     { short: "K. Gen.", name: "Kolorowy Generał", rule: "Wszystkie pięć kości w tym samym kolorze. 35 punktów." }
+    flush:     { short: "Generał", name: "Kolorowy Generał", rule: "Wszystkie pięć kości w tym samym kolorze. 35 punktów." }
 
 modes:
   eyebrow: Dwa sposoby gry

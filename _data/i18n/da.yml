@@ -83,7 +83,7 @@ demo:
     green:     { short: "Grøn",     name: "Grøn",              rule: "Læg de grønne terninger sammen." }
     blue:      { short: "Blå",      name: "Blå",               rule: "Læg de blå terninger sammen." }
     colour_full: { short: "Farve FH", name: "Farve fuldt hus", rule: "Tre terninger i én farve og to i en anden. 15 point." }
-    flush:     { short: "Farve Y!", name: "Farve Yatzy",       rule: "Alle fem terninger har samme farve. 35 point." }
+    flush:     { short: "Yatzy", name: "Farve Yatzy",       rule: "Alle fem terninger har samme farve. 35 point." }
 
 modes:
   eyebrow: "To måder at spille på"

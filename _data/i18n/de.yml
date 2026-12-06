@@ -83,7 +83,7 @@ demo:
     green:     { short: "Grün",    name: "Grün",                rule: "Zähle die grünen Würfel zusammen." }
     blue:      { short: "Blau",    name: "Blau",                rule: "Zähle die blauen Würfel zusammen." }
     colour_full: { short: "Farb-FH", name: "Farbiges Full House", rule: "Drei Würfel einer Farbe und zwei einer anderen. 15 Punkte." }
-    flush:     { short: "Farb-Y!", name: "Farb-Yatzy",          rule: "Alle fünf Würfel haben dieselbe Farbe. 35 Punkte." }
+    flush:     { short: "Yatzy", name: "Farb-Yatzy",          rule: "Alle fünf Würfel haben dieselbe Farbe. 35 Punkte." }
 
 modes:
   eyebrow: "Zwei Arten zu spielen"

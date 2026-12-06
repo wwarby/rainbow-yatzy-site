@@ -83,7 +83,7 @@ demo:
     green:     { short: "Verde",    name: "Verde",            rule: "Somma i dadi verdi." }
     blue:      { short: "Blu",      name: "Blu",              rule: "Somma i dadi blu." }
     colour_full: { short: "Full C.", name: "Full colore",     rule: "Tre dadi di un colore e due di un altro. 15 punti." }
-    flush:     { short: "Yat C.",   name: "Yatzy colore",     rule: "Tutti e cinque i dadi dello stesso colore. 35 punti." }
+    flush:     { short: "Yatzy",   name: "Yatzy colore",     rule: "Tutti e cinque i dadi dello stesso colore. 35 punti." }
 
 modes:
   eyebrow: "Due modi di giocare"

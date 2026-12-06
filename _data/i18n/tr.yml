@@ -83,7 +83,7 @@ demo:
     green:     { short: "Yeşil",   name: "Yeşil",             rule: "Yeşil zarları topla." }
     blue:      { short: "Mavi",    name: "Mavi",              rule: "Mavi zarları topla." }
     colour_full: { short: "R. Full", name: "Renkli Full House", rule: "Bir renkten üç zar, başka renkten iki zar. 15 puan." }
-    flush:     { short: "R.Yatzy", name: "Renkli Yatzy",      rule: "Beş zarın hepsi aynı renk. 35 puan." }
+    flush:     { short: "Yatzy", name: "Renkli Yatzy",      rule: "Beş zarın hepsi aynı renk. 35 puan." }
 
 modes:
   eyebrow: "İki farklı oyun"

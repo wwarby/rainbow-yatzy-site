@@ -83,7 +83,7 @@ demo:
     green:     { short: "Vert",     name: "Vert",             rule: "Additionnez les dés verts." }
     blue:      { short: "Bleu",     name: "Bleu",             rule: "Additionnez les dés bleus." }
     colour_full: { short: "Full C.", name: "Full de couleur", rule: "Trois dés d’une couleur et deux d’une autre. 15 points." }
-    flush:     { short: "Yat C.",   name: "Yatzy de couleur", rule: "Les cinq dés sont de la même couleur. 35 points." }
+    flush:     { short: "Yatzy",   name: "Yatzy de couleur", rule: "Les cinq dés sont de la même couleur. 35 points." }
 
 modes:
   eyebrow: "Deux façons de jouer"

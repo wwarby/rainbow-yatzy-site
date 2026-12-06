@@ -83,7 +83,7 @@ demo:
     green:     { short: "Verd",     name: "Verd",             rule: "Suma els daus verds." }
     blue:      { short: "Blau",     name: "Blau",             rule: "Suma els daus blaus." }
     colour_full: { short: "Full C.", name: "Full house de colors", rule: "Tres daus d’un color i dos d’un altre. 15 punts." }
-    flush:     { short: "Yat. C.",  name: "Yatzy de colors",  rule: "Els cinc daus del mateix color. 35 punts." }
+    flush:     { short: "Yatzy",  name: "Yatzy de colors",  rule: "Els cinc daus del mateix color. 35 punts." }
 
 modes:
   eyebrow: "Dues maneres de jugar"
