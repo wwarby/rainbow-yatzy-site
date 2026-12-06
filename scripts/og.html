@@ -1,25 +1,26 @@
 <!doctype html>
-<!-- Source for assets/img/og.png (1200×630). Render with scripts/render-images.js after changing the name or tagline. -->
+<!-- Source for assets/img/og.png (1200×630). Render it at 1200×630 with a headless browser, from a build of the site, with the 512px app icon at /og-icon.png after changing the name or tagline. -->
 <html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="/assets/css/site.css">
 <style>
   html, body { width: 1200px; height: 630px; overflow: hidden; }
   body::before { background: radial-gradient(70% 90% at 78% 40%, rgb(227 189 110 / .16), transparent 70%), radial-gradient(60% 80% at 10% 10%, #3A1A16, transparent 70%), radial-gradient(120% 90% at 50% 120%, #24160F 0%, #120B08 70%); }
   .og { position: relative; display: grid; grid-template-columns: 640px 1fr; align-items: center; height: 630px; padding: 0 0 0 80px; }
-  .og .wordmark--hero { font-size: 92px; margin: 26px 0 22px; }
+  .og .wordmark--hero { font-size: 88px; margin: 30px 0 20px; }
   .og p { font-family: var(--font-display); font-size: 30px; color: var(--ivory); }
   .og small { display: block; margin-top: 26px; font: 500 20px/1.4 var(--font-body); color: var(--text-2); }
   .og__felt { position: absolute; right: -60px; top: 70px; width: 560px; height: 490px; padding: 18px; border-radius: 36px; transform: rotate(-6deg);
     background: repeating-linear-gradient(97deg, rgb(255 255 255 / .025) 0 2px, transparent 2px 7px), linear-gradient(180deg, #6A3420, #3D1B0F 40%, #2A1109);
     box-shadow: inset 0 1px 0 rgb(255 200 160 / .28), 0 0 0 1px #0B0503, 0 40px 80px -20px rgb(0 0 0 / .9); }
+  .og__icon { display: block; width: 116px; height: 116px; border-radius: 26px; filter: drop-shadow(0 10px 22px rgb(0 0 0 / .6)); }
   .og__felt > div { position: relative; height: 100%; border-radius: 22px; background: radial-gradient(90% 85% at 50% 42%, #2F5552 0%, #1D3A39 48%, #0C1B1B 100%); box-shadow: inset 0 6px 18px rgb(0 0 0 / .7); }
   .og__felt .die { position: absolute; --s: 104px; }
 </style></head>
 <body><div class="og">
   <div>
-    <span class="rainbow-rule"></span>
+    <img class="og__icon" src="/og-icon.png" alt="">
     <div class="wordmark wordmark--hero">Rainbow Yatzy</div>
     <p>Five dice. Three colours. One perfect roll.</p>
-    <small>Free on iPhone · No ads · $4.99 once for everything</small>
+    <small>Free on iPhone · No ads · No subscriptions</small>
   </div>
   <div class="og__felt"><div>
     <span class="die die--red" style="left:70px;top:60px;rotate:-14deg"><i class="pip pip--tl"></i><i class="pip pip--tr"></i><i class="pip pip--c"></i><i class="pip pip--bl"></i><i class="pip pip--br"></i></span>

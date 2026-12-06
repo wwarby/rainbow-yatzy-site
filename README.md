@@ -20,7 +20,7 @@ bundle install && bundle exec jekyll serve      # optional local preview at http
 | The list of languages and which are switched on | `_data/languages.yml` |
 | Page structure | `_layouts/home.html` (landing page), `_layouts/page.html` (privacy, support), `_layouts/base.html` (head, nav, footer) |
 | Styles and the playable demo | `assets/css/site.css`, `assets/js/site.js` |
-| Social card and icons | `assets/img/og.png`, `favicon.svg`, `favicon.png`, `apple-touch-icon.png` (sources in `scripts/`) |
+| Social card and icons | `assets/img/og.png`, `favicon.png`, `favicon-32.png`, `assets/img/icon-128.png`, `apple-touch-icon.png` (icons are cut from the app icon; the social card source is `scripts/og.html`) |
 
 ## Common changes
 
