@@ -120,7 +120,7 @@ features:
       body: "Stuknij Rzuć, aby rzucić. Stuknij kość, aby odłożyć ją na stojak, i stuknij ją ponownie, aby ją przywrócić do gry. Potem rzuć pozostałymi, maksymalnie trzy rzuty na turę."
     - icon: sound
       title: Dźwięk, który czujesz
-      body: "Każdy stukot i głuche uderzenie o sukno odpowiada temu, w co i jak mocno trafiła kość, a na iPhonie i iPadzie towarzyszą im dopasowane wibracje. Żadnych nagranych pętli."
+      body: "Każdy stukot i głuche uderzenie o sukno odpowiada temu, w co i jak mocno trafiła kość, a na iPhonie towarzyszą im dopasowane wibracje. Żadnych nagranych pętli."
     - icon: scorebook
       title: Notes, który myśli naprzód
       body: "Każde wolne pole pokazuje złotem, ile punktów dałyby twoje kości w tej chwili. Wybierz pole, a potem stuknij ponownie, aby potwierdzić. Przytrzymaj dowolne pole, aby zobaczyć jego zasadę."

@@ -120,7 +120,7 @@ features:
       body: "Touchez Lancer pour lancer les dés. Touchez un dé pour le mettre de côté sur le support, et touchez-le à nouveau pour le remettre en jeu. Relancez ensuite les autres, jusqu’à trois lancers par tour."
     - icon: sound
       title: "Un son qui se ressent"
-      body: "Chaque cliquetis, chaque choc sourd sur la feutrine correspond à ce que chaque dé a heurté et à la force de l’impact, avec un retour haptique assorti sur iPhone et iPad. Aucun son enregistré tournant en boucle."
+      body: "Chaque cliquetis, chaque choc sourd sur la feutrine correspond à ce que chaque dé a heurté et à la force de l’impact, avec un retour haptique assorti sur iPhone. Aucun son enregistré tournant en boucle."
     - icon: scorebook
       title: "Un carnet de score qui voit plus loin"
       body: "Chaque case libre affiche en doré ce que vos dés rapporteraient à l’instant. Choisissez une case, puis touchez-la à nouveau pour confirmer. Maintenez le doigt sur une case pour afficher sa règle."

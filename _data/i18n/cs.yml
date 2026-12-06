@@ -120,7 +120,7 @@ features:
       body: "Hoďte klepnutím na Hodit. Klepnutím na kostku ji odložíte do přihrádky, dalším klepnutím ji vrátíte zpět. Pak se zbytkem hoďte znovu, celkem až třikrát za tah."
     - icon: sound
       title: Zvuk, který cítíte
-      body: "Každé cvaknutí i tlumený dopad na sukno odpovídá tomu, do čeho a jak silně kostka narazila, a na iPhonu a iPadu je doprovází odpovídající haptická odezva. Žádné nahrané smyčky."
+      body: "Každé cvaknutí i tlumený dopad na sukno odpovídá tomu, do čeho a jak silně kostka narazila, a na iPhonu je doprovází odpovídající haptická odezva. Žádné nahrané smyčky."
     - icon: scorebook
       title: Kniha skóre, která myslí dopředu
       body: "Každé volné políčko zlatě ukazuje, kolik bodů by vaše kostky daly právě teď. Vyberte políčko a dalším klepnutím volbu potvrďte. Podržením prstu na kterémkoli políčku zobrazíte jeho pravidlo."

@@ -120,7 +120,7 @@ features:
       body: "Atmak için At'a dokun. Bir zarı rafta tutmak için ona dokun, geri koymak için tekrar dokun. Sonra kalanları yeniden at; her turda en fazla üç atış."
     - icon: sound
       title: "Hissedebileceğin sesler"
-      body: "Her tıkırtı ve çuha üzerindeki her boğuk ses, zarın neye ve ne kadar sert çarptığına göre oluşturulur; iPhone ve iPad'de dokunsal titreşimler de buna eşlik eder. Kayıtlı ses döngüsü yok."
+      body: "Her tıkırtı ve çuha üzerindeki her boğuk ses, zarın neye ve ne kadar sert çarptığına göre oluşturulur; iPhone'da dokunsal titreşimler de buna eşlik eder. Kayıtlı ses döngüsü yok."
     - icon: scorebook
       title: "Bir adım önde düşünen puan defteri"
       body: "Her boş kutu, zarlarının o an kaç puan edeceğini altın harflerle gösterir. Bir kutu seç, onaylamak için tekrar dokun. Herhangi bir kutunun kuralını görmek için basılı tut."

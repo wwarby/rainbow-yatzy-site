@@ -120,7 +120,7 @@ features:
       body: "Chạm Gieo để tung. Chạm vào một viên xúc xắc để giữ nó trên giá, chạm lần nữa để trả nó về. Sau đó tung các viên còn lại, tối đa ba lần mỗi lượt."
     - icon: sound
       title: Âm thanh chạm đến cảm giác
-      body: "Mỗi tiếng lách cách, mỗi tiếng rơi trên nỉ đều được tạo ra theo đúng thứ mà từng viên xúc xắc va vào và lực va mạnh hay nhẹ, kèm phản hồi rung tương ứng trên iPhone và iPad. Không có đoạn âm thanh thu sẵn lặp đi lặp lại."
+      body: "Mỗi tiếng lách cách, mỗi tiếng rơi trên nỉ đều được tạo ra theo đúng thứ mà từng viên xúc xắc va vào và lực va mạnh hay nhẹ, kèm phản hồi rung tương ứng trên iPhone. Không có đoạn âm thanh thu sẵn lặp đi lặp lại."
     - icon: scorebook
       title: Sổ điểm biết tính trước
       body: "Mỗi ô còn trống đều hiện bằng chữ vàng số điểm mà xúc xắc của bạn sẽ được ngay lúc này. Chọn một ô, rồi chạm lần nữa để xác nhận. Nhấn giữ ô bất kỳ để xem luật của ô đó."

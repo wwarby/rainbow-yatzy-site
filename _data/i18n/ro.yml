@@ -120,7 +120,7 @@ features:
       body: "Atinge Aruncă pentru a arunca. Atinge un zar ca să-l păstrezi în suport și atinge-l din nou ca să-l pui înapoi în joc. Apoi aruncă-le din nou pe celelalte, de cel mult trei ori pe tură."
     - icon: sound
       title: "Un sunet pe care îl simți"
-      body: "Fiecare clinchet și fiecare bufnitură pe postav se potrivesc cu ce a lovit fiecare zar și cât de tare, însoțite de vibrații haptice pe măsură pe iPhone și iPad. Nu există bucle de sunet înregistrate."
+      body: "Fiecare clinchet și fiecare bufnitură pe postav se potrivesc cu ce a lovit fiecare zar și cât de tare, însoțite de vibrații haptice pe măsură pe iPhone. Nu există bucle de sunet înregistrate."
     - icon: scorebook
       title: "Un carnet de scor care gândește înainte"
       body: "Fiecare căsuță liberă îți arată cu auriu câte puncte ar aduce zarurile chiar acum. Alege o căsuță, apoi atinge-o din nou pentru a confirma. Ține apăsat pe orice căsuță ca să-i vezi regula."

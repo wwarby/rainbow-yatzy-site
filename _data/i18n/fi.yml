@@ -120,7 +120,7 @@ features:
       body: "Heitä napauttamalla Heitä. Napauta noppaa siirtääksesi sen telineeseen ja napauta uudelleen palauttaaksesi sen pöydälle. Heitä sitten loput uudelleen, enintään kolme heittoa vuorossa."
     - icon: sound
       title: Ääni, jonka tuntee
-      body: "Jokainen kolahdus ja pehmeä tömähdys veralla syntyy sen mukaan, mihin kukin noppa osui ja kuinka lujaa, ja iPhonessa ja iPadissa haptinen palaute seuraa perässä. Valmiiksi nauhoitettuja äänisilmukoita ei ole."
+      body: "Jokainen kolahdus ja pehmeä tömähdys veralla syntyy sen mukaan, mihin kukin noppa osui ja kuinka lujaa, ja iPhonessa haptinen palaute seuraa perässä. Valmiiksi nauhoitettuja äänisilmukoita ei ole."
     - icon: scorebook
       title: Pistekirja, joka ajattelee eteenpäin
       body: "Jokaisessa vapaassa ruudussa näkyy kullalla, montako pistettä nopistasi saisi juuri nyt. Valitse ruutu ja vahvista napauttamalla uudelleen. Pidä mitä tahansa ruutua painettuna, niin näet sen säännön."

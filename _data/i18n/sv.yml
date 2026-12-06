@@ -120,7 +120,7 @@ features:
       body: "Tryck på Slå för att kasta. Tryck på en tärning för att lägga den i hållaren, och tryck igen för att lägga tillbaka den. Slå sedan om resten, upp till tre slag per tur."
     - icon: sound
       title: "Ljud du kan känna"
-      body: "Varje klick och dov duns mot filten anpassas efter vad tärningen träffade och hur hårt, med haptik som matchar på iPhone och iPad. Här finns inga inspelade loopar."
+      body: "Varje klick och dov duns mot filten anpassas efter vad tärningen träffade och hur hårt, med haptik som matchar på iPhone. Här finns inga inspelade loopar."
     - icon: scorebook
       title: "Ett protokoll som tänker framåt"
       body: "Varje tom ruta visar i guld vad dina tärningar skulle ge just nu. Välj en ruta och tryck igen för att bekräfta. Håll fingret på en ruta för att se regeln."

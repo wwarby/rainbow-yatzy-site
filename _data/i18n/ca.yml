@@ -120,7 +120,7 @@ features:
       body: "Toca Tira per llançar els daus. Toca un dau per guardar-lo al suport, i torna’l a tocar per tornar-lo a la partida. Després torna a tirar la resta, fins a tres tirades per torn."
     - icon: sound
       title: "Un so que se sent a la pell"
-      body: "Cada cop sec i cada impacte sord sobre el feltre s’ajusta al que ha tocat cada dau i a la força del xoc, amb una resposta hàptica a joc a l’iPhone i a l’iPad. No hi ha cap so enregistrat en bucle."
+      body: "Cada cop sec i cada impacte sord sobre el feltre s’ajusta al que ha tocat cada dau i a la força del xoc, amb una resposta hàptica a joc a l’iPhone. No hi ha cap so enregistrat en bucle."
     - icon: scorebook
       title: "Una llibreta que pensa per endavant"
       body: "Cada casella lliure mostra en daurat quants punts et donarien ara mateix els daus. Tria una casella i torna-la a tocar per confirmar. Mantén premuda qualsevol casella per veure’n la regla."

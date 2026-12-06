@@ -120,7 +120,7 @@ features:
       body: "Trykk på Kast for å kaste. Trykk på en terning for å legge den i stativet, og trykk igjen for å legge den tilbake. Kast så resten på nytt, opptil tre kast per tur."
     - icon: sound
       title: "Lyd du kan kjenne"
-      body: "Hvert klikk og hvert dumpe dunk i filten er tilpasset det terningen traff og hvor hardt, med haptikk som passer på iPhone og iPad. Det finnes ingen innspilte looper."
+      body: "Hvert klikk og hvert dumpe dunk i filten er tilpasset det terningen traff og hvor hardt, med haptikk som passer på iPhone. Det finnes ingen innspilte looper."
     - icon: scorebook
       title: "En poengbok som tenker fremover"
       body: "Hver åpne rute viser med gull hva terningene dine ville gitt akkurat nå. Velg en rute, og trykk igjen for å bekrefte. Hold fingeren på en rute for å se regelen."

@@ -120,7 +120,7 @@ features:
       body: "A dobáshoz koppints a Dobásra. Koppints egy kockára, hogy a tartóba tedd, és koppints rá újra, hogy visszatedd. Aztán dobd újra a többit, körönként legfeljebb háromszor."
     - icon: sound
       title: Hang, amit érezni is lehet
-      body: "Minden koccanás és tompa puffanás a posztón ahhoz igazodik, hogy mit ért a kocka és milyen erővel, és iPhone-on és iPaden hozzá illő rezgés is társul. Nincsenek előre felvett, ismétlődő hangok."
+      body: "Minden koccanás és tompa puffanás a posztón ahhoz igazodik, hogy mit ért a kocka és milyen erővel, és iPhone-on hozzá illő rezgés is társul. Nincsenek előre felvett, ismétlődő hangok."
     - icon: scorebook
       title: Előre gondolkodó pontozókönyv
       body: "Minden szabad mező arannyal mutatja, mennyit érnének most a kockáid. Válassz egy mezőt, majd koppints újra a megerősítéshez. Bármelyik mezőt nyomva tartva megnézheted a szabályát."

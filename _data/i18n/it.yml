@@ -120,7 +120,7 @@ features:
       body: "Tocca Lancia per lanciare. Tocca un dado per metterlo da parte nel portadadi e toccalo di nuovo per rimetterlo in gioco. Poi rilancia gli altri, fino a tre lanci per turno."
     - icon: sound
       title: "Un suono che si sente sulla pelle"
-      body: "Ogni schiocco e ogni tonfo sul panno corrisponde a ciò che ha colpito ciascun dado e alla forza dell’urto, con un feedback aptico in sintonia su iPhone e iPad. Nessun suono registrato in loop."
+      body: "Ogni schiocco e ogni tonfo sul panno corrisponde a ciò che ha colpito ciascun dado e alla forza dell’urto, con un feedback aptico in sintonia su iPhone. Nessun suono registrato in loop."
     - icon: scorebook
       title: "Un segnapunti che pensa in anticipo"
       body: "Ogni casella libera mostra in oro quanto varrebbero adesso i tuoi dadi. Scegli una casella, poi toccala di nuovo per confermare. Tieni premuta una casella per vederne la regola."

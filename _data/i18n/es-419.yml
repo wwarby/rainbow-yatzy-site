@@ -120,7 +120,7 @@ features:
       body: "Toca Tirar para lanzar. Toca un dado para guardarlo en la bandeja y vuelve a tocarlo para regresarlo a la mesa. Luego vuelve a tirar el resto, hasta tres tiros por turno."
     - icon: sound
       title: Un sonido que se siente
-      body: "Cada choque y cada golpe sordo sobre el paño se genera según lo que golpeó cada dado y con qué fuerza, con una vibración háptica a juego en iPhone y iPad. No hay sonidos grabados en bucle."
+      body: "Cada choque y cada golpe sordo sobre el paño se genera según lo que golpeó cada dado y con qué fuerza, con una vibración háptica a juego en iPhone. No hay sonidos grabados en bucle."
     - icon: scorebook
       title: Una libreta que va un paso adelante
       body: "Cada casilla libre te muestra en dorado cuánto valdrían tus dados en ese momento. Elige una casilla y vuelve a tocarla para confirmar. Mantén presionada cualquier casilla para ver su regla."

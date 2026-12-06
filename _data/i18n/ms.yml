@@ -120,7 +120,7 @@ features:
       body: "Ketik Baling untuk membaling. Ketik dadu untuk menyimpannya di rak, dan ketik sekali lagi untuk mengembalikannya. Kemudian baling selebihnya, sehingga tiga kali setiap giliran."
     - icon: sound
       title: Bunyi yang boleh dirasa
-      body: "Setiap bunyi ketak dan debuk di atas felt dihasilkan mengikut apa yang dilanggar oleh setiap dadu dan sekuat mana, dengan haptik yang sepadan pada iPhone dan iPad. Tiada rakaman yang diulang-ulang."
+      body: "Setiap bunyi ketak dan debuk di atas felt dihasilkan mengikut apa yang dilanggar oleh setiap dadu dan sekuat mana, dengan haptik yang sepadan pada iPhone. Tiada rakaman yang diulang-ulang."
     - icon: scorebook
       title: Buku skor yang berfikir ke hadapan
       body: "Setiap petak kosong menunjukkan skor yang akan diperoleh dadu anda pada saat itu, dalam warna emas. Pilih petak, kemudian ketik sekali lagi untuk mengesahkan. Tekan lama mana-mana petak untuk melihat peraturannya."

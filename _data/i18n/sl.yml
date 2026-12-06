@@ -120,7 +120,7 @@ features:
       body: "Za met tapnite Vrzi. Tapnite kocko, da jo odložite v stojalo, in jo tapnite znova, da jo vrnete v igro. Nato ostale vrzite znova, do trikrat v eni potezi."
     - icon: sound
       title: Zvok, ki ga začutite
-      body: "Vsak klik in zamolkel udarec ob sukno ustreza temu, ob kaj in kako močno je kocka udarila, na iPhonu in iPadu pa ju spremlja ujemajoč haptični odziv. Brez posnetih zank."
+      body: "Vsak klik in zamolkel udarec ob sukno ustreza temu, ob kaj in kako močno je kocka udarila, na iPhonu pa ju spremlja ujemajoč haptični odziv. Brez posnetih zank."
     - icon: scorebook
       title: Točkovnik, ki razmišlja vnaprej
       body: "Vsako prosto polje z zlatom pokaže, koliko točk bi vaše kocke prinesle v tem trenutku. Izberite polje in ga za potrditev tapnite še enkrat. Pridržite katero koli polje, da vidite njegovo pravilo."

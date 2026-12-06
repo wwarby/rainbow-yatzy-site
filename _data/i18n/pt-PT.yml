@@ -120,7 +120,7 @@ features:
       body: "Toque em Lançar para lançar os dados. Toque num dado para o guardar no suporte e volte a tocar-lhe para o devolver à mesa. Depois volte a lançar os restantes, até três lançamentos por jogada."
     - icon: sound
       title: Um som que se sente
-      body: "Cada estalido e cada pancada surda no feltro é gerado de acordo com aquilo em que cada dado bateu e com que força, acompanhado da respetiva vibração no iPhone e no iPad. Não há sons gravados em loop."
+      body: "Cada estalido e cada pancada surda no feltro é gerado de acordo com aquilo em que cada dado bateu e com que força, acompanhado da respetiva vibração no iPhone. Não há sons gravados em loop."
     - icon: scorebook
       title: Uma caderneta que se antecipa
       body: "Cada casa livre mostra a dourado quanto valeriam os seus dados nesse momento. Escolha uma casa e toque novamente para confirmar. Mantenha premida qualquer casa para ver a respetiva regra."

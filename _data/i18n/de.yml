@@ -120,7 +120,7 @@ features:
       body: "Tippe auf Würfeln, um zu werfen. Tippe einen Würfel an, um ihn in die Ablage zu legen, und tippe ihn noch einmal an, um ihn zurückzulegen. Dann würfle mit dem Rest erneut, bis zu dreimal pro Zug."
     - icon: sound
       title: "Klang, den man spürt"
-      body: "Jedes Klackern und jeder dumpfe Aufprall auf dem Filz passt genau dazu, was ein Würfel getroffen hat und wie hart, auf iPhone und iPad mit passendem haptischem Feedback. Vorgefertigte Sound-Schleifen gibt es nicht."
+      body: "Jedes Klackern und jeder dumpfe Aufprall auf dem Filz passt genau dazu, was ein Würfel getroffen hat und wie hart, auf dem iPhone mit passendem haptischem Feedback. Vorgefertigte Sound-Schleifen gibt es nicht."
     - icon: scorebook
       title: "Ein Punktebuch, das mitdenkt"
       body: "Jedes offene Feld zeigt dir in Gold, was deine Würfel dort gerade bringen würden. Wähle ein Feld und tippe zum Bestätigen noch einmal. Halte ein Feld gedrückt, um seine Regel zu sehen."

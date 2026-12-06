@@ -127,7 +127,7 @@ features:
       body: "Tap Roll to throw. Tap a die to keep it in the rack, and tap it again to put it back. Then roll the rest, up to three throws a turn."
     - icon: sound
       title: Sound you can feel
-      body: "Every clack and felt thump is made to match what each die hit and how hard, with haptics to match on iPhone and iPad. There are no recorded loops."
+      body: "Every clack and felt thump is made to match what each die hit and how hard, with haptics to match on iPhone. There are no recorded loops."
     - icon: scorebook
       title: A scorebook that thinks ahead
       body: "Every open box shows what your dice would score right now, in gold. Pick a box, then tap again to confirm. Press and hold any box for its rule."
