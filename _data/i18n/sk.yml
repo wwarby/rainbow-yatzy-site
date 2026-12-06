@@ -2,10 +2,10 @@
 
 meta:
   locale: sk_SK
-  title: "{app}: hra v kocky Yatzy zadarmo pre iPhone"
-  description: "Hra v kocky Yatzy pre iPhone: realistické 3D kocky, klasické pravidlá aj farebný Dúhový režim. Proti počítaču aj s priateľmi. Zadarmo, offline, bez reklám."
+  title: "{app}: Yatzy zadarmo pre iPhone, Mac a Android"
+  description: "Hra v kocky Yatzy pre iPhone, iPad, Mac a Android: realistické 3D kocky, klasické pravidlá aj farebný Dúhový režim. Zadarmo, offline, bez reklám."
   og_title: "{app} · Päť kociek. Tri farby. Jeden dokonalý hod."
-  og_description: "Klasická hra v kocky Yatzy na luxusnom hernom stole, s farebným osviežením. Zadarmo pre iPhone, bez reklám a jedna platba odomkne všetko."
+  og_description: "Klasická hra v kocky Yatzy na luxusnom hernom stole, s farebným osviežením. Zadarmo pre iPhone, iPad, Mac a Android. Bez reklám a jedna platba odomkne všetko."
   og_image_alt: "Červené, zelené a modré kocky na hernom stole z orechového dreva a súkna vedľa koženej knihy skóre"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: Stiahnuť v App Store
-  platform: Pre iPhone
+  badge_alt_play: Získajte to na Google Play
+  platform: "Pre iPhone, iPad, Mac a Android"
   language: Jazyk
 
 hero:
   eyebrow: Hra v kocky Yatzy v najkrajšej podobe
   tagline: Päť kociek. Tri farby. Jeden dokonalý hod.
-  lede: "Yatzy pre iPhone na luxusnom hernom stole. Lesklé lakované kocky sa kotúľajú po orechovom dreve a súkne a vaše body sa zlatom zapisujú do koženej knihy skóre. Hrajte klasický Yatzy alebo sa prepnite do <em>Dúhového</em> režimu, v ktorom každá kocka padne navyše červená, zelená alebo modrá."
+  lede: "Yatzy pre iPhone, iPad, Mac a Android na luxusnom hernom stole. Lesklé lakované kocky sa kotúľajú po orechovom dreve a súkne a vaše body sa zlatom zapisujú do koženej knihy skóre. Hrajte klasický Yatzy alebo sa prepnite do <em>Dúhového</em> režimu, v ktorom každá kocka padne navyše červená, zelená alebo modrá."
   free_note: "Hrajte zadarmo · Jeden nákup odomkne všetko"
   screenshot_alt: "Rozohraná hra: kniha skóre hore, kocky na súkne v strede a dve ponechané kocky v priehradke"
   scroll: Vyskúšajte si ťah
@@ -114,12 +115,12 @@ features:
     - icon: physics
       title: Skutočné kocky, skutočná fyzika
       body: "Kocky letia, odrážajú sa od mantinelov, narážajú do seba a nakoniec sa zastavia. Počíta sa tá stena, ktorá skončí navrchu."
-    - icon: flick
-      title: Švihnite a hoďte
-      body: "Švihnutím prsta nahor po stole hodíte, alebo ťuknite na Hodiť. Ťuknutím na kocku ju odložíte do priehradky, ďalším ťuknutím ju vrátite späť."
+    - icon: keep
+      title: "Nechajte si, čo chcete"
+      body: "Hoďte ťuknutím na Hodiť. Ťuknutím na kocku ju odložíte do priehradky, ďalším ťuknutím ju vrátite späť. Potom so zvyškom hoďte znova, celkovo až trikrát za ťah."
     - icon: sound
       title: Zvuk, ktorý cítite
-      body: "Každé cvaknutie aj tlmený dopad na súkno zodpovedá tomu, do čoho a ako silno kocka narazila, a sprevádza ich zodpovedajúca haptická odozva. Žiadne nahraté slučky."
+      body: "Každé cvaknutie aj tlmený dopad na súkno zodpovedá tomu, do čoho a ako silno kocka narazila, a na iPhone ich sprevádza zodpovedajúca haptická odozva. Žiadne nahraté slučky."
     - icon: scorebook
       title: Kniha skóre, ktorá myslí dopredu
       body: "Každé voľné políčko zlatom ukazuje, koľko bodov by vaše kocky dali práve teraz. Vyberte políčko a ďalším ťuknutím voľbu potvrďte. Podržaním prsta na ktoromkoľvek políčku zobrazíte jeho pravidlo."
@@ -128,7 +129,7 @@ features:
       body: "Počítač prepočítava šance pri každom hode a pre každé políčko a vy môžete sledovať, ktoré kocky si necháva a kam zapisuje. Je to dôstojný súper."
     - icon: friends
       title: Hra na jednom telefóne
-      body: "Až štyria hráči na jednom telefóne, v ľubovoľnej kombinácii ľudí a počítačov. {app} si pamätá vaše mená a priebežne počíta výhry."
+      body: "Až štyria hráči na jednom zariadení, v ľubovoľnej kombinácii ľudí a počítačov. {app} si pamätá vaše mená a priebežne počíta výhry."
     - icon: offline
       title: Hrajte kdekoľvek
       body: "Bez účtu, bez prihlasovania a bez pripojenia. Hra sa priebežne ukladá, takže v nej môžete pokračovať neskôr."
@@ -139,7 +140,7 @@ features:
 pricing:
   eyebrow: Ceny
   title: Hrajte zadarmo. Odomknite raz, navždy.
-  intro: "Vyskúšajte zadarmo každú časť hry. Ak vás chytí, odomknite ju jediným nákupom a bude vaša – na všetkých vašich zariadeniach, natrvalo."
+  intro: "Vyskúšajte zadarmo každú časť hry. Ak vás chytí, odomknite ju jediným nákupom a bude vaša natrvalo – na každom zariadení prihlásenom do rovnakého účtu v obchode."
   free_name: Verzia zadarmo
   free_price: "Zadarmo"
   free_caption: Na vyskúšanie
@@ -162,7 +163,7 @@ pricing:
     - Žiadne reklamy. Ani teraz, ani nikdy.
     - Žiadne predplatné ani ročné plány.
     - Žiadne mince, drahokamy, energia ani lootboxy.
-  price_note: "Pred nákupom vám App Store ukáže cenu vo vašej mene."
+  price_note: "Pred nákupom vám App Store a Google Play ukážu cenu vo vašej mene."
 
 faq:
   eyebrow: Otázky
@@ -171,13 +172,13 @@ faq:
     - q: Je hra naozaj zadarmo?
       a: "Áno. Verzia zadarmo obsahuje oba herné režimy a všetky funkcie. Hrať ju môžu najviac {free_players} hráči naraz a hrať sa dá {free_games}× denne. Reklamy nie sú v žiadnej verzii."
     - q: Čo odomkne plná verzia hry?
-      a: "Neobmedzený počet hier a až štyroch hráčov, a to tak dlho, kým budete mať aplikáciu. Ide o jednorazový nákup v aplikácii, nie o predplatné, a budúce aktualizácie sú v cene. App Store vám ukáže cenu vo vašej mene."
+      a: "Neobmedzený počet hier a až štyroch hráčov, a to tak dlho, kým budete mať aplikáciu. Ide o jednorazový nákup v aplikácii, nie o predplatné, a budúce aktualizácie sú v cene. Obchod vám ukáže cenu vo vašej mene."
     - q: Ako sa hrá Yatzy?
       a: "V každom ťahu hádžete piatimi kockami až trikrát a medzi hodmi si môžete ľubovoľné kocky ponechať. Potom hod zapíšete do jedného prázdneho políčka v tabuľke skóre, napríklad ako full house, postupnosť alebo Yatzy (päť rovnakých). Keď sú všetky políčka vyplnené, vyhráva najvyšší súčet."
     - q: Aký je rozdiel medzi klasickým Yatzy a Dúhovým režimom?
       a: "Klasický režim je známa hra na 13 kôl s piatimi kockami farby slonoviny. V Dúhovom režime každá kocka navyše padne červená, zelená alebo modrá a päť políčok navyše boduje farby: Červená, Zelená, Modrá, Farebný Full House a Farebný Yatzy. Hra trvá 18 kôl."
-    - q: Musím hru na ďalšom iPhone kupovať znova?
-      a: "Nie. Použite rovnaký Apple účet, otvorte {app} a ťuknite na Obnoviť nákup. Odomknutá hra sa vám hneď vráti."
+    - q: "Musím hru na ďalšom zariadení kupovať znova?"
+      a: "Nie. Otvorte {app} na iPhone, iPade alebo Macu s rovnakým Apple účtom alebo na zariadení s Androidom s rovnakým účtom Google a ťuknite na Obnoviť nákup. Odomknutá hra sa vám hneď vráti. Nákupy sa medzi Apple a Androidom neprenášajú."
     - q: Ako fungujú dúhové kocky?
       a: "V Dúhovom režime padne každá kocka pri každom hode náhodne červená, zelená alebo modrá, každá farba s rovnakou pravdepodobnosťou. Farba nijako nesúvisí s číslom, takže červená šestka je rovnako pravdepodobná ako modrá."
     - q: Môžem hrať proti počítaču?
@@ -185,7 +186,7 @@ faq:
     - q: Dá sa hrať offline?
       a: "Áno. {app} funguje úplne offline a nepotrebujete žiadny účet."
     - q: Na akých zariadeniach hra funguje?
-      a: "Na iPhone so systémom iOS 18 alebo novším. Verzia pre Android neexistuje."
+      a: "Na iPhone a iPade so systémom iOS 18 alebo novším, na Macu so systémom macOS 15 Sequoia alebo novším a na telefónoch a tabletoch s Androidom 8.0 alebo novším."
     - q: Aké údaje zhromažďujete?
       a: "Veľmi málo a nič, čo by vás identifikovalo: anonymné hlásenia o pádoch, aby sme mohli opravovať chyby, a anonymné počty, napríklad odohraných hier, aby sme mohli hru vylepšovať. Žiadne reklamy ani sledovanie."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Prisadnite si
-  body: "Stôl je pripravený. Stiahnite si {app} zadarmo do iPhonu a uvidíte, ako dlho vám potrvá hodiť prvý Farebný Yatzy."
+  body: "Stôl je pripravený. Stiahnite si {app} zadarmo a uvidíte, ako dlho vám potrvá hodiť prvý Farebný Yatzy."
 
 footer:
   privacy: Súkromie
@@ -201,7 +202,7 @@ footer:
   more_by: "Ďalšie aplikácie: {developer}"
   language: Jazyk
   copyright: "© {year} {developer}. Všetky práva vyhradené."
-  trademark: "Apple, logo Apple a iPhone sú ochranné známky spoločnosti Apple Inc., registrované v USA a ďalších krajinách. App Store je servisná známka spoločnosti Apple Inc."
+  trademark: "Apple, logo Apple, iPhone, iPad a Mac sú ochranné známky spoločnosti Apple Inc., registrované v USA a ďalších krajinách. App Store je servisná známka spoločnosti Apple Inc. Google Play a logo Google Play sú ochranné známky spoločnosti Google LLC."
 
 privacy:
   title: Zásady ochrany osobných údajov
@@ -214,16 +215,16 @@ privacy:
     <p>{app} vytvára {developer}, nezávislý vývojár zo Spojeného kráľovstva, ktorý je prevádzkovateľom tých niekoľkých údajov opísaných v tomto dokumente.</p>
 
     <h2>Čo zostáva vo vašom zariadení</h2>
-    <p>Rozohrané hry, mená hráčov, skóre, počty výhier a nastavenia sú uložené iba vo vašom iPhone. Nikdy ich nevidíme.</p>
+    <p>Rozohrané hry, mená hráčov, skóre, počty výhier a nastavenia sú uložené iba vo vašom zariadení. Nikdy ich nevidíme.</p>
 
     <h2>Hlásenia o pádoch a chybách</h2>
-    <p>Ak {app} spadne alebo narazí na chybu, odošle hlásenie našej službe na monitorovanie chýb <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Hlásenie obsahuje iba technické údaje: čo sa v kóde pokazilo, verziu aplikácie, model vášho iPhonu, verziu iOS a jazyk. Neobsahuje vaše meno, mená hráčov, váš Apple účet, vašu polohu ani reklamný identifikátor. Tieto hlásenia používame výhradne na vyhľadávanie a opravu chýb a uchovávame ich najviac 90 dní.</p>
+    <p>Ak {app} spadne alebo narazí na chybu, odošle hlásenie našej službe na monitorovanie chýb <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Hlásenie obsahuje iba technické údaje: čo sa v kóde pokazilo, verziu aplikácie, model vášho zariadenia, verziu operačného systému a jazyk. Neobsahuje vaše meno, mená hráčov, váš Apple účet alebo účet Google, vašu polohu ani reklamný identifikátor. Tieto hlásenia používame výhradne na vyhľadávanie a opravu chýb a uchovávame ich najviac 90 dní.</p>
 
     <h2>Štatistiky používania</h2>
-    <p>Aby sme vedeli, ktoré časti hry hráčov bavia, {app} počíta anonymné udalosti, napríklad začatie alebo dokončenie hry, herný režim a počet hráčov. Používame <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Nemecko), analytickú službu zameranú na súkromie, ktorá je navrhnutá tak, aby nikoho nedokázala identifikovať. Namiesto identifikátora zariadenia alebo používateľa dostáva náhodnú hodnotu, ktorá sa osolí a zahašuje priamo vo vašom iPhone, takže ju nemožno spätne spojiť s vami, a neukladá IP adresy. Štatistiky sa nepoužívajú na reklamu, nekombinujú sa s inými údajmi a s nikým ďalším sa nezdieľajú.</p>
+    <p>Aby sme vedeli, ktoré časti hry hráčov bavia, {app} počíta anonymné udalosti, napríklad začatie alebo dokončenie hry, herný režim a počet hráčov. Používame <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Nemecko), analytickú službu zameranú na súkromie, ktorá je navrhnutá tak, aby nikoho nedokázala identifikovať. Namiesto identifikátora zariadenia alebo používateľa dostáva náhodnú hodnotu, ktorá sa osolí a zahašuje priamo vo vašom zariadení, takže ju nemožno spätne spojiť s vami, a neukladá IP adresy. Štatistiky sa nepoužívajú na reklamu, nekombinujú sa s inými údajmi a s nikým ďalším sa nezdieľajú.</p>
 
     <h2>Nákupy</h2>
-    <p>Odomknutie plnej hry vybavuje výhradne Apple prostredníctvom App Storu. Vaše platobné údaje nikdy nevidíme. Apple aplikácii oznamuje iba to, či bolo odomknutie zakúpené.</p>
+    <p>Odomknutie plnej hry vybavuje výhradne Apple prostredníctvom App Storu alebo Google prostredníctvom Google Play. Vaše platobné údaje nikdy nevidíme. Obchod aplikácii oznamuje iba to, či bolo odomknutie zakúpené.</p>
 
     <h2>Čo nikdy nerobíme</h2>
     <p>Nezobrazujeme reklamy, nepredávame údaje, nepoužívame reklamné identifikátory, nesledujeme vás v iných aplikáciách ani na webových stránkach a nežiadame o prístup ku kontaktom, fotkám, polohe, fotoaparátu ani mikrofónu.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Pomoc s {app}: ako hrať Yatzy a Dúhový režim, ako obnoviť nákup a ako nás kontaktovať."
   intro: "Niečo nefunguje alebo máte otázku k pravidlám? Väčšinu odpovedí nájdete nižšie. Ak tu tá vaša nie je, ozvite sa nám a odpovieme čo najskôr."
   contact_title: Kontaktujte nás
-  contact_body: "Napíšte nám e-mail a uveďte, aký iPhone a akú verziu iOS používate. Pomôže aj snímka obrazovky."
+  contact_body: "Napíšte nám e-mail a uveďte, aké zariadenie a akú verziu systému používate, napríklad iOS, macOS alebo Android. Pomôže aj snímka obrazovky."
   contact_cta: Napísať podpore
   contact_pending: "E-mailovú adresu podpory sem doplníme pred spustením."
   restore_title: Obnovenie nákupu
-  restore_body: "Na novom alebo resetovanom iPhone otvorte {app}, otvorte ponuku a ťuknite na Obnoviť nákup. Uistite sa, že ste prihlásení do rovnakého Apple účtu, cez ktorý bola hra zakúpená."
+  restore_body: "Na novom alebo resetovanom zariadení otvorte {app}, otvorte ponuku a ťuknite na Obnoviť nákup. Uistite sa, že ste prihlásení do rovnakého Apple účtu alebo účtu Google, cez ktorý bola hra zakúpená."
   rules_title: Pravidlá
   rules_body: "V každom ťahu hádžete až trikrát. Medzi hodmi si nechajte ľubovoľné kocky a so zvyškom hoďte znova. Potom kocky zapíšte do jedného prázdneho políčka, aj keby to malo znamenať nulu. Keď sú všetky políčka plné, vyhráva najvyšší súčet. Za 63 a viac bodov v hornom rade získate bonus 35 bodov a každý ďalší Yatzy po prvom (za 50 bodov) má hodnotu ďalších 100 bodov."
   rules_rainbow: "Dúhový režim pridáva políčka Červená, Zelená, Modrá, Farebný Full House a Farebný Yatzy. V aplikácii zobrazíte pravidlo ktoréhokoľvek políčka podržaním prsta."

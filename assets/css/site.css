@@ -161,6 +161,7 @@ button { font: inherit; color: inherit; }
 .btn--ghost { color: var(--ivory); background: rgb(36 23 15 / .55); box-shadow: inset 0 0 0 1px rgb(227 189 110 / .35); }
 .btn--ghost:hover { color: var(--brass-light); box-shadow: inset 0 0 0 1px rgb(227 189 110 / .7); }
 
+.store-badges { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .store-badge { display: inline-block; border-radius: 12px; transition: transform .2s var(--ease); }
 .store-badge img { height: 56px; width: auto; }
 .store-badge:hover { transform: translateY(-1px); }
@@ -608,3 +609,4 @@ button { font: inherit; color: inherit; }
 @media (max-width: 360px) { .nav__cta { padding-inline: 12px; } .lang--nav { padding-inline: 8px; } .lang--nav select { max-width: 4.2em; } }
 .plan__name, .plan__caption, .feature h3, .mode h3 { overflow-wrap: break-word; hyphens: auto; }
 .qa summary, .qa p, .qa summary > * { overflow-wrap: anywhere; hyphens: auto; min-width: 0; }
+@media (max-width: 480px) { .store-badges { gap: 10px; } .store-badge img { height: 46px; } }

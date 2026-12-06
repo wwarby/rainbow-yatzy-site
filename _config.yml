@@ -12,7 +12,7 @@ app:
   developer: William Warby
   developer_url: https://wwarby.com
   bundle_id: com.wwarby.rainbow-yatzy
-  support_email: wgwarby+rainbowyatzy@gmail.com   # Gmail alias, filtered into its own label
+  support_email: rainbow-yatzy@wwarby.com
   launched: 2026
 
 # App Store details. The download buttons link to store.url: update it (and
@@ -21,6 +21,7 @@ store:
   url: https://apps.apple.com/app/id0000000000   # placeholder until release
   app_id:                      # numeric Apple ID
   currency: USD
+  play_url: https://play.google.com/store/apps/details?id=com.wwarby.rainbowyatzy   # live once the Android app is published
 
 # The free tier, shown as {free_players} and {free_games}.
 free:

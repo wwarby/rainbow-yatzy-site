@@ -2,10 +2,10 @@
 
 meta:
   locale: es_LA
-  title: "{app}: juego de dados Yatzy gratis para iPhone"
-  description: "Juega Yatzy en iPhone con dados 3D reales: clásico o Arcoíris, con dados de colores. Contra la computadora o con amigos. Gratis, sin conexión ni anuncios."
+  title: "{app}: Yatzy gratis para iPhone, Mac y Android"
+  description: "Juega Yatzy con dados 3D reales en iPhone, iPad, Mac y Android: clásico o Arcoíris, con dados de colores. Gratis, sin conexión ni anuncios."
   og_title: "{app} · Cinco dados. Tres colores. Una tirada perfecta."
-  og_description: "El clásico juego de dados Yatzy sobre una lujosa mesa de juego, con un toque de color. Gratis en iPhone, sin anuncios y con un solo pago que desbloquea todo."
+  og_description: "El clásico juego de dados Yatzy sobre una lujosa mesa de juego, con un toque de color. Gratis en iPhone, iPad, Mac y Android. Sin anuncios y con un solo pago que desbloquea todo."
   og_image_alt: "Dados rojos, verdes y azules sobre una mesa de juego de nogal y paño, junto a una libreta de puntos de cuero"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: Descargar en el App Store
-  platform: Para iPhone
+  badge_alt_play: Descargar en Google Play
+  platform: "Para iPhone, iPad, Mac y Android"
   language: Idioma
 
 hero:
   eyebrow: El juego de dados Yatzy, más hermoso que nunca
   tagline: Cinco dados. Tres colores. Una tirada perfecta.
-  lede: "Yatzy para iPhone sobre una lujosa mesa de juego. Dados lacados y brillantes ruedan sobre nogal y paño, y tus puntos quedan escritos en dorado en una libreta de cuero. Juega Yatzy clásico o cámbiate a <em>Arcoíris</em>, donde cada dado sale además rojo, verde o azul."
+  lede: "Yatzy para iPhone, iPad, Mac y Android sobre una lujosa mesa de juego. Dados lacados y brillantes ruedan sobre nogal y paño, y tus puntos quedan escritos en dorado en una libreta de cuero. Juega Yatzy clásico o cámbiate a <em>Arcoíris</em>, donde cada dado sale además rojo, verde o azul."
   free_note: "Gratis · Una sola compra desbloquea todo"
   screenshot_alt: "Una partida en curso: la libreta de puntos arriba, los dados sobre el paño en el centro y dos dados guardados en la bandeja"
   scroll: Prueba un turno
@@ -114,12 +115,12 @@ features:
     - icon: physics
       title: Dados reales, física real
       body: "Los dados salen disparados, rebotan en los bordes, chocan entre sí y se detienen. La cara que queda arriba es la que cuenta."
-    - icon: flick
-      title: Desliza para lanzar
-      body: "Desliza hacia arriba sobre la mesa para lanzar, o toca Tirar. Toca un dado para guardarlo en la bandeja y vuelve a tocarlo para regresarlo a la mesa."
+    - icon: keep
+      title: "Guarda lo que quieras"
+      body: "Toca Tirar para lanzar. Toca un dado para guardarlo en la bandeja y vuelve a tocarlo para regresarlo a la mesa. Luego vuelve a tirar el resto, hasta tres tiros por turno."
     - icon: sound
       title: Un sonido que se siente
-      body: "Cada choque y cada golpe sordo sobre el paño se genera según lo que golpeó cada dado y con qué fuerza, con una vibración háptica a juego. No hay sonidos grabados en bucle."
+      body: "Cada choque y cada golpe sordo sobre el paño se genera según lo que golpeó cada dado y con qué fuerza, con una vibración háptica a juego en iPhone. No hay sonidos grabados en bucle."
     - icon: scorebook
       title: Una libreta que va un paso adelante
       body: "Cada casilla libre te muestra en dorado cuánto valdrían tus dados en ese momento. Elige una casilla y vuelve a tocarla para confirmar. Mantén presionada cualquier casilla para ver su regla."
@@ -128,7 +129,7 @@ features:
       body: "La computadora calcula las probabilidades de cada tiro y de cada casilla, y puedes ver cómo guarda dados y elige puntajes mientras juega. Es un rival a tu altura."
     - icon: friends
       title: Pasa el teléfono
-      body: "Hasta cuatro jugadores en un solo teléfono, combinando personas y jugadores controlados por la computadora como quieran. {app} recuerda sus nombres y lleva la cuenta de las victorias."
+      body: "Hasta cuatro jugadores en un solo dispositivo, combinando personas y jugadores controlados por la computadora como quieran. {app} recuerda sus nombres y lleva la cuenta de las victorias."
     - icon: offline
       title: Juega donde sea
       body: "Sin cuenta, sin registro y sin conexión. Tu partida se guarda sobre la marcha, así que puedes retomarla cuando quieras."
@@ -139,7 +140,7 @@ features:
 pricing:
   eyebrow: Precio
   title: Gratis para jugar. Desbloquéalo una vez y es tuyo para siempre.
-  intro: "Prueba todo el juego gratis. Si te atrapa, desbloquéalo con una sola compra y será tuyo para siempre, en todos tus dispositivos."
+  intro: "Prueba todo el juego gratis. Si te atrapa, desbloquéalo con una sola compra y será tuyo para siempre, en todos los dispositivos con la misma cuenta de la tienda."
   free_name: Gratis
   free_price: "Gratis"
   free_caption: Para probarlo
@@ -162,7 +163,7 @@ pricing:
     - Sin anuncios. Ni ahora ni nunca.
     - Sin suscripciones ni planes anuales.
     - Sin monedas, gemas, energía ni cajas de botín.
-  price_note: "El App Store te muestra el precio en tu moneda antes de comprar."
+  price_note: "El App Store y Google Play te muestran el precio en tu moneda antes de comprar."
 
 faq:
   eyebrow: Preguntas
@@ -171,13 +172,13 @@ faq:
     - q: ¿De verdad es gratis?
       a: "Sí. La versión gratuita incluye los dos modos de juego y todas las funciones. Está limitada a {free_players} jugadores y {free_games} partidas al día. No hay anuncios en ninguna de las dos versiones."
     - q: ¿Qué desbloquea el juego completo?
-      a: "Partidas ilimitadas y hasta cuatro jugadores, mientras tengas la app. Es una sola compra dentro de la app, no una suscripción, e incluye las actualizaciones futuras. El App Store te muestra el precio en tu moneda."
+      a: "Partidas ilimitadas y hasta cuatro jugadores, mientras tengas la app. Es una sola compra dentro de la app, no una suscripción, e incluye las actualizaciones futuras. La tienda te muestra el precio en tu moneda."
     - q: ¿Cómo se juega Yatzy?
       a: "En cada turno tiras cinco dados hasta tres veces y guardas los que quieras entre un tiro y otro. Después anotas los dados en una casilla vacía de la hoja de puntos, como un Full House, una escalera o un Yatzy (cinco iguales). Cuando todas las casillas están llenas, gana el total más alto."
     - q: ¿Cuál es la diferencia entre el Yatzy clásico y el modo Arcoíris?
       a: "El Clásico es la partida de siempre, de 13 rondas y con cinco dados color marfil. En Arcoíris, cada dado sale además rojo, verde o azul, y cinco casillas extra dan puntos por colores: Rojo, Verde, Azul, Full House de Color y Yatzy de Color. Una partida dura 18 rondas."
-    - q: Lo compré en otro iPhone. ¿Tengo que pagar de nuevo?
-      a: "No. Abre {app} con la sesión iniciada en la misma Cuenta de Apple y toca Restaurar compra. El desbloqueo se recupera al instante."
+    - q: "Lo compré en otro dispositivo. ¿Tengo que pagar de nuevo?"
+      a: "No. Abre {app} en cualquier iPhone, iPad o Mac con la misma Cuenta de Apple, o en cualquier dispositivo Android con la misma cuenta de Google, y toca Restaurar compra. El desbloqueo se recupera al instante. Las compras no se transfieren entre Apple y Android."
     - q: ¿Cómo funcionan los dados arcoíris?
       a: "En el modo Arcoíris, cada dado sale rojo, verde o azul al azar en cada tiro, con la misma probabilidad para cada color. El color no tiene nada que ver con el número, así que un 6 rojo es igual de probable que un 6 azul."
     - q: ¿Se puede jugar contra la computadora?
@@ -185,7 +186,7 @@ faq:
     - q: ¿Se puede jugar sin internet?
       a: "Sí. {app} funciona completamente sin conexión y no necesitas ninguna cuenta."
     - q: ¿En qué dispositivos funciona?
-      a: "En iPhone con iOS 18 o posterior. No hay versión para Android."
+      a: "En iPhone y iPad con iOS 18 o posterior, en Mac con macOS 15 Sequoia o posterior, y en teléfonos y tablets Android con Android 8.0 o posterior."
     - q: ¿Qué datos recopila la app?
       a: "Muy pocos, y ninguno que te identifique: informes de fallas anónimos para poder corregir errores, y conteos anónimos de cosas como las partidas jugadas para poder mejorar el juego. No hay anuncios ni rastreo."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Toma asiento
-  body: "Tu mesa está lista. Descarga {app} gratis en tu iPhone y descubre cuánto tardas en sacar tu primer Yatzy de Color."
+  body: "Tu mesa está lista. Descarga {app} gratis y descubre cuánto tardas en sacar tu primer Yatzy de Color."
 
 footer:
   privacy: Privacidad
@@ -201,7 +202,7 @@ footer:
   more_by: "Más de {developer}"
   language: Idioma
   copyright: "© {year} {developer}. Todos los derechos reservados."
-  trademark: "Apple, el logotipo de Apple y iPhone son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países. App Store es una marca de servicio de Apple Inc."
+  trademark: "Apple, el logotipo de Apple, iPhone, iPad y Mac son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países. App Store es una marca de servicio de Apple Inc. Google Play y el logotipo de Google Play son marcas comerciales de Google LLC."
 
 privacy:
   title: Política de privacidad
@@ -214,16 +215,16 @@ privacy:
     <p>{app} es obra de {developer}, un desarrollador independiente con sede en el Reino Unido y responsable del tratamiento de los pocos datos que se describen aquí.</p>
 
     <h2>Lo que se queda en tu dispositivo</h2>
-    <p>Tus partidas en curso, los nombres de los jugadores, los puntajes, el conteo de victorias y la configuración se guardan únicamente en tu iPhone. Nosotros nunca los vemos.</p>
+    <p>Tus partidas en curso, los nombres de los jugadores, los puntajes, el conteo de victorias y la configuración se guardan únicamente en tu dispositivo. Nosotros nunca los vemos.</p>
 
     <h2>Informes de fallas y errores</h2>
-    <p>Si {app} se cierra inesperadamente o se produce un error, la app envía un informe a nuestro servicio de monitoreo de errores, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). El informe contiene solo datos técnicos: qué falló en el código, la versión de la app, el modelo de tu iPhone, la versión de iOS y el idioma. No incluye tu nombre, los nombres de los jugadores, tu Cuenta de Apple, tu ubicación ni ningún identificador publicitario. Usamos estos informes únicamente para encontrar y corregir errores, y no se conservan por más de 90 días.</p>
+    <p>Si {app} se cierra inesperadamente o se produce un error, la app envía un informe a nuestro servicio de monitoreo de errores, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). El informe contiene solo datos técnicos: qué falló en el código, la versión de la app, el modelo de tu dispositivo, la versión del sistema operativo y el idioma. No incluye tu nombre, los nombres de los jugadores, tu Cuenta de Apple o tu cuenta de Google, tu ubicación ni ningún identificador publicitario. Usamos estos informes únicamente para encontrar y corregir errores, y no se conservan por más de 90 días.</p>
 
     <h2>Estadísticas de uso</h2>
-    <p>Para saber qué partes del juego disfrutan más los jugadores, {app} cuenta eventos anónimos, como el inicio o el final de una partida, el modo de juego y el número de jugadores. Para ello usamos <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Alemania), un servicio de analítica que prioriza la privacidad y que está diseñado para no poder identificar a nadie. En lugar de un identificador de dispositivo o de usuario, recibe un valor aleatorio al que se le aplica una sal y un hash en tu propio iPhone, de modo que no se puede vincular contigo, y no almacena direcciones IP. Los conteos no se usan con fines publicitarios, no se combinan con otros datos y no se comparten con nadie más.</p>
+    <p>Para saber qué partes del juego disfrutan más los jugadores, {app} cuenta eventos anónimos, como el inicio o el final de una partida, el modo de juego y el número de jugadores. Para ello usamos <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Alemania), un servicio de analítica que prioriza la privacidad y que está diseñado para no poder identificar a nadie. En lugar de un identificador de dispositivo o de usuario, recibe un valor aleatorio al que se le aplica una sal y un hash en tu propio dispositivo, de modo que no se puede vincular contigo, y no almacena direcciones IP. Los conteos no se usan con fines publicitarios, no se combinan con otros datos y no se comparten con nadie más.</p>
 
     <h2>Compras</h2>
-    <p>El desbloqueo del juego completo lo gestiona por completo Apple a través del App Store. Nunca vemos tus datos de pago. Apple solo le informa a la app si se compró o no el desbloqueo.</p>
+    <p>El desbloqueo del juego completo lo gestiona por completo Apple a través del App Store, o Google a través de Google Play. Nunca vemos tus datos de pago. La tienda solo le informa a la app si se compró o no el desbloqueo.</p>
 
     <h2>Lo que nunca hacemos</h2>
     <p>No mostramos anuncios, no vendemos datos, no usamos identificadores publicitarios, no te rastreamos en otras apps ni sitios web, y no te pedimos acceso a tus contactos, fotos, ubicación, cámara ni micrófono.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Ayuda con {app}: cómo se juega Yatzy y el modo Arcoíris, cómo restaurar tu compra y cómo comunicarte con nosotros."
   intro: "¿Algo no funciona o tienes una duda sobre las reglas? Aquí abajo encontrarás la mayoría de las respuestas. Si no está la tuya, escríbenos y te responderemos lo antes posible."
   contact_title: Contacto
-  contact_body: "Envíanos un correo y cuéntanos qué iPhone y qué versión de iOS usas. Una captura de pantalla también nos ayuda."
+  contact_body: "Envíanos un correo y cuéntanos qué dispositivo usas y qué versión de sistema tiene, como iOS, macOS o Android. Una captura de pantalla también nos ayuda."
   contact_cta: Escribir a soporte
   contact_pending: "Antes del lanzamiento agregaremos aquí una dirección de correo de soporte."
   restore_title: Restaurar tu compra
-  restore_body: "En un iPhone nuevo o restablecido, abre {app}, abre el menú y toca Restaurar compra. Asegúrate de haber iniciado sesión con la Cuenta de Apple con la que hiciste la compra."
+  restore_body: "En un dispositivo nuevo o restablecido, abre {app}, abre el menú y toca Restaurar compra. Asegúrate de haber iniciado sesión con la Cuenta de Apple o la cuenta de Google con la que hiciste la compra."
   rules_title: Las reglas
   rules_body: "En cada turno puedes tirar hasta tres veces. Entre un tiro y otro, guarda los dados que quieras y vuelve a tirar el resto. Después anota tus dados en una casilla vacía, aunque eso signifique un cero. Cuando todas las casillas están llenas, gana el total más alto. Junta 63 o más en la fila superior para ganar un bono de 35 puntos; además, cada Yatzy extra después del primero de 50 vale 100 puntos más."
   rules_rainbow: "El modo Arcoíris agrega Rojo, Verde, Azul, Full House de Color y Yatzy de Color. En la app, mantén presionada cualquier casilla para ver su regla."

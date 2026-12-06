@@ -397,14 +397,6 @@
   board.querySelector('[data-new-game]').addEventListener('click', function () { newGame(); rollBtn.focus(); });
   felt.addEventListener('click', function (e) { if (e.target === felt || e.target.closest('.felt__seal, .felt__hint')) { if (!state.rolled) roll(); } });
 
-  /* Flick up on the felt to throw, as in the app. */
-  var flickStart = null;
-  felt.addEventListener('pointerdown', function (e) { flickStart = { y: e.clientY, t: Date.now() }; });
-  felt.addEventListener('pointerup', function (e) {
-    if (flickStart && flickStart.y - e.clientY > 40 && Date.now() - flickStart.t < 500 && !rollBtn.disabled) roll();
-    flickStart = null;
-  });
-
   var resizeTimer;
   window.addEventListener('resize', function () { clearTimeout(resizeTimer); resizeTimer = setTimeout(relayout, 80); });
 
