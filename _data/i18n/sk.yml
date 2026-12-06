@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: Skutočné kocky, skutočná fyzika
       body: "Kocky letia, odrážajú sa od mantinelov, narážajú do seba a nakoniec sa zastavia. Počíta sa tá stena, ktorá skončí navrchu."
-    - icon: flick
-      title: Švihnite a hoďte
-      body: "Švihnutím prsta nahor po stole hodíte, alebo ťuknite na Hodiť. Ťuknutím na kocku ju odložíte do priehradky, ďalším ťuknutím ju vrátite späť."
+    - icon: keep
+      title: "Nechajte si, čo chcete"
+      body: "Hoďte ťuknutím na Hodiť. Ťuknutím na kocku ju odložíte do priehradky, ďalším ťuknutím ju vrátite späť. Potom so zvyškom hoďte znova, celkovo až trikrát za ťah."
     - icon: sound
       title: Zvuk, ktorý cítite
-      body: "Každé cvaknutie aj tlmený dopad na súkno zodpovedá tomu, do čoho a ako silno kocka narazila, a sprevádza ich zodpovedajúca haptická odozva. Žiadne nahraté slučky."
+      body: "Každé cvaknutie aj tlmený dopad na súkno zodpovedá tomu, do čoho a ako silno kocka narazila, a na iPhone a iPade ich sprevádza zodpovedajúca haptická odozva. Žiadne nahraté slučky."
     - icon: scorebook
       title: Kniha skóre, ktorá myslí dopredu
       body: "Každé voľné políčko zlatom ukazuje, koľko bodov by vaše kocky dali práve teraz. Vyberte políčko a ďalším ťuknutím voľbu potvrďte. Podržaním prsta na ktoromkoľvek políčku zobrazíte jeho pravidlo."

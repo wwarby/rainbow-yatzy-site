@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: "De vrais dés, une vraie physique"
       body: "Les dés sont lancés, rebondissent sur les bandes, s’entrechoquent puis s’immobilisent. La face qui se retrouve sur le dessus est celle que vous inscrivez."
-    - icon: flick
-      title: "Glissez pour lancer"
-      body: "Glissez vers le haut sur la table pour lancer, ou touchez Lancer. Touchez un dé pour le mettre de côté dans le support, et touchez-le de nouveau pour le remettre en jeu."
+    - icon: keep
+      title: "Gardez ce qui vous plaît"
+      body: "Touchez Lancer pour lancer les dés. Touchez un dé pour le mettre de côté dans le support, et touchez-le de nouveau pour le remettre en jeu. Relancez ensuite les autres, jusqu’à trois lancers par tour."
     - icon: sound
       title: "Un son qui se ressent"
-      body: "Chaque cliquetis, chaque bruit sourd sur le feutre correspond à ce que chaque dé a frappé et à la force du coup, avec une rétroaction haptique assortie. Aucun son enregistré qui tourne en boucle."
+      body: "Chaque cliquetis, chaque bruit sourd sur le feutre correspond à ce que chaque dé a frappé et à la force du coup, avec une rétroaction haptique assortie sur iPhone et iPad. Aucun son enregistré qui tourne en boucle."
     - icon: scorebook
       title: "Un carnet de pointage qui voit plus loin"
       body: "Chaque case libre affiche en doré ce que vos dés donneraient à l’instant. Choisissez une case, puis touchez-la de nouveau pour confirmer. Maintenez le doigt sur une case pour afficher sa règle."

@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: Päris täringud, päris füüsika
       body: "Täringud lendavad, põrkavad äärtelt, kolksatavad üksteise vastu ja jäävad paigale. Pealmine tahk on see, mille eest punkte saad."
-    - icon: flick
-      title: Viska libistades
-      body: "Libista laual üles, et visata, või puuduta Veereta. Puuduta täringut, et panna see hoidikusse, ja puuduta uuesti, et see tagasi panna."
+    - icon: keep
+      title: "Hoia alles, mis meeldib"
+      body: "Viskamiseks puuduta Veereta. Puuduta täringut, et panna see hoidikusse, ja puuduta uuesti, et see tagasi panna. Seejärel viska ülejäänud uuesti, kuni kolm viset käigu kohta."
     - icon: sound
       title: Heli, mida tunned
-      body: "Iga klõbin ja pehme mütsatus kalevil vastab sellele, mida täring tabas ja kui kõvasti, ning sobiv vibratsioon käib kaasas. Salvestatud korduvaid helisid ei ole."
+      body: "Iga klõbin ja pehme mütsatus kalevil vastab sellele, mida täring tabas ja kui kõvasti, ning iPhone'is ja iPadis käib kaasas sobiv vibratsioon. Salvestatud korduvaid helisid ei ole."
     - icon: scorebook
       title: Punktivihik, mis mõtleb ette
       body: "Igas vabas lahtris näed kullaga, mitu punkti su täringud kohe annaksid. Vali lahter ja puuduta kinnitamiseks uuesti. Hoia mis tahes lahtrit all, et näha selle reeglit."

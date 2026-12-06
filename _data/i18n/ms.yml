@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: Dadu sebenar, fizik sebenar
       body: "Dadu dibaling, melantun dari tepi meja, berlaga sesama sendiri dan kemudian berhenti. Muka yang berada di atas itulah yang anda catat."
-    - icon: flick
-      title: Jentik untuk membaling
-      body: "Leret ke atas di meja untuk membaling, atau ketik Baling. Ketik dadu untuk menyimpannya di rak, dan ketik sekali lagi untuk mengembalikannya."
+    - icon: keep
+      title: "Simpan yang anda suka"
+      body: "Ketik Baling untuk membaling. Ketik dadu untuk menyimpannya di rak, dan ketik sekali lagi untuk mengembalikannya. Kemudian baling selebihnya, sehingga tiga kali setiap giliran."
     - icon: sound
       title: Bunyi yang boleh dirasa
-      body: "Setiap bunyi ketak dan debuk di atas felt dihasilkan mengikut apa yang dilanggar oleh setiap dadu dan sekuat mana, dengan haptik yang sepadan. Tiada rakaman yang diulang-ulang."
+      body: "Setiap bunyi ketak dan debuk di atas felt dihasilkan mengikut apa yang dilanggar oleh setiap dadu dan sekuat mana, dengan haptik yang sepadan pada iPhone dan iPad. Tiada rakaman yang diulang-ulang."
     - icon: scorebook
       title: Buku skor yang berfikir ke hadapan
       body: "Setiap petak kosong menunjukkan skor yang akan diperoleh dadu anda pada saat itu, dalam warna emas. Pilih petak, kemudian ketik sekali lagi untuk mengesahkan. Tekan lama mana-mana petak untuk melihat peraturannya."

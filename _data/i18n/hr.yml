@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: Prave kockice, prava fizika
       body: "Kockice lete, odbijaju se od rubova, sudaraju jedna s drugom i umiruju se. Boduje se strana koja završi gore."
-    - icon: flick
-      title: Povucite za bacanje
-      body: "Povucite prstom prema gore po stolu za bacanje ili dodirnite Baci. Dodirnite kockicu da je spremite na stalak, a ponovnim dodirom vratite je u igru."
+    - icon: keep
+      title: "Zadržite što želite"
+      body: "Dodirnite Baci za bacanje. Dodirnite kockicu da je spremite na stalak, a ponovnim dodirom vratite je u igru. Zatim ponovno bacite ostale, do tri bacanja po potezu."
     - icon: sound
       title: Zvuk koji osjetite
-      body: "Svaki klik i tupi udarac o čohu odgovara onome u što je kockica udarila i koliko snažno, uz usklađenu haptičku povratnu informaciju. Nema snimljenih petlji."
+      body: "Svaki klik i tupi udarac o čohu odgovara onome u što je kockica udarila i koliko snažno, uz usklađenu haptičku povratnu informaciju na iPhoneu i iPadu. Nema snimljenih petlji."
     - icon: scorebook
       title: Bilježnica koja misli unaprijed
       body: "Svako slobodno polje zlatnim brojkama pokazuje koliko bi bodova vaše kockice donijele upravo sada. Odaberite polje, a zatim ga ponovno dodirnite za potvrdu. Zadržite prst na bilo kojem polju da vidite njegovo pravilo."

@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: "Regte dobbelstene, regte fisika"
       body: "Die dobbelstene word gegooi, bons teen die rande, stamp teen mekaar en kom tot rus. Die kant wat bo land, is die een wat tel."
-    - icon: flick
-      title: "Flik om te gooi"
-      body: "Flik op oor die tafel om te gooi, of tik op Gooi. Tik op ’n dobbelsteen om dit in die rak te hou, en tik weer om dit terug te sit."
+    - icon: keep
+      title: "Hou wat jy wil"
+      body: "Tik op Gooi om die dobbelstene te gooi. Tik op ’n dobbelsteen om dit in die rak te hou, en tik weer om dit terug te sit. Gooi dan die res, tot drie keer per beurt."
     - icon: sound
       title: "Klank wat jy kan voel"
-      body: "Elke klak en dowwe slag op die vilt pas by wat elke dobbelsteen getref het en hoe hard, met haptiese terugvoer wat daarby pas. Geen opgeneemde klanklusse nie."
+      body: "Elke klak en dowwe slag op die vilt pas by wat elke dobbelsteen getref het en hoe hard, met haptiese terugvoer wat daarby pas op iPhone en iPad. Geen opgeneemde klanklusse nie."
     - icon: scorebook
       title: "’n Puntboek wat vooruit dink"
       body: "Elke oop blokkie wys in goud hoeveel jou dobbelstene nou sou tel. Kies ’n blokkie en tik weer om te bevestig. Druk en hou enige blokkie om sy reël te sien."

@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: Īsti kauliņi, īsta fizika
       body: "Kauliņi lido, atsitas pret malām, saduras cits ar citu un apstājas. Punktus saņemat par to skaldni, kas paliek augšā."
-    - icon: flick
-      title: Pavelciet, lai mestu
-      body: "Pavelciet pa galdu uz augšu, lai mestu, vai pieskarieties Mest. Pieskarieties kauliņam, lai noliktu to statīvā, un pieskarieties vēlreiz, lai to atgrieztu."
+    - icon: keep
+      title: "Paturiet, ko vēlaties"
+      body: "Pieskarieties Mest, lai mestu. Pieskarieties kauliņam, lai noliktu to statīvā, un pieskarieties vēlreiz, lai to atgrieztu. Pēc tam metiet pārējos vēlreiz – līdz trim metieniem gājienā."
     - icon: sound
       title: Skaņa, ko var sajust
-      body: "Katrs klikšķis un dobjais būkšķis uz filca atbilst tam, kam kauliņš trāpīja un cik stipri, un to papildina atbilstoša vibrācija. Nekādu ierakstītu skaņu cilpu."
+      body: "Katrs klikšķis un dobjais būkšķis uz filca atbilst tam, kam kauliņš trāpīja un cik stipri, un iPhone un iPad ierīcēs to papildina atbilstoša vibrācija. Nekādu ierakstītu skaņu cilpu."
     - icon: scorebook
       title: Punktu grāmata, kas domā uz priekšu
       body: "Katrā brīvajā lauciņā zeltā redzams, cik punktu jūsu kauliņi dotu tieši tagad. Izvēlieties lauciņu un pieskarieties vēlreiz, lai apstiprinātu. Turiet nospiestu jebkuru lauciņu, lai redzētu tā noteikumu."

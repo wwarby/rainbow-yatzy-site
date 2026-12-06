@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: Dados de verdade, física de verdade
       body: "Os dados são lançados, quicam nas bordas, batem uns nos outros e param. A face que fica para cima é a que conta."
-    - icon: flick
-      title: Deslize para lançar
-      body: "Deslize para cima na mesa para lançar, ou toque em Jogar. Toque em um dado para guardá-lo na bandeja e toque de novo para devolvê-lo à mesa."
+    - icon: keep
+      title: "Guarde o que quiser"
+      body: "Toque em Jogar para lançar. Toque em um dado para guardá-lo na bandeja e toque de novo para devolvê-lo à mesa. Depois jogue o resto, até três jogadas por vez."
     - icon: sound
       title: Um som que dá para sentir
-      body: "Cada estalo e cada batida abafada no feltro é gerado de acordo com o que cada dado atingiu e com que força, com vibração tátil combinando. Nada de sons gravados em loop."
+      body: "Cada estalo e cada batida abafada no feltro é gerado de acordo com o que cada dado atingiu e com que força, com vibração tátil combinando no iPhone e no iPad. Nada de sons gravados em loop."
     - icon: scorebook
       title: Uma caderneta que pensa à frente
       body: "Cada casa livre mostra em dourado quanto os seus dados valeriam naquele momento. Escolha uma casa e toque de novo para confirmar. Toque e mantenha pressionada qualquer casa para ver a regra dela."

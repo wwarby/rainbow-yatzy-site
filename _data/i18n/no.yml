@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: "Ekte terninger, ekte fysikk"
       body: "Terningene kastes, spretter mot vantet, dunker borti hverandre og blir liggende. Siden som havner øverst, er den som teller."
-    - icon: flick
-      title: "Sveip for å kaste"
-      body: "Sveip opp på bordet for å kaste, eller trykk på Kast. Trykk på en terning for å legge den i stativet, og trykk igjen for å legge den tilbake."
+    - icon: keep
+      title: "Behold det du vil"
+      body: "Trykk på Kast for å kaste. Trykk på en terning for å legge den i stativet, og trykk igjen for å legge den tilbake. Kast så resten på nytt, opptil tre kast per tur."
     - icon: sound
       title: "Lyd du kan kjenne"
-      body: "Hvert klikk og hvert dumpe dunk i filten er tilpasset det terningen traff og hvor hardt, med haptikk som passer. Det finnes ingen innspilte looper."
+      body: "Hvert klikk og hvert dumpe dunk i filten er tilpasset det terningen traff og hvor hardt, med haptikk som passer på iPhone og iPad. Det finnes ingen innspilte looper."
     - icon: scorebook
       title: "En poengbok som tenker fremover"
       body: "Hver åpne rute viser med gull hva terningene dine ville gitt akkurat nå. Velg en rute, og trykk igjen for å bekrefte. Hold fingeren på en rute for å se regelen."

@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: "Echte Würfel, echte Physik"
       body: "Die Würfel fliegen über den Tisch, prallen von der Bande ab, stoßen aneinander und kommen zur Ruhe. Die Seite, die oben liegt, ist die, die zählt."
-    - icon: flick
-      title: "Zum Werfen wischen"
-      body: "Wische auf dem Tisch nach oben, um zu werfen, oder tippe auf Würfeln. Tippe einen Würfel an, um ihn in die Ablage zu legen, und tippe ihn noch einmal an, um ihn zurückzulegen."
+    - icon: keep
+      title: "Behalte, was dir gefällt"
+      body: "Tippe auf Würfeln, um zu werfen. Tippe einen Würfel an, um ihn in die Ablage zu legen, und tippe ihn noch einmal an, um ihn zurückzulegen. Dann würfle mit dem Rest erneut, bis zu dreimal pro Zug."
     - icon: sound
       title: "Klang, den man spürt"
-      body: "Jedes Klackern und jeder dumpfe Aufprall auf dem Filz passt genau dazu, was ein Würfel getroffen hat und wie hart, mit passendem haptischem Feedback. Vorgefertigte Sound-Schleifen gibt es nicht."
+      body: "Jedes Klackern und jeder dumpfe Aufprall auf dem Filz passt genau dazu, was ein Würfel getroffen hat und wie hart, auf iPhone und iPad mit passendem haptischem Feedback. Vorgefertigte Sound-Schleifen gibt es nicht."
     - icon: scorebook
       title: "Ein Punktebuch, das mitdenkt"
       body: "Jedes offene Feld zeigt dir in Gold, was deine Würfel dort gerade bringen würden. Wähle ein Feld und tippe zum Bestätigen noch einmal. Halte ein Feld gedrückt, um seine Regel zu sehen."

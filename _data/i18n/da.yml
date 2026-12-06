@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: "Ægte terninger, ægte fysik"
       body: "Terningerne bliver kastet, preller af kanten, støder ind i hinanden og falder til ro. Den side, der lander øverst, er den, der tæller."
-    - icon: flick
-      title: "Svirp for at kaste"
-      body: "Svirp opad på bordet for at kaste, eller tryk på Slå. Tryk på en terning for at lægge den i holderen, og tryk igen for at lægge den tilbage."
+    - icon: keep
+      title: "Behold det, du vil"
+      body: "Tryk på Slå for at kaste terningerne. Tryk på en terning for at lægge den i holderen, og tryk igen for at lægge den tilbage. Slå derefter med resten, op til tre slag pr. tur."
     - icon: sound
       title: "Lyd, du kan mærke"
-      body: "Hvert klik og hvert dumpt bump på filten passer til, hvad hver terning ramte, og hvor hårdt, med haptisk feedback, der matcher. Der er ingen indspillede loops."
+      body: "Hvert klik og hvert dumpt bump på filten passer til, hvad hver terning ramte, og hvor hårdt, med haptisk feedback, der matcher, på iPhone og iPad. Der er ingen indspillede loops."
     - icon: scorebook
       title: "En pointbog, der tænker fremad"
       body: "Hvert åbent felt viser med guld, hvad dine terninger ville give lige nu. Vælg et felt, og tryk igen for at bekræfte. Hold fingeren på et felt for at se reglen."

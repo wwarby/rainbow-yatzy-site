@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: Dadu nyata, fisika nyata
       body: "Dadu dilempar, memantul di tepi meja, saling bertabrakan, lalu berhenti. Sisi yang menghadap ke atas itulah yang kamu catat."
-    - icon: flick
-      title: Jentik untuk melempar
-      body: "Geser ke atas di meja untuk melempar, atau ketuk Lempar. Ketuk dadu untuk menyimpannya di rak, dan ketuk lagi untuk mengembalikannya."
+    - icon: keep
+      title: "Simpan yang kamu suka"
+      body: "Ketuk Lempar untuk melempar. Ketuk dadu untuk menyimpannya di rak, dan ketuk lagi untuk mengembalikannya. Lalu lempar sisanya, hingga tiga kali per giliran."
     - icon: sound
       title: Suara yang terasa
-      body: "Setiap bunyi klak dan dentum di atas felt dibuat sesuai benda yang ditabrak dadu dan seberapa keras, lengkap dengan getaran haptik yang serasi. Tidak ada rekaman yang diputar berulang."
+      body: "Setiap bunyi klak dan dentum di atas felt dibuat sesuai benda yang ditabrak dadu dan seberapa keras, lengkap dengan getaran haptik yang serasi di iPhone dan iPad. Tidak ada rekaman yang diputar berulang."
     - icon: scorebook
       title: Buku skor yang berpikir ke depan
       body: "Setiap kotak kosong menampilkan skor yang akan didapat dadumu saat ini, dalam warna emas. Pilih kotak, lalu ketuk lagi untuk konfirmasi. Tekan lama kotak mana pun untuk melihat aturannya."

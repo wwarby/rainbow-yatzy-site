@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: "Daus reals, física real"
       body: "Els daus surten llançats, reboten a les vores, xoquen entre ells i s’aturen. La cara que queda a dalt és la que puntues."
-    - icon: flick
-      title: "Llisca per tirar"
-      body: "Llisca amunt sobre la taula per tirar, o toca Tira. Toca un dau per guardar-lo al suport, i torna’l a tocar per tornar-lo a la partida."
+    - icon: keep
+      title: "Guarda el que vulguis"
+      body: "Toca Tira per llançar els daus. Toca un dau per guardar-lo al suport, i torna’l a tocar per tornar-lo a la partida. Després torna a tirar la resta, fins a tres tirades per torn."
     - icon: sound
       title: "Un so que se sent a la pell"
-      body: "Cada cop sec i cada impacte sord sobre el feltre s’ajusta al que ha tocat cada dau i a la força del xoc, amb una resposta hàptica a joc. No hi ha cap so enregistrat en bucle."
+      body: "Cada cop sec i cada impacte sord sobre el feltre s’ajusta al que ha tocat cada dau i a la força del xoc, amb una resposta hàptica a joc a l’iPhone i a l’iPad. No hi ha cap so enregistrat en bucle."
     - icon: scorebook
       title: "Una llibreta que pensa per endavant"
       body: "Cada casella lliure mostra en daurat quants punts et donarien ara mateix els daus. Tria una casella i torna-la a tocar per confirmar. Mantén premuda qualsevol casella per veure’n la regla."

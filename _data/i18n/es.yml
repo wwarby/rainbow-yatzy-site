@@ -114,12 +114,12 @@ features:
     - icon: physics
       title: Dados de verdad, física de verdad
       body: "Los dados salen despedidos, rebotan en las bandas, chocan entre sí y se detienen. La cara que queda arriba es la que puntúa."
-    - icon: flick
-      title: Desliza para lanzar
-      body: "Desliza hacia arriba sobre la mesa para lanzar, o toca Tirar. Toca un dado para guardarlo en la bandeja y vuelve a tocarlo para devolverlo a la mesa."
+    - icon: keep
+      title: "Guarda lo que quieras"
+      body: "Toca Tirar para lanzar. Toca un dado para guardarlo en la bandeja y vuelve a tocarlo para devolverlo a la mesa. Luego vuelve a tirar el resto, hasta tres tiradas por turno."
     - icon: sound
       title: Un sonido que se siente
-      body: "Cada chasquido y cada golpe sordo sobre el tapete se genera según lo que ha golpeado cada dado y con qué fuerza, con una vibración háptica a juego. No hay sonidos grabados en bucle."
+      body: "Cada chasquido y cada golpe sordo sobre el tapete se genera según lo que ha golpeado cada dado y con qué fuerza, con una vibración háptica a juego en iPhone y iPad. No hay sonidos grabados en bucle."
     - icon: scorebook
       title: Una libreta que va un paso por delante
       body: "Cada casilla libre te muestra en dorado lo que puntuarían tus dados en ese momento. Elige una casilla y vuelve a tocarla para confirmar. Mantén pulsada cualquier casilla para ver su regla."
