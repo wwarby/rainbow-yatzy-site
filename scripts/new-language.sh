@@ -16,10 +16,10 @@ for page in home privacy support; do
     support) dir="$slug/support"; suffix='support/'; layout=page ;;
   esac
   if [ "$page" = home ]; then
-    printf -- '---\nlayout: %s\nlang: %s\nkey: %s\npath_suffix: %s\n---\n' "$layout" "$code" "$page" "$suffix" > "$dir/index.html"
+    printf -- '---\nlayout: %s\nlang: "%s"\nkey: %s\npath_suffix: %s\n---\n' "$layout" "$code" "$page" "$suffix" > "$dir/index.html"
   else
     # Privacy and support bodies are shared with English: copy the body, change the front matter.
-    sed -e "s/^lang: en$/lang: $code/" "${page}/index.html" > "$dir/index.html"
+    sed -e "s/^lang: en$/lang: \"$code\"/" "${page}/index.html" > "$dir/index.html"
   fi
 done
 [ -f "_data/i18n/$code.yml" ] || cp _data/i18n/en.yml "_data/i18n/$code.yml"
