@@ -161,6 +161,7 @@ button { font: inherit; color: inherit; }
 .btn--ghost { color: var(--ivory); background: rgb(36 23 15 / .55); box-shadow: inset 0 0 0 1px rgb(227 189 110 / .35); }
 .btn--ghost:hover { color: var(--brass-light); box-shadow: inset 0 0 0 1px rgb(227 189 110 / .7); }
 
+.store-badges { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: inherit; gap: 12px; }
 .store-badge { display: inline-block; border-radius: 12px; transition: transform .2s var(--ease); }
 .store-badge img { height: 56px; width: auto; }
 .store-badge:hover { transform: translateY(-1px); }

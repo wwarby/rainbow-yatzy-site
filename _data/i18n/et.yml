@@ -2,10 +2,10 @@
 
 meta:
   locale: et_EE
-  title: "{app}: tasuta Yatzy täringumäng iPhone'ile"
-  description: "Mängi Yatzyt iPhone'is päris 3D-täringutega: klassikalised reeglid ja värvikas Vikerkaare režiim. Arvuti või sõprade vastu. Tasuta, võrguta, reklaamideta."
+  title: "{app}: tasuta Yatzy täringumäng iPhone'ile ja Androidile"
+  description: "Mängi Yatzyt iPhone'is ja Androidis päris 3D-täringutega: klassikalised reeglid ja värvikas Vikerkaare režiim. Arvuti või sõprade vastu. Tasuta, võrguta, reklaamideta."
   og_title: "{app} · Viis täringut. Kolm värvi. Üks täiuslik vise."
-  og_description: "Klassikaline Yatzy täringumäng luksuslikul mängulaual, nüüd värvika vimkaga. Tasuta iPhone'ile, reklaamideta, üks makse avab kõik."
+  og_description: "Klassikaline Yatzy täringumäng luksuslikul mängulaual, nüüd värvika vimkaga. Tasuta iPhone'ile ja Androidile, reklaamideta, üks makse avab kõik."
   og_image_alt: "Punased, rohelised ja sinised täringud pähklipuust ja kalevikattega mängulaual nahkköites punktivihiku kõrval"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: "Laadi alla App Store'ist"
-  platform: "iPhone'ile"
+  play_badge_alt: Laadige alla Google Playst
+  platform: "iPhone'ile ja Androidile"
   language: Keel
 
 hero:
   eyebrow: Yatzy täringumäng nii ilusana kui kunagi varem
   tagline: Viis täringut. Kolm värvi. Üks täiuslik vise.
-  lede: "Yatzy iPhone'ile, mängitud luksuslikul mängulaual. Läikivad lakitud täringud veerevad üle pähklipuu ja kalevi ning su punktid kirjutatakse kullaga nahkköites punktivihikusse. Mängi klassikalist Yatzyt või vali <em>Vikerkaar</em>, kus iga täring langeb lisaks punase, rohelise või sinisena."
+  lede: "Yatzy iPhone'ile ja Androidile, mängitud luksuslikul mängulaual. Läikivad lakitud täringud veerevad üle pähklipuu ja kalevi ning su punktid kirjutatakse kullaga nahkköites punktivihikusse. Mängi klassikalist Yatzyt või vali <em>Vikerkaar</em>, kus iga täring langeb lisaks punase, rohelise või sinisena."
   free_note: "Mängi tasuta · Üks ost avab kõik"
   screenshot_alt: "Mäng käib: punktivihik üleval, täringud keset kalevit ja kaks hoitud täringut hoidikus"
   scroll: Proovi üht käiku
@@ -162,7 +163,7 @@ pricing:
     - Reklaame pole. Ei praegu ega kunagi.
     - Ei mingeid tellimusi ega aastapakette.
     - Ei münte, kalliskive, energiat ega üllatuskaste.
-  price_note: "App Store näitab enne ostu hinda sinu oma valuutas."
+  price_note: "App Store ja Google Play näitavad enne ostu hinda sinu oma valuutas."
 
 faq:
   eyebrow: Küsimused
@@ -171,13 +172,13 @@ faq:
     - q: Kas see on tõesti tasuta?
       a: "Jah. Tasuta versioonis on mõlemad mängurežiimid ja kõik funktsioonid. Piiranguks on {free_players} mängijat ja {free_games} mängu päevas. Kummaski versioonis pole reklaame."
     - q: Mida täismäng avab?
-      a: "Piiramatult mänge ja kuni neli mängijat nii kauaks, kui rakendus sul on. See on üks rakendusesisene ost, mitte tellimus, ja tulevased uuendused on hinna sees. App Store näitab hinda sinu valuutas."
+      a: "Piiramatult mänge ja kuni neli mängijat nii kauaks, kui rakendus sul on. See on üks rakendusesisene ost, mitte tellimus, ja tulevased uuendused on hinna sees. App Store ja Google Play näitavad hinda sinu valuutas."
     - q: Kuidas mängida Yatzyt?
       a: "Igal käigul viskad viit täringut kuni kolm korda ja võid viskede vahel hoida neid, mida soovid. Seejärel kirjutad täringute punktid punktilehe ühte tühja lahtrisse, näiteks täismaja, rida või Yatzy (viis ühesugust). Kui kõik lahtrid on täis, võidab suurim summa."
     - q: Mis vahe on klassikalisel Yatzyl ja Vikerkaarel?
       a: "Klassikaline on tuttav 13-vooruline mäng viie elevandiluuvärvi täringuga. Vikerkaares langeb iga täring lisaks punase, rohelise või sinisena ning viis lisalahtrit annavad punkte värvide eest: Punane, Roheline, Sinine, Värviline täismaja ja Värviline Yatzy. Mäng kestab 18 vooru."
-    - q: Ostsin mängu teises iPhone'is. Kas pean uuesti maksma?
-      a: "Ei. Ava {app}, olles sisse logitud sama Apple'i kontoga, ja puuduta Taasta ost. Täismäng avaneb kohe uuesti."
+    - q: Ostsin mängu teises telefonis. Kas pean uuesti maksma?
+      a: "Ei. Ava {app}, olles sisse logitud sama Apple'i kontoga (iPhone'is) või Google'i kontoga (Androidis), ja puuduta Taasta ost. Täismäng avaneb kohe uuesti. iPhone'is tehtud ost ei kehti Androidis ega vastupidi."
     - q: Kuidas vikerkaaretäringud töötavad?
       a: "Vikerkaare režiimis langeb iga täring igal viskel juhuslikult punase, rohelise või sinisena, igaüks võrdse tõenäosusega. Värv ei ole numbriga seotud, nii et punane kuus on sama tõenäoline kui sinine kuus."
     - q: Kas saab mängida arvuti vastu?
@@ -185,7 +186,7 @@ faq:
     - q: Kas saab mängida ilma internetita?
       a: "Jah. {app} töötab täielikult ilma võrguühenduseta ja kontot pole vaja."
     - q: Millistes seadmetes see töötab?
-      a: "iPhone'is, kus on iOS 18 või uuem. Androidi versiooni pole."
+      a: "iPhone'is, kus on iOS 18 või uuem, ning Android-telefonides ja -tahvelarvutites, kus on Android 8 või uuem."
     - q: Milliseid andmeid te kogute?
       a: "Väga vähe ja mitte midagi, mis sind tuvastaks: anonüümseid krahhiaruandeid, et saaksime vigu parandada, ja anonüümseid loendusi näiteks mängitud mängude kohta, et saaksime mängu paremaks teha. Reklaame ega jälgimist ei ole."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Võta istet
-  body: "Laud on valmis. Laadi {app} tasuta oma iPhone'i ja vaata, kui kaua läheb, enne kui viskad oma esimese värvilise Yatzy."
+  body: "Laud on valmis. Laadi {app} tasuta oma iPhone'i või Android-seadmesse ja vaata, kui kaua läheb, enne kui viskad oma esimese värvilise Yatzy."
 
 footer:
   privacy: Privaatsus
@@ -201,7 +202,7 @@ footer:
   more_by: "Veel arendajalt {developer}"
   language: Keel
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple'i logo ja iPhone on ettevõtte Apple Inc. kaubamärgid, mis on registreeritud USA-s ja teistes riikides. App Store on ettevõtte Apple Inc. teenindusmärk."
+  trademark: "Apple, Apple'i logo ja iPhone on ettevõtte Apple Inc. kaubamärgid, mis on registreeritud USA-s ja teistes riikides. App Store on ettevõtte Apple Inc. teenindusmärk. Google Play ja Google Play logo on ettevõtte Google LLC kaubamärgid."
 
 privacy:
   title: Privaatsuspoliitika
@@ -214,16 +215,16 @@ privacy:
     <p>{app} on loonud {developer}, sõltumatu arendaja Ühendkuningriigist, kes on siin kirjeldatud väheste andmete vastutav töötleja.</p>
 
     <h2>Mis jääb sinu seadmesse</h2>
-    <p>Sinu pooleli olevad mängud, mängijate nimed, tulemused, võitude arvestus ja seaded salvestatakse ainult sinu iPhone'i. Meie ei näe neid kunagi.</p>
+    <p>Sinu pooleli olevad mängud, mängijate nimed, tulemused, võitude arvestus ja seaded salvestatakse ainult sinu seadmesse. Meie ei näe neid kunagi.</p>
 
     <h2>Krahhi- ja veaaruanded</h2>
-    <p>Kui {app} jookseb kokku või tekib viga, saadab rakendus aruande meie veajälgimisteenusele <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Aruanne sisaldab ainult tehnilisi andmeid: mis koodis valesti läks, rakenduse versiooni, sinu iPhone'i mudelit, iOS-i versiooni ja keelt. See ei sisalda sinu nime, mängijate nimesid, sinu Apple'i kontot, asukohta ega reklaamitunnust. Kasutame neid aruandeid ainult vigade leidmiseks ja parandamiseks ning säilitame neid kõige rohkem 90 päeva.</p>
+    <p>Kui {app} jookseb kokku või tekib viga, saadab rakendus aruande meie veajälgimisteenusele <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Aruanne sisaldab ainult tehnilisi andmeid: mis koodis valesti läks, rakenduse versiooni, sinu seadme mudelit, iOS-i või Androidi versiooni ja keelt. See ei sisalda sinu nime, mängijate nimesid, sinu Apple'i või Google'i kontot, asukohta ega reklaamitunnust. Kasutame neid aruandeid ainult vigade leidmiseks ja parandamiseks ning säilitame neid kõige rohkem 90 päeva.</p>
 
     <h2>Kasutusstatistika</h2>
-    <p>Et teada saada, millised mängu osad inimestele meeldivad, loendab {app} anonüümseid sündmusi, näiteks mängu alustamist või lõpetamist, mängurežiimi ja mängijate arvu. Kasutame teenust <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Saksamaa) – privaatsust esikohale seadvat analüütikateenust, mis on ehitatud nii, et see ei saa kedagi tuvastada. Seadme- või kasutajatunnuse asemel saab teenus juhusliku väärtuse, mis soolatakse ja räsitakse sinu iPhone'is, nii et seda ei saa sinuni tagasi jälgida, ning teenus ei salvesta IP-aadresse. Loendusi ei kasutata reklaamiks, neid ei kombineerita muude andmetega ega jagata kellegi teisega.</p>
+    <p>Et teada saada, millised mängu osad inimestele meeldivad, loendab {app} anonüümseid sündmusi, näiteks mängu alustamist või lõpetamist, mängurežiimi ja mängijate arvu. Kasutame teenust <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Saksamaa) – privaatsust esikohale seadvat analüütikateenust, mis on ehitatud nii, et see ei saa kedagi tuvastada. Seadme- või kasutajatunnuse asemel saab teenus juhusliku väärtuse, mis soolatakse ja räsitakse sinu seadmes, nii et seda ei saa sinuni tagasi jälgida, ning teenus ei salvesta IP-aadresse. Loendusi ei kasutata reklaamiks, neid ei kombineerita muude andmetega ega jagata kellegi teisega.</p>
 
     <h2>Ostud</h2>
-    <p>Täismängu avamist haldab täielikult Apple App Store'i kaudu. Me ei näe kunagi sinu makseandmeid. Apple teatab rakendusele ainult seda, kas täismäng on ostetud.</p>
+    <p>Täismängu avamist haldab iPhone'is täielikult Apple App Store'i kaudu ja Androidis Google Google Play kaudu. Me ei näe kunagi sinu makseandmeid. Pood teatab rakendusele ainult seda, kas täismäng on ostetud.</p>
 
     <h2>Mida me kunagi ei tee</h2>
     <p>Me ei näita reklaame, ei müü andmeid, ei kasuta reklaamitunnuseid, ei jälgi sind teistes rakendustes ega veebisaitidel ega küsi juurdepääsu sinu kontaktidele, fotodele, asukohale, kaamerale ega mikrofonile.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Abi {app} kohta: kuidas mängida Yatzyt ja Vikerkaare režiimi, kuidas ostu taastada ja kuidas meiega ühendust võtta."
   intro: "Midagi ei tööta või on küsimus reeglite kohta? Enamik vastuseid on allpool. Kui sinu oma seal pole, võta ühendust ja vastame nii kiiresti kui võimalik."
   contact_title: Võta ühendust
-  contact_body: "Kirjuta meile ja anna teada, millist iPhone'i ja iOS-i versiooni kasutad. Ekraanipilt aitab samuti."
+  contact_body: "Kirjuta meile ja anna teada, millist telefoni ja iOS-i või Androidi versiooni kasutad. Ekraanipilt aitab samuti."
   contact_cta: Kirjuta toele
   contact_pending: "Toe e-posti aadress lisatakse siia enne avaldamist."
   restore_title: Ostu taastamine
-  restore_body: "Ava uues või lähtestatud iPhone'is {app}, ava menüü ja puuduta Taasta ost. Veendu, et oled sisse logitud sama Apple'i kontoga, millega ostu tegid."
+  restore_body: "Ava uues või lähtestatud telefonis {app}, ava menüü ja puuduta Taasta ost. Veendu, et oled sisse logitud sama Apple'i või Google'i kontoga, millega ostu tegid."
   rules_title: Reeglid
   rules_body: "Igal käigul viska kuni kolm korda. Viskede vahel hoia täringuid, mida soovid, ja viska ülejäänud uuesti. Seejärel kirjuta täringud ühte tühja lahtrisse, isegi kui see tähendab nulli. Kui kõik lahtrid on täis, võidab suurim summa. Kogu ülemisse ritta 63 või rohkem punkti, et saada 35 boonuspunkti, ning iga lisa-Yatzy pärast esimest 50-punktilist annab veel 100 punkti."
   rules_rainbow: "Vikerkaare režiim lisab lahtrid Punane, Roheline, Sinine, Värviline täismaja ja Värviline Yatzy. Rakenduses hoia mis tahes lahtrit all, et näha selle reeglit."

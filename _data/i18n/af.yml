@@ -2,10 +2,10 @@
 
 meta:
   locale: af_ZA
-  title: "{app}: Gratis Yatzy-dobbelsteenspeletjie vir iPhone"
-  description: "Speel Yatzy op iPhone met regte 3D-dobbelstene: klassiek of Reënboogmodus met gekleurde stene. Teen die rekenaar of vriende. Gratis, aflyn, geen advertensies."
+  title: "{app}: Gratis Yatzy-dobbelsteenspeletjie vir iPhone en Android"
+  description: "Speel Yatzy op iPhone en Android met regte 3D-dobbelstene: klassiek of Reënboogmodus met gekleurde stene. Teen die rekenaar of vriende. Gratis, aflyn, geen advertensies."
   og_title: "{app} · Vyf dobbelstene. Drie kleure. Een perfekte gooi."
-  og_description: "Die klassieke Yatzy-dobbelsteenspeletjie op ’n luukse speeltafel, met ’n kleurryke draai. Gratis op iPhone, geen advertensies nie, en een betaling ontsluit alles."
+  og_description: "Die klassieke Yatzy-dobbelsteenspeletjie op ’n luukse speeltafel, met ’n kleurryke draai. Gratis op iPhone en Android, geen advertensies nie, en een betaling ontsluit alles."
   og_image_alt: "Rooi, groen en blou dobbelstene op ’n speeltafel van okkerneuthout en vilt, langs ’n leer-puntboek"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: "Laai af in die App Store"
-  platform: "Vir iPhone"
+  play_badge_alt: Kry dit op Google Play
+  platform: "Vir iPhone en Android"
   language: "Taal"
 
 hero:
   eyebrow: "Die Yatzy-dobbelsteenspeletjie, pragtig gemaak"
   tagline: "Vyf dobbelstene. Drie kleure. Een perfekte gooi."
-  lede: "Yatzy vir iPhone, gespeel op ’n luukse speeltafel. Blink gelakte dobbelstene tuimel oor okkerneuthout en vilt, en jou punte word in goud in ’n leer-puntboek geskryf. Speel klassieke Yatzy, of skakel oor na <em>Reënboog</em>, waar elke dobbelsteen ook rooi, groen of blou land."
+  lede: "Yatzy vir iPhone en Android, gespeel op ’n luukse speeltafel. Blink gelakte dobbelstene tuimel oor okkerneuthout en vilt, en jou punte word in goud in ’n leer-puntboek geskryf. Speel klassieke Yatzy, of skakel oor na <em>Reënboog</em>, waar elke dobbelsteen ook rooi, groen of blou land."
   free_note: "Gratis om te speel · Een aankoop ontsluit alles"
   screenshot_alt: "’n Spel aan die gang: die puntboek bo, dobbelstene op die vilt in die middel en twee gehoue dobbelstene in die rak"
   scroll: "Probeer ’n beurt"
@@ -162,7 +163,7 @@ pricing:
     - "Geen advertensies nie. Nie nou nie, nooit nie."
     - "Geen intekeninge of jaarplanne nie."
     - "Geen munte, juwele, energie of buitkiste nie."
-  price_note: "Die App Store wys die prys in jou eie geldeenheid voordat jy koop."
+  price_note: "Die App Store en Google Play wys die prys in jou eie geldeenheid voordat jy koop."
 
 faq:
   eyebrow: "Vrae"
@@ -171,13 +172,13 @@ faq:
     - q: "Is dit regtig gratis?"
       a: "Ja. Die gratis weergawe het albei spelmodusse en elke funksie. Dit is beperk tot {free_players} spelers en {free_games} spelle per dag. Daar is geen advertensies in enige van die twee weergawes nie."
     - q: "Wat ontsluit die volle spel?"
-      a: "Onbeperkte spelle en tot vier spelers, solank jy die app het. Dit is ’n enkele aankoop in die app, nie ’n intekening nie, en toekomstige opdaterings is ingesluit. Die App Store wys die prys in jou geldeenheid."
+      a: "Onbeperkte spelle en tot vier spelers, solank jy die app het. Dit is ’n enkele aankoop in die app, nie ’n intekening nie, en toekomstige opdaterings is ingesluit. Die App Store en Google Play wys die prys in jou geldeenheid."
     - q: "Hoe speel ’n mens Yatzy?"
       a: "Elke beurt gooi jy vyf dobbelstene tot drie keer, en tussen gooie hou jy enige wat jy wil. Dan skryf jy die stene in een leë blokkie op die puntekaart in, soos ’n volhuis, ’n opeenvolging of Yatzy (vyf van dieselfde). Wanneer elke blokkie vol is, wen die hoogste totaal."
     - q: "Wat is die verskil tussen klassieke Yatzy en Reënboog?"
       a: "Klassiek is die bekende spel van 13 rondtes met vyf wit dobbelstene. In Reënboog land elke dobbelsteen ook rooi, groen of blou, en vyf ekstra blokkies tel kleure: Rooi, Groen, Blou, Kleur Volhuis en Kleur Yatzy. ’n Spel duur 18 rondtes."
-    - q: "Ek het dit op ’n ander iPhone gekoop. Moet ek weer betaal?"
-      a: "Nee. Maak {app} oop terwyl jy met dieselfde Apple-rekening aangemeld is en tik op Herstel aankoop. Jou ontsluiting is dadelik terug."
+    - q: "Ek het dit op ’n ander foon gekoop. Moet ek weer betaal?"
+      a: "Nee. Maak {app} oop terwyl jy met dieselfde Apple-rekening (iPhone) of Google-rekening (Android) aangemeld is en tik op Herstel aankoop. Jou ontsluiting is dadelik terug. ’n Aankoop op iPhone geld nie op Android nie, en andersom."
     - q: "Hoe werk die reënboogdobbelstene?"
       a: "In Reënboogmodus land elke dobbelsteen met elke gooi lukraak rooi, groen of blou, met ’n gelyke kans vir elkeen. Die kleur het niks met die getal te doen nie, so ’n rooi 6 is net so waarskynlik soos ’n blou 6."
     - q: "Kan ek teen die rekenaar speel?"
@@ -185,7 +186,7 @@ faq:
     - q: "Kan ek sonder internet speel?"
       a: "Ja. {app} speel heeltemal aflyn, en jy het nie ’n rekening nodig nie."
     - q: "Op watter toestelle werk dit?"
-      a: "iPhone met iOS 18 of nuwer. Daar is geen Android-weergawe nie."
+      a: "iPhone met iOS 18 of nuwer, en Android-fone en -tablette met Android 8 of nuwer."
     - q: "Watter data versamel julle?"
       a: "Baie min, en niks wat jou identifiseer nie: anonieme omvalverslae sodat ons foute kan regmaak, en anonieme tellings van dinge soos gespeelde spelle sodat ons die spel kan verbeter. Daar is geen advertensies en geen dophou nie."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: "Trek ’n stoel nader"
-  body: "Jou tafel is gereed. Laai {app} gratis op iPhone af en kyk hoe lank dit jou vat om jou eerste Kleur Yatzy te gooi."
+  body: "Jou tafel is gereed. Laai {app} gratis op iPhone of Android af en kyk hoe lank dit jou vat om jou eerste Kleur Yatzy te gooi."
 
 footer:
   privacy: "Privaatheid"
@@ -201,7 +202,7 @@ footer:
   more_by: "Meer van {developer}"
   language: "Taal"
   copyright: "Kopiereg © {year} {developer}"
-  trademark: "Apple, die Apple-logo en iPhone is handelsmerke van Apple Inc., geregistreer in die VSA en ander lande. App Store is ’n diensmerk van Apple Inc."
+  trademark: "Apple, die Apple-logo en iPhone is handelsmerke van Apple Inc., geregistreer in die VSA en ander lande. App Store is ’n diensmerk van Apple Inc. Google Play en die Google Play-logo is handelsmerke van Google LLC."
 
 privacy:
   title: "Privaatheidsbeleid"
@@ -214,16 +215,16 @@ privacy:
     <p>{app} word gemaak deur {developer}, ’n onafhanklike ontwikkelaar in die Verenigde Koninkryk, wat die beheerder is van die bietjie data wat hier beskryf word.</p>
 
     <h2>Wat op jou toestel bly</h2>
-    <p>Jou spelle wat aan die gang is, spelersname, punte, oorwinningstellings en instellings word slegs op jou iPhone gestoor. Ons sien dit nooit nie.</p>
+    <p>Jou spelle wat aan die gang is, spelersname, punte, oorwinningstellings en instellings word slegs op jou toestel gestoor. Ons sien dit nooit nie.</p>
 
     <h2>Omval- en foutverslae</h2>
-    <p>As {app} omval of ’n fout teëkom, stuur dit ’n verslag na ons foutmoniteringsdiens, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). ’n Verslag bevat slegs tegniese besonderhede: wat in die kode verkeerd geloop het, die app-weergawe, jou iPhone-model, iOS-weergawe en taal. Dit bevat nie jou naam, spelersname, jou Apple-rekening, jou ligging of ’n advertensie-identifiseerder nie. Ons gebruik hierdie verslae slegs om foute op te spoor en reg te maak, en hulle word vir hoogstens 90 dae gehou.</p>
+    <p>As {app} omval of ’n fout teëkom, stuur dit ’n verslag na ons foutmoniteringsdiens, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). ’n Verslag bevat slegs tegniese besonderhede: wat in die kode verkeerd geloop het, die app-weergawe, jou toestelmodel, iOS- of Android-weergawe en taal. Dit bevat nie jou naam, spelersname, jou Apple- of Google-rekening, jou ligging of ’n advertensie-identifiseerder nie. Ons gebruik hierdie verslae slegs om foute op te spoor en reg te maak, en hulle word vir hoogstens 90 dae gehou.</p>
 
     <h2>Gebruikstatistiek</h2>
-    <p>Om uit te vind watter dele van die spel mense geniet, tel {app} anonieme gebeurtenisse, soos wanneer ’n spel begin of klaargespeel word, die spelmodus en die getal spelers. Ons gebruik <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Duitsland), ’n analisediens wat privaatheid eerste stel en so gebou is dat dit niemand kan identifiseer nie. In plaas van ’n toestel- of gebruiker-ID ontvang dit ’n ewekansige waarde wat op jou iPhone gesout en gehash word, sodat dit nie na jou teruggevoer kan word nie, en dit stoor nie IP-adresse nie. Die tellings word nie vir advertensies gebruik nie, word nie met ander data gekombineer nie en word met niemand anders gedeel nie.</p>
+    <p>Om uit te vind watter dele van die spel mense geniet, tel {app} anonieme gebeurtenisse, soos wanneer ’n spel begin of klaargespeel word, die spelmodus en die getal spelers. Ons gebruik <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Duitsland), ’n analisediens wat privaatheid eerste stel en so gebou is dat dit niemand kan identifiseer nie. In plaas van ’n toestel- of gebruiker-ID ontvang dit ’n ewekansige waarde wat op jou toestel gesout en gehash word, sodat dit nie na jou teruggevoer kan word nie, en dit stoor nie IP-adresse nie. Die tellings word nie vir advertensies gebruik nie, word nie met ander data gekombineer nie en word met niemand anders gedeel nie.</p>
 
     <h2>Aankope</h2>
-    <p>Die ontsluiting van die volle spel word volledig deur Apple deur die App Store hanteer. Ons sien nooit jou betalingsbesonderhede nie. Apple laat die app net weet of die ontsluiting gekoop is.</p>
+    <p>Die ontsluiting van die volle spel word op iPhone volledig deur Apple deur die App Store hanteer, en op Android deur Google deur Google Play. Ons sien nooit jou betalingsbesonderhede nie. Die winkel laat die app net weet of die ontsluiting gekoop is.</p>
 
     <h2>Wat ons nooit doen nie</h2>
     <p>Ons wys nie advertensies nie, verkoop nie data nie, gebruik nie advertensie-identifiseerders nie, volg jou nie oor ander apps of webwerwe nie, en vra nie toegang tot jou kontakte, foto’s, ligging, kamera of mikrofoon nie.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Hulp met {app}: hoe om Yatzy en Reënboogmodus te speel, hoe om jou aankoop te herstel en hoe om ons te kontak."
   intro: "Werk iets nie, of het jy ’n vraag oor die reëls? Die meeste antwoorde is hieronder. As joune nie daar is nie, kontak ons en ons antwoord so gou as moontlik."
   contact_title: "Kontak ons"
-  contact_body: "Stuur vir ons ’n e-pos en sê watter iPhone en iOS-weergawe jy gebruik. ’n Skermskoot help ook."
+  contact_body: "Stuur vir ons ’n e-pos en sê watter foon en iOS- of Android-weergawe jy gebruik. ’n Skermskoot help ook."
   contact_cta: "E-pos ons hulpspan"
   contact_pending: "’n Hulp-e-posadres sal voor die bekendstelling hier bygevoeg word."
   restore_title: "Herstel jou aankoop"
-  restore_body: "Op ’n nuwe of teruggestelde iPhone: maak {app} oop, maak die kieslys oop en tik op Herstel aankoop. Maak seker jy is aangemeld met die Apple-rekening waarmee jy dit gekoop het."
+  restore_body: "Op ’n nuwe of teruggestelde foon: maak {app} oop, maak die kieslys oop en tik op Herstel aankoop. Maak seker jy is aangemeld met die Apple- of Google-rekening waarmee jy dit gekoop het."
   rules_title: "Die reëls"
   rules_body: "Gooi elke beurt tot drie keer. Hou tussen gooie enige dobbelstene wat jy wil en gooi die res weer. Skryf dan jou stene in een leë blokkie in, al beteken dit ’n nul. Wanneer elke blokkie vol is, wen die hoogste totaal. Kry 63 of meer in die boonste ry vir ’n bonus van 35 punte, en elke ekstra Yatzy na jou eerste 50 is nog 100 werd."
   rules_rainbow: "Reënboogmodus voeg Rooi, Groen, Blou, Kleur Volhuis en Kleur Yatzy by. Druk en hou in die app enige blokkie om sy reël te sien."

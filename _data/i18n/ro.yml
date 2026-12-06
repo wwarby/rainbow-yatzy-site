@@ -2,10 +2,10 @@
 
 meta:
   locale: ro_RO
-  title: "{app}: joc de zaruri Yatzy gratuit pentru iPhone"
-  description: "Yatzy pe iPhone cu zaruri 3D reale: clasic sau Curcubeu (zaruri roșii, verzi și albastre), cu calculatorul sau cu prietenii. Gratuit, offline, fără reclame."
+  title: "{app}: joc de zaruri Yatzy gratuit pentru iPhone și Android"
+  description: "Yatzy pe iPhone și Android cu zaruri 3D reale: clasic sau Curcubeu (zaruri roșii, verzi și albastre), cu calculatorul sau cu prietenii. Gratuit, offline, fără reclame."
   og_title: "{app} · Cinci zaruri. Trei culori. O aruncare perfectă."
-  og_description: "Clasicul joc de zaruri Yatzy, pe o masă de joc luxoasă, cu o notă de culoare. Gratuit pe iPhone, fără reclame, iar o singură plată deblochează totul."
+  og_description: "Clasicul joc de zaruri Yatzy, pe o masă de joc luxoasă, cu o notă de culoare. Gratuit pe iPhone și Android, fără reclame, iar o singură plată deblochează totul."
   og_image_alt: "Zaruri roșii, verzi și albastre pe o masă de joc din nuc și postav, lângă un carnet de scor din piele"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: "Descarcă din App Store"
-  platform: "Pentru iPhone"
+  play_badge_alt: Descarcă de pe Google Play
+  platform: "Pentru iPhone și Android"
   language: "Limbă"
 
 hero:
   eyebrow: "Jocul de zaruri Yatzy, mai frumos ca oricând"
   tagline: "Cinci zaruri. Trei culori. O aruncare perfectă."
-  lede: "Yatzy pentru iPhone, jucat pe o masă de joc luxoasă. Zaruri lăcuite și lucioase se rostogolesc pe nuc și postav, iar punctele tale sunt scrise cu auriu într-un carnet de scor din piele. Joacă Yatzy clasic sau treci la modul <em>Curcubeu</em>, în care fiecare zar cade și roșu, verde sau albastru."
+  lede: "Yatzy pentru iPhone și Android, jucat pe o masă de joc luxoasă. Zaruri lăcuite și lucioase se rostogolesc pe nuc și postav, iar punctele tale sunt scrise cu auriu într-un carnet de scor din piele. Joacă Yatzy clasic sau treci la modul <em>Curcubeu</em>, în care fiecare zar cade și roșu, verde sau albastru."
   free_note: "Gratuit · O singură achiziție deblochează totul"
   screenshot_alt: "Un joc în desfășurare: carnetul de scor sus, zarurile pe postav la mijloc și două zaruri păstrate în suport"
   scroll: "Încearcă o tură"
@@ -162,7 +163,7 @@ pricing:
     - "Fără reclame. Nici acum, nici vreodată."
     - "Fără abonamente sau planuri anuale."
     - "Fără monede, nestemate, energie sau cutii cu recompense."
-  price_note: "App Store îți arată prețul în moneda ta înainte să cumperi."
+  price_note: "App Store și Google Play îți arată prețul în moneda ta înainte să cumperi."
 
 faq:
   eyebrow: "Întrebări"
@@ -171,13 +172,13 @@ faq:
     - q: "Este chiar gratuit?"
       a: "Da. Varianta gratuită include ambele moduri de joc și toate funcțiile. Este limitată la {free_players} jucători și {free_games} jocuri pe zi. Niciuna dintre variante nu are reclame."
     - q: "Ce deblochează jocul complet?"
-      a: "Jocuri nelimitate și până la patru jucători, cât timp ai aplicația. Este o singură achiziție în aplicație, nu un abonament, iar actualizările viitoare sunt incluse. App Store îți arată prețul în moneda ta."
+      a: "Jocuri nelimitate și până la patru jucători, cât timp ai aplicația. Este o singură achiziție în aplicație, nu un abonament, iar actualizările viitoare sunt incluse. App Store și Google Play îți arată prețul în moneda ta."
     - q: "Cum se joacă Yatzy?"
       a: "La fiecare tură arunci cinci zaruri de cel mult trei ori și păstrezi între aruncări pe care le vrei. Apoi notezi zarurile într-o căsuță goală din foaia de scor, de exemplu full house, chintă sau Yatzy (cinci zaruri la fel). După ce toate căsuțele sunt completate, câștigă totalul cel mai mare."
     - q: "Care este diferența dintre Yatzy clasic și Curcubeu?"
       a: "Clasic este jocul cunoscut, de 13 runde, cu cinci zaruri ivoriu. În Curcubeu, fiecare zar cade și roșu, verde sau albastru, iar cinci căsuțe în plus punctează culorile: Roșu, Verde, Albastru, Full house colorat și Yatzy colorat. Un joc durează 18 runde."
-    - q: "L-am cumpărat pe alt iPhone. Trebuie să plătesc din nou?"
-      a: "Nu. Deschide {app} fiind conectat cu același Cont Apple și atinge Restaurează achiziția. Deblocarea revine imediat."
+    - q: "L-am cumpărat pe alt telefon. Trebuie să plătesc din nou?"
+      a: "Nu. Deschide {app} fiind conectat cu același Cont Apple (pe iPhone) sau cont Google (pe Android) și atinge Restaurează achiziția. Deblocarea revine imediat. O achiziție de pe iPhone nu este valabilă pe Android și invers."
     - q: "Cum funcționează zarurile colorate?"
       a: "În modul Curcubeu, la fiecare aruncare fiecare zar cade la întâmplare roșu, verde sau albastru, cu șanse egale pentru fiecare culoare. Culoarea nu are nicio legătură cu numărul, așa că un 6 roșu este la fel de probabil ca un 6 albastru."
     - q: "Pot juca contra calculatorului?"
@@ -185,7 +186,7 @@ faq:
     - q: "Pot juca offline?"
       a: "Da. {app} funcționează complet offline și nu ai nevoie de cont."
     - q: "Pe ce dispozitive funcționează?"
-      a: "Pe iPhone cu iOS 18 sau o versiune ulterioară. Nu există versiune pentru Android."
+      a: "Pe iPhone cu iOS 18 sau o versiune ulterioară și pe telefoane și tablete Android cu Android 8 sau o versiune ulterioară."
     - q: "Ce date colectați?"
       a: "Foarte puține și nimic care să te identifice: rapoarte anonime de blocare, ca să putem repara erorile, și numărători anonime, de exemplu ale jocurilor jucate, ca să putem îmbunătăți jocul. Fără reclame și fără urmărire."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: "Ia loc la masă"
-  body: "Masa ta te așteaptă. Descarcă {app} gratuit pe iPhone și vezi cât îți ia să obții primul tău Yatzy colorat."
+  body: "Masa ta te așteaptă. Descarcă {app} gratuit pe iPhone sau Android și vezi cât îți ia să obții primul tău Yatzy colorat."
 
 footer:
   privacy: "Confidențialitate"
@@ -201,7 +202,7 @@ footer:
   more_by: "Mai multe de la {developer}"
   language: "Limbă"
   copyright: "© {year} {developer}. Toate drepturile rezervate."
-  trademark: "Apple, sigla Apple și iPhone sunt mărci comerciale ale Apple Inc., înregistrate în SUA și în alte țări. App Store este o marcă de serviciu a Apple Inc."
+  trademark: "Apple, sigla Apple și iPhone sunt mărci comerciale ale Apple Inc., înregistrate în SUA și în alte țări. App Store este o marcă de serviciu a Apple Inc. Google Play și sigla Google Play sunt mărci comerciale ale Google LLC."
 
 privacy:
   title: "Politica de confidențialitate"
@@ -214,16 +215,16 @@ privacy:
     <p>{app} este realizat de {developer}, un dezvoltator independent din Regatul Unit, care este operatorul de date pentru puținele date descrise aici.</p>
 
     <h2>Ce rămâne pe dispozitivul tău</h2>
-    <p>Jocurile în desfășurare, numele jucătorilor, scorurile, evidența victoriilor și setările sunt stocate doar pe iPhone-ul tău. Noi nu le vedem niciodată.</p>
+    <p>Jocurile în desfășurare, numele jucătorilor, scorurile, evidența victoriilor și setările sunt stocate doar pe dispozitivul tău. Noi nu le vedem niciodată.</p>
 
     <h2>Rapoarte de blocare și de eroare</h2>
-    <p>Dacă {app} se blochează sau întâmpină o eroare, trimite un raport către serviciul nostru de monitorizare a erorilor, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Un raport conține doar detalii tehnice: ce nu a funcționat în cod, versiunea aplicației, modelul iPhone-ului, versiunea iOS și limba. Nu include numele tău, numele jucătorilor, Contul tău Apple, locația ta sau vreun identificator de publicitate. Folosim aceste rapoarte doar pentru a găsi și a repara erori, iar ele sunt păstrate cel mult 90 de zile.</p>
+    <p>Dacă {app} se blochează sau întâmpină o eroare, trimite un raport către serviciul nostru de monitorizare a erorilor, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Un raport conține doar detalii tehnice: ce nu a funcționat în cod, versiunea aplicației, modelul dispozitivului, versiunea iOS sau Android și limba. Nu include numele tău, numele jucătorilor, Contul tău Apple sau Google, locația ta sau vreun identificator de publicitate. Folosim aceste rapoarte doar pentru a găsi și a repara erori, iar ele sunt păstrate cel mult 90 de zile.</p>
 
     <h2>Statistici de utilizare</h2>
-    <p>Pentru a afla ce părți ale jocului le plac oamenilor, {app} numără evenimente anonime, cum ar fi începerea sau terminarea unui joc, modul de joc și numărul de jucători. Folosim <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Germania), un serviciu de analiză care pune confidențialitatea pe primul loc, conceput astfel încât să nu poată identifica pe nimeni. În locul unui ID de dispozitiv sau de utilizator, primește o valoare aleatorie care este „sărată” și trecută printr-o funcție hash pe iPhone-ul tău, așa că nu poate fi asociată cu tine, și nu stochează adrese IP. Numărătorile nu sunt folosite în scopuri publicitare, nu sunt combinate cu alte date și nu sunt partajate cu nimeni altcineva.</p>
+    <p>Pentru a afla ce părți ale jocului le plac oamenilor, {app} numără evenimente anonime, cum ar fi începerea sau terminarea unui joc, modul de joc și numărul de jucători. Folosim <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Germania), un serviciu de analiză care pune confidențialitatea pe primul loc, conceput astfel încât să nu poată identifica pe nimeni. În locul unui ID de dispozitiv sau de utilizator, primește o valoare aleatorie care este „sărată” și trecută printr-o funcție hash pe dispozitivul tău, așa că nu poate fi asociată cu tine, și nu stochează adrese IP. Numărătorile nu sunt folosite în scopuri publicitare, nu sunt combinate cu alte date și nu sunt partajate cu nimeni altcineva.</p>
 
     <h2>Achiziții</h2>
-    <p>Deblocarea jocului complet este gestionată în întregime de Apple, prin App Store. Nu vedem niciodată detaliile tale de plată. Apple îi comunică aplicației doar dacă deblocarea a fost cumpărată.</p>
+    <p>Deblocarea jocului complet este gestionată în întregime de Apple, prin App Store, pe iPhone și de Google, prin Google Play, pe Android. Nu vedem niciodată detaliile tale de plată. Magazinul îi comunică aplicației doar dacă deblocarea a fost cumpărată.</p>
 
     <h2>Ce nu facem niciodată</h2>
     <p>Nu afișăm reclame, nu vindem date, nu folosim identificatori de publicitate, nu te urmărim în alte aplicații sau site-uri web și nu îți cerem acces la contacte, fotografii, locație, cameră sau microfon.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Ajutor pentru {app}: cum se joacă Yatzy și modul Curcubeu, cum îți restaurezi achiziția și cum ne poți contacta."
   intro: "Ceva nu funcționează sau ai o întrebare despre reguli? Majoritatea răspunsurilor sunt mai jos. Dacă nu îl găsești pe al tău, scrie-ne și îți răspundem cât de repede putem."
   contact_title: "Contactează-ne"
-  contact_body: "Trimite-ne un e-mail și spune-ne ce model de iPhone și ce versiune iOS folosești. O captură de ecran ajută și ea."
+  contact_body: "Trimite-ne un e-mail și spune-ne ce model de telefon și ce versiune iOS sau Android folosești. O captură de ecran ajută și ea."
   contact_cta: "Scrie la asistență"
   contact_pending: "Înainte de lansare, aici va fi adăugată o adresă de e-mail pentru asistență."
   restore_title: "Restaurarea achiziției"
-  restore_body: "Pe un iPhone nou sau resetat, deschide {app}, deschide meniul și atinge Restaurează achiziția. Asigură-te că ești conectat cu Contul Apple cu care ai făcut cumpărătura."
+  restore_body: "Pe un telefon nou sau resetat, deschide {app}, deschide meniul și atinge Restaurează achiziția. Asigură-te că ești conectat cu Contul Apple sau Google cu care ai făcut cumpărătura."
   rules_title: "Regulile"
   rules_body: "La fiecare tură, aruncă de cel mult trei ori. Între aruncări, păstrează zarurile pe care le vrei și aruncă-le din nou pe celelalte. Apoi notează zarurile într-o căsuță goală, chiar dacă asta înseamnă un zero. Când toate căsuțele sunt completate, câștigă totalul cel mai mare. Fă 63 sau mai mult pe rândul de sus pentru un bonus de 35 de puncte, iar fiecare Yatzy în plus după primul, de 50, mai aduce 100 de puncte."
   rules_rainbow: "Modul Curcubeu adaugă Roșu, Verde, Albastru, Full house colorat și Yatzy colorat. În aplicație, ține apăsat pe orice căsuță ca să-i vezi regula."

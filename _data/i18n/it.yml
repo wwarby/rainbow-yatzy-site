@@ -2,10 +2,10 @@
 
 meta:
   locale: it_IT
-  title: "{app}: gioco di dadi Yatzy gratis per iPhone"
-  description: "Yatzy su iPhone con veri dadi 3D. Classico o Arcobaleno, con dadi rossi, verdi e blu. Sfida il computer o gli amici. Gratis, offline e senza pubblicità."
+  title: "{app}: gioco di dadi Yatzy gratis per iPhone e Android"
+  description: "Yatzy su iPhone e Android con veri dadi 3D. Classico o Arcobaleno, con dadi rossi, verdi e blu. Sfida il computer o gli amici. Gratis, offline e senza pubblicità."
   og_title: "{app} · Cinque dadi. Tre colori. Un lancio perfetto."
-  og_description: "Il classico gioco di dadi Yatzy su un lussuoso tavolo da gioco, con un tocco di colore in più. Gratis su iPhone, senza pubblicità: un solo acquisto sblocca tutto."
+  og_description: "Il classico gioco di dadi Yatzy su un lussuoso tavolo da gioco, con un tocco di colore in più. Gratis su iPhone e Android, senza pubblicità: un solo acquisto sblocca tutto."
   og_image_alt: "Dadi rossi, verdi e blu su un tavolo da gioco in noce e panno, accanto a un segnapunti in pelle"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: "Scarica su App Store"
-  platform: "Per iPhone"
+  play_badge_alt: Disponibile su Google Play
+  platform: "Per iPhone e Android"
   language: "Lingua"
 
 hero:
   eyebrow: "Il gioco di dadi Yatzy, più bello che mai"
   tagline: "Cinque dadi. Tre colori. Un lancio perfetto."
-  lede: "Yatzy per iPhone, su un lussuoso tavolo da gioco. Dadi laccati e lucenti rotolano sul noce e sul panno, e i tuoi punteggi vengono scritti in oro su un segnapunti in pelle. Gioca allo Yatzy classico o passa alla modalità <em>Arcobaleno</em>, dove ogni dado esce anche rosso, verde o blu."
+  lede: "Yatzy per iPhone e Android, su un lussuoso tavolo da gioco. Dadi laccati e lucenti rotolano sul noce e sul panno, e i tuoi punteggi vengono scritti in oro su un segnapunti in pelle. Gioca allo Yatzy classico o passa alla modalità <em>Arcobaleno</em>, dove ogni dado esce anche rosso, verde o blu."
   free_note: "Gratis · Un solo acquisto sblocca tutto"
   screenshot_alt: "Una partita in corso: il segnapunti in alto, i dadi sul panno al centro e due dadi tenuti da parte nel portadadi"
   scroll: "Prova un turno"
@@ -162,7 +163,7 @@ pricing:
     - "Niente pubblicità. Né ora, né mai."
     - "Niente abbonamenti o piani annuali."
     - "Niente monete, gemme, energia o loot box."
-  price_note: "Prima dell’acquisto, App Store mostra il prezzo nella tua valuta."
+  price_note: "Prima dell’acquisto, App Store e Google Play mostrano il prezzo nella tua valuta."
 
 faq:
   eyebrow: "Domande"
@@ -171,13 +172,13 @@ faq:
     - q: "È davvero gratis?"
       a: "Sì. La versione gratuita include entrambe le modalità di gioco e tutte le funzioni. È limitata a {free_players} giocatori e {free_games} partite al giorno. Nessuna delle due versioni contiene pubblicità."
     - q: "Cosa sblocca il gioco completo?"
-      a: "Partite illimitate e fino a quattro giocatori, per tutto il tempo che avrai l’app. È un unico acquisto in-app, non un abbonamento, e gli aggiornamenti futuri sono inclusi. App Store mostra il prezzo nella tua valuta."
+      a: "Partite illimitate e fino a quattro giocatori, per tutto il tempo che avrai l’app. È un unico acquisto in-app, non un abbonamento, e gli aggiornamenti futuri sono inclusi. App Store e Google Play mostrano il prezzo nella tua valuta."
     - q: "Come si gioca a Yatzy?"
       a: "A ogni turno lanci cinque dadi fino a tre volte, tenendo quelli che vuoi tra un lancio e l’altro. Poi segni i dadi in una casella vuota del segnapunti, come un full, una scala o uno Yatzy (cinque dadi uguali). Quando tutte le caselle sono piene, vince il totale più alto."
     - q: "Qual è la differenza tra lo Yatzy classico e Arcobaleno?"
       a: "Il Classico è il gioco che conosci, in 13 round con cinque dadi avorio. In Arcobaleno ogni dado esce anche rosso, verde o blu, e cinque caselle in più assegnano punti ai colori: Rosso, Verde, Blu, Full colore e Yatzy colore. Una partita dura 18 round."
-    - q: "L’ho comprato su un altro iPhone. Devo pagare di nuovo?"
-      a: "No. Apri {app} con lo stesso Account Apple e tocca Ripristina acquisto. Lo sblocco torna subito."
+    - q: "L’ho comprato su un altro telefono. Devo pagare di nuovo?"
+      a: "No. Apri {app} con lo stesso Account Apple (su iPhone) o account Google (su Android) e tocca Ripristina acquisto. Lo sblocco torna subito. Un acquisto su iPhone non vale su Android, e viceversa."
     - q: "Come funzionano i dadi arcobaleno?"
       a: "Nella modalità Arcobaleno, a ogni lancio ogni dado esce rosso, verde o blu a caso, con la stessa probabilità per ciascun colore. Il colore non ha nulla a che fare con il numero, quindi un 6 rosso è probabile esattamente quanto un 6 blu."
     - q: "Si può giocare contro il computer?"
@@ -185,7 +186,7 @@ faq:
     - q: "Si può giocare offline?"
       a: "Sì. {app} funziona completamente offline e non serve alcun account."
     - q: "Su quali dispositivi funziona?"
-      a: "Su iPhone con iOS 18 o versioni successive. Non esiste una versione per Android."
+      a: "Su iPhone con iOS 18 o versioni successive, e su telefoni e tablet Android con Android 8 o versioni successive."
     - q: "Quali dati raccogliete?"
       a: "Pochissimi, e niente che possa identificarti: segnalazioni anonime degli arresti anomali, per correggere i bug, e conteggi anonimi di cose come le partite giocate, per migliorare il gioco. Niente pubblicità e nessun tracciamento."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: "Accomodati"
-  body: "Il tuo tavolo è pronto. Scarica {app} gratis su iPhone e scopri quanto ci metti a fare il tuo primo Yatzy colore."
+  body: "Il tuo tavolo è pronto. Scarica {app} gratis su iPhone o Android e scopri quanto ci metti a fare il tuo primo Yatzy colore."
 
 footer:
   privacy: "Privacy"
@@ -201,7 +202,7 @@ footer:
   more_by: "Altre app di {developer}"
   language: "Lingua"
   copyright: "© {year} {developer}. Tutti i diritti riservati."
-  trademark: "Apple, il logo Apple e iPhone sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi. App Store è un marchio di servizio di Apple Inc."
+  trademark: "Apple, il logo Apple e iPhone sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi. App Store è un marchio di servizio di Apple Inc. Google Play e il logo Google Play sono marchi di Google LLC."
 
 privacy:
   title: "Informativa sulla privacy"
@@ -214,16 +215,16 @@ privacy:
     <p>{app} è sviluppato da {developer}, sviluppatore indipendente con sede nel Regno Unito, che è il titolare del trattamento dei pochi dati descritti qui.</p>
 
     <h2>Cosa resta sul tuo dispositivo</h2>
-    <p>Le partite in corso, i nomi dei giocatori, i punteggi, il conteggio delle vittorie e le impostazioni sono memorizzati solo sul tuo iPhone. Noi non li vediamo mai.</p>
+    <p>Le partite in corso, i nomi dei giocatori, i punteggi, il conteggio delle vittorie e le impostazioni sono memorizzati solo sul tuo dispositivo. Noi non li vediamo mai.</p>
 
     <h2>Segnalazioni di arresti anomali ed errori</h2>
-    <p>Se {app} si arresta in modo anomalo o incontra un errore, invia una segnalazione al nostro servizio di monitoraggio degli errori, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Una segnalazione contiene solo dettagli tecnici: che cosa è andato storto nel codice, la versione dell’app, il modello del tuo iPhone, la versione di iOS e la lingua. Non include il tuo nome, i nomi dei giocatori, il tuo Account Apple, la tua posizione né un identificatore pubblicitario. Usiamo queste segnalazioni solo per trovare e correggere i bug, e le conserviamo per non più di 90 giorni.</p>
+    <p>Se {app} si arresta in modo anomalo o incontra un errore, invia una segnalazione al nostro servizio di monitoraggio degli errori, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Una segnalazione contiene solo dettagli tecnici: che cosa è andato storto nel codice, la versione dell’app, il modello del tuo dispositivo, la sua versione di iOS o Android e la lingua. Non include il tuo nome, i nomi dei giocatori, il tuo Account Apple o Google, la tua posizione né un identificatore pubblicitario. Usiamo queste segnalazioni solo per trovare e correggere i bug, e le conserviamo per non più di 90 giorni.</p>
 
     <h2>Statistiche di utilizzo</h2>
-    <p>Per capire quali parti del gioco piacciono di più, {app} conta eventi anonimi, come l’inizio o la fine di una partita, la modalità di gioco e il numero di giocatori. Utilizziamo <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Germania), un servizio di analisi che mette la privacy al primo posto, progettato in modo da non poter identificare nessuno. Al posto di un ID del dispositivo o dell’utente riceve un valore casuale, sottoposto a salt e hash sul tuo iPhone, che quindi non può essere ricondotto a te, e non memorizza gli indirizzi IP. I conteggi non vengono usati per la pubblicità, non vengono combinati con altri dati e non vengono condivisi con nessun altro.</p>
+    <p>Per capire quali parti del gioco piacciono di più, {app} conta eventi anonimi, come l’inizio o la fine di una partita, la modalità di gioco e il numero di giocatori. Utilizziamo <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Germania), un servizio di analisi che mette la privacy al primo posto, progettato in modo da non poter identificare nessuno. Al posto di un ID del dispositivo o dell’utente riceve un valore casuale, sottoposto a salt e hash sul tuo dispositivo, che quindi non può essere ricondotto a te, e non memorizza gli indirizzi IP. I conteggi non vengono usati per la pubblicità, non vengono combinati con altri dati e non vengono condivisi con nessun altro.</p>
 
     <h2>Acquisti</h2>
-    <p>Lo sblocco del gioco completo è gestito interamente da Apple tramite App Store. Non vediamo mai i tuoi dati di pagamento. Apple comunica all’app soltanto se lo sblocco è stato acquistato.</p>
+    <p>Lo sblocco del gioco completo è gestito interamente da Apple tramite App Store su iPhone, e da Google tramite Google Play su Android. Non vediamo mai i tuoi dati di pagamento. Lo store comunica all’app soltanto se lo sblocco è stato acquistato.</p>
 
     <h2>Cosa non facciamo mai</h2>
     <p>Non mostriamo pubblicità, non vendiamo dati, non usiamo identificatori pubblicitari, non ti tracciamo su altre app o siti web e non chiediamo l’accesso a contatti, foto, posizione, fotocamera o microfono.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Aiuto per {app}: come si gioca a Yatzy e alla modalità Arcobaleno, come ripristinare l’acquisto e come contattarci."
   intro: "Qualcosa non funziona o hai un dubbio sulle regole? Trovi qui sotto la maggior parte delle risposte. Se manca la tua, scrivici e ti risponderemo il prima possibile."
   contact_title: "Contattaci"
-  contact_body: "Scrivici un’email indicando il modello di iPhone e la versione di iOS che usi. Anche uno screenshot ci è d’aiuto."
+  contact_body: "Scrivici un’email indicando il modello di telefono e la versione di iOS o Android che usi. Anche uno screenshot ci è d’aiuto."
   contact_cta: "Scrivi all’assistenza"
   contact_pending: "Prima del lancio qui verrà aggiunto un indirizzo email di assistenza."
   restore_title: "Ripristinare l’acquisto"
-  restore_body: "Su un iPhone nuovo o inizializzato, apri {app}, apri il menu e tocca Ripristina acquisto. Assicurati di aver effettuato l’accesso con l’Account Apple usato per l’acquisto."
+  restore_body: "Su un telefono nuovo o inizializzato, apri {app}, apri il menu e tocca Ripristina acquisto. Assicurati di aver effettuato l’accesso con l’Account Apple o l’account Google usato per l’acquisto."
   rules_title: "Le regole"
   rules_body: "A ogni turno puoi lanciare fino a tre volte. Tra un lancio e l’altro tieni i dadi che vuoi e rilancia gli altri. Poi segna i dadi in una casella vuota, anche se significa fare zero. Quando tutte le caselle sono piene, vince il totale più alto. Totalizza 63 o più nella riga superiore per un bonus di 35 punti; ogni Yatzy in più dopo il primo da 50 vale altri 100 punti."
   rules_rainbow: "La modalità Arcobaleno aggiunge Rosso, Verde, Blu, Full colore e Yatzy colore. Nell’app, tieni premuta una casella per vederne la regola."

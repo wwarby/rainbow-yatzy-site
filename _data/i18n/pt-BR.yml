@@ -2,10 +2,10 @@
 
 meta:
   locale: pt_BR
-  title: "{app}: jogo de dados Yatzy grátis para iPhone"
-  description: "Jogue Yatzy no iPhone com dados 3D realistas: clássico ou Arco-íris, com dados coloridos. Contra o computador ou com amigos. Grátis, offline, sem anúncios."
+  title: "{app}: jogo de dados Yatzy grátis para iPhone e Android"
+  description: "Jogue Yatzy no iPhone e no Android com dados 3D realistas: clássico ou Arco-íris, com dados coloridos. Contra o computador ou com amigos. Grátis, offline, sem anúncios."
   og_title: "{app} · Cinco dados. Três cores. Uma jogada perfeita."
-  og_description: "O clássico jogo de dados Yatzy numa luxuosa mesa de jogo, com um toque de cor. Grátis no iPhone, sem anúncios, e um único pagamento libera tudo."
+  og_description: "O clássico jogo de dados Yatzy numa luxuosa mesa de jogo, com um toque de cor. Grátis no iPhone e no Android, sem anúncios, e um único pagamento libera tudo."
   og_image_alt: "Dados vermelhos, verdes e azuis numa mesa de jogo de nogueira e feltro, ao lado de uma caderneta de pontos de couro"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: Baixar na App Store
-  platform: Para iPhone
+  play_badge_alt: Disponível no Google Play
+  platform: "Para iPhone e Android"
   language: Idioma
 
 hero:
   eyebrow: O jogo de dados Yatzy, mais bonito do que nunca
   tagline: Cinco dados. Três cores. Uma jogada perfeita.
-  lede: "Yatzy para iPhone numa luxuosa mesa de jogo. Dados laqueados e brilhantes rolam sobre nogueira e feltro, e seus pontos são escritos em dourado numa caderneta de couro. Jogue o Yatzy clássico ou mude para o <em>Arco-íris</em>, em que cada dado também cai vermelho, verde ou azul."
+  lede: "Yatzy para iPhone e Android numa luxuosa mesa de jogo. Dados laqueados e brilhantes rolam sobre nogueira e feltro, e seus pontos são escritos em dourado numa caderneta de couro. Jogue o Yatzy clássico ou mude para o <em>Arco-íris</em>, em que cada dado também cai vermelho, verde ou azul."
   free_note: "Grátis para jogar · Uma única compra libera tudo"
   screenshot_alt: "Uma partida em andamento: a caderneta de pontos no alto, os dados no feltro ao centro e dois dados guardados na bandeja"
   scroll: Experimente jogar
@@ -162,7 +163,7 @@ pricing:
     - Sem anúncios. Nem agora, nem nunca.
     - Sem assinaturas nem planos anuais.
     - Sem moedas, gemas, energia ou caixas de recompensa.
-  price_note: "A App Store mostra o preço na sua moeda antes da compra."
+  price_note: "A App Store e o Google Play mostram o preço na sua moeda antes da compra."
 
 faq:
   eyebrow: Perguntas
@@ -171,13 +172,13 @@ faq:
     - q: É grátis mesmo?
       a: "Sim. A versão grátis tem os dois modos de jogo e todos os recursos. Ela é limitada a {free_players} jogadores e {free_games} partidas por dia. Não há anúncios em nenhuma das versões."
     - q: O que o jogo completo libera?
-      a: "Partidas ilimitadas e até quatro jogadores, enquanto você tiver o app. É uma única compra no app, não uma assinatura, e as atualizações futuras estão incluídas. A App Store mostra o preço na sua moeda."
+      a: "Partidas ilimitadas e até quatro jogadores, enquanto você tiver o app. É uma única compra no app, não uma assinatura, e as atualizações futuras estão incluídas. A App Store e o Google Play mostram o preço na sua moeda."
     - q: Como jogar Yatzy?
       a: "Na sua vez, você joga cinco dados até três vezes, guardando os que quiser entre uma jogada e outra. Depois marca os dados numa casa vazia do placar, como um full house, uma sequência ou um Yatzy (cinco iguais). Quando todas as casas estiverem preenchidas, vence quem tiver o maior total."
     - q: Qual a diferença entre o Yatzy clássico e o Arco-íris?
       a: "O Clássico é o jogo tradicional de 13 rodadas com cinco dados cor de marfim. No Arco-íris, cada dado também cai vermelho, verde ou azul, e cinco casas extras pontuam as cores: Vermelho, Verde, Azul, Full House Colorido e Yatzy Colorido. Uma partida dura 18 rodadas."
-    - q: Comprei em outro iPhone. Preciso pagar de novo?
-      a: "Não. Abra o {app} conectado com a mesma Conta Apple e toque em Restaurar compra. Sua liberação volta na hora."
+    - q: Comprei em outro celular. Preciso pagar de novo?
+      a: "Não. Abra o {app} conectado com a mesma Conta Apple (no iPhone) ou Conta do Google (no Android) e toque em Restaurar compra. Sua liberação volta na hora. Uma compra no iPhone não vale no Android, nem o contrário."
     - q: Como funcionam os dados arco-íris?
       a: "No modo Arco-íris, cada dado cai vermelho, verde ou azul ao acaso a cada jogada, com a mesma chance para cada cor. A cor não tem nada a ver com o número, então um 6 vermelho é tão provável quanto um 6 azul."
     - q: Dá para jogar contra o computador?
@@ -185,7 +186,7 @@ faq:
     - q: Dá para jogar offline?
       a: "Sim. O {app} funciona totalmente offline, e você não precisa de conta."
     - q: Em quais aparelhos funciona?
-      a: "iPhone com iOS 18 ou posterior. Não há versão para Android."
+      a: "iPhone com iOS 18 ou posterior, e celulares e tablets Android com Android 8 ou posterior."
     - q: Quais dados vocês coletam?
       a: "Muito poucos, e nada que identifique você: relatórios de falhas anônimos para podermos corrigir bugs e contagens anônimas de coisas como partidas jogadas para podermos melhorar o jogo. Não há anúncios nem rastreamento."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Puxe uma cadeira
-  body: "Sua mesa está pronta. Baixe o {app} de graça no iPhone e veja quanto tempo leva para tirar o seu primeiro Yatzy Colorido."
+  body: "Sua mesa está pronta. Baixe o {app} de graça no iPhone ou no Android e veja quanto tempo leva para tirar o seu primeiro Yatzy Colorido."
 
 footer:
   privacy: Privacidade
@@ -201,7 +202,7 @@ footer:
   more_by: "Mais de {developer}"
   language: Idioma
   copyright: "© {year} {developer}. Todos os direitos reservados."
-  trademark: "Apple, o logotipo da Apple e iPhone são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc."
+  trademark: "Apple, o logotipo da Apple e iPhone são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc. Google Play e o logotipo do Google Play são marcas comerciais da Google LLC."
 
 privacy:
   title: Política de privacidade
@@ -214,16 +215,16 @@ privacy:
     <p>O {app} é feito por {developer}, um desenvolvedor independente no Reino Unido, que é o controlador dos poucos dados descritos aqui.</p>
 
     <h2>O que fica no seu aparelho</h2>
-    <p>Suas partidas em andamento, os nomes dos jogadores, as pontuações, a contagem de vitórias e os ajustes ficam armazenados apenas no seu iPhone. Nós nunca temos acesso a eles.</p>
+    <p>Suas partidas em andamento, os nomes dos jogadores, as pontuações, a contagem de vitórias e os ajustes ficam armazenados apenas no seu aparelho. Nós nunca temos acesso a eles.</p>
 
     <h2>Relatórios de falhas e erros</h2>
-    <p>Se o {app} travar ou encontrar um erro, ele envia um relatório ao nosso serviço de monitoramento de erros, o <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). O relatório contém apenas detalhes técnicos: o que deu errado no código, a versão do app, o modelo do seu iPhone, a versão do iOS e o idioma. Ele não inclui seu nome, os nomes dos jogadores, sua Conta Apple, sua localização nem um identificador de publicidade. Usamos esses relatórios apenas para encontrar e corrigir bugs, e eles são guardados por no máximo 90 dias.</p>
+    <p>Se o {app} travar ou encontrar um erro, ele envia um relatório ao nosso serviço de monitoramento de erros, o <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). O relatório contém apenas detalhes técnicos: o que deu errado no código, a versão do app, o modelo do seu aparelho, a versão do iOS ou do Android e o idioma. Ele não inclui seu nome, os nomes dos jogadores, sua Conta Apple ou Conta do Google, sua localização nem um identificador de publicidade. Usamos esses relatórios apenas para encontrar e corrigir bugs, e eles são guardados por no máximo 90 dias.</p>
 
     <h2>Estatísticas de uso</h2>
-    <p>Para saber de quais partes do jogo as pessoas mais gostam, o {app} conta eventos anônimos, como o início ou o fim de uma partida, o modo de jogo e o número de jogadores. Usamos o <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Alemanha), um serviço de análise que prioriza a privacidade e foi criado para não conseguir identificar ninguém. Em vez de um ID de aparelho ou de usuário, ele recebe um valor aleatório que passa por salt e hash no seu próprio iPhone, de modo que não pode ser associado a você, e não armazena endereços IP. As contagens não são usadas para publicidade, não são combinadas com outros dados e não são compartilhadas com mais ninguém.</p>
+    <p>Para saber de quais partes do jogo as pessoas mais gostam, o {app} conta eventos anônimos, como o início ou o fim de uma partida, o modo de jogo e o número de jogadores. Usamos o <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Alemanha), um serviço de análise que prioriza a privacidade e foi criado para não conseguir identificar ninguém. Em vez de um ID de aparelho ou de usuário, ele recebe um valor aleatório que passa por salt e hash no seu próprio aparelho, de modo que não pode ser associado a você, e não armazena endereços IP. As contagens não são usadas para publicidade, não são combinadas com outros dados e não são compartilhadas com mais ninguém.</p>
 
     <h2>Compras</h2>
-    <p>A liberação do jogo completo é processada inteiramente pela Apple, por meio da App Store. Nunca temos acesso aos seus dados de pagamento. A Apple informa ao app apenas se a liberação foi comprada ou não.</p>
+    <p>A liberação do jogo completo é processada inteiramente pela Apple, por meio da App Store, no iPhone, e pelo Google, por meio do Google Play, no Android. Nunca temos acesso aos seus dados de pagamento. A loja informa ao app apenas se a liberação foi comprada ou não.</p>
 
     <h2>O que nunca fazemos</h2>
     <p>Não exibimos anúncios, não vendemos dados, não usamos identificadores de publicidade, não rastreamos você em outros apps ou sites e não pedimos acesso aos seus contatos, fotos, localização, câmera ou microfone.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Ajuda com o {app}: como jogar Yatzy e o modo Arco-íris, como restaurar sua compra e como falar com a gente."
   intro: "Algo não está funcionando ou ficou com alguma dúvida sobre as regras? A maioria das respostas está aqui embaixo. Se a sua não estiver, fale com a gente e responderemos o quanto antes."
   contact_title: Fale com a gente
-  contact_body: "Mande um e-mail contando qual iPhone e qual versão do iOS você usa. Uma captura de tela também ajuda."
+  contact_body: "Mande um e-mail contando qual celular e qual versão do iOS ou do Android você usa. Uma captura de tela também ajuda."
   contact_cta: Enviar e-mail ao suporte
   contact_pending: "Um e-mail de suporte será adicionado aqui antes do lançamento."
   restore_title: Como restaurar sua compra
-  restore_body: "Num iPhone novo ou restaurado, abra o {app}, abra o menu e toque em Restaurar compra. Verifique se você está conectado com a mesma Conta Apple usada na compra."
+  restore_body: "Num celular novo ou restaurado, abra o {app}, abra o menu e toque em Restaurar compra. Verifique se você está conectado com a mesma Conta Apple ou Conta do Google usada na compra."
   rules_title: As regras
   rules_body: "Na sua vez, jogue os dados até três vezes. Entre uma jogada e outra, guarde os dados que quiser e jogue o resto. Depois marque seus dados numa casa vazia, mesmo que isso signifique um zero. Quando todas as casas estiverem preenchidas, vence o maior total. Faça 63 ou mais na linha de cima para ganhar 35 pontos de bônus, e cada Yatzy extra depois do primeiro de 50 vale mais 100."
   rules_rainbow: "O modo Arco-íris acrescenta Vermelho, Verde, Azul, Full House Colorido e Yatzy Colorido. No app, toque e mantenha pressionada qualquer casa para ver a regra dela."

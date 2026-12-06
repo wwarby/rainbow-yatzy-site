@@ -2,10 +2,10 @@
 
 meta:
   locale: hr_HR
-  title: "{app}: besplatna igra s kockicama za iPhone"
-  description: "Yatzy, igra s kockicama srodna jambu, za iPhone: 3D kockice, klasična pravila i način Duga. S računalom ili prijateljima. Besplatno, offline, bez oglasa."
+  title: "{app}: besplatna igra s kockicama za iPhone i Android"
+  description: "Yatzy, igra s kockicama srodna jambu, za iPhone i Android: 3D kockice, klasična pravila i način Duga. S računalom ili prijateljima. Besplatno, offline, bez oglasa."
   og_title: "{app} · Pet kockica. Tri boje. Jedno savršeno bacanje."
-  og_description: "Klasična igra s kockicama Yatzy na luksuznom stolu za igru, sa šarenim obratom. Besplatno za iPhone, bez oglasa, a jedna uplata otključava sve."
+  og_description: "Klasična igra s kockicama Yatzy na luksuznom stolu za igru, sa šarenim obratom. Besplatno za iPhone i Android, bez oglasa, a jedna uplata otključava sve."
   og_image_alt: "Crvene, zelene i plave kockice na stolu za igru od orahovine i čohe, pokraj kožne bilježnice za bodove"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: Preuzmite na App Storeu
-  platform: Za iPhone
+  play_badge_alt: Nabavite na Google Playu
+  platform: "Za iPhone i Android"
   language: Jezik
 
 hero:
   eyebrow: Igra s kockicama Yatzy u najljepšem izdanju
   tagline: Pet kockica. Tri boje. Jedno savršeno bacanje.
-  lede: "Yatzy za iPhone, na luksuznom stolu za igru. Sjajne lakirane kockice kotrljaju se po orahovini i čohi, a vaši se bodovi zlatom upisuju u kožnu bilježnicu. Igrajte klasični Yatzy ili prijeđite na način <em>Duga</em>, u kojem svaka kockica padne i crvena, zelena ili plava."
+  lede: "Yatzy za iPhone i Android, na luksuznom stolu za igru. Sjajne lakirane kockice kotrljaju se po orahovini i čohi, a vaši se bodovi zlatom upisuju u kožnu bilježnicu. Igrajte klasični Yatzy ili prijeđite na način <em>Duga</em>, u kojem svaka kockica padne i crvena, zelena ili plava."
   free_note: "Igrajte besplatno · Jedna kupnja otključava sve"
   screenshot_alt: "Igra u tijeku: bilježnica s bodovima na vrhu, kockice na čohi u sredini i dvije zadržane kockice na stalku"
   scroll: Isprobajte potez
@@ -162,7 +163,7 @@ pricing:
     - Bez oglasa. Ni sada, ni ikada.
     - Bez pretplata i godišnjih paketa.
     - Bez novčića, dragulja, energije i kutija s plijenom.
-  price_note: "App Store prije kupnje prikazuje cijenu u vašoj valuti."
+  price_note: "App Store i Google Play prije kupnje prikazuju cijenu u vašoj valuti."
 
 faq:
   eyebrow: Pitanja
@@ -171,13 +172,13 @@ faq:
     - q: Je li igra stvarno besplatna?
       a: "Da. Besplatna verzija ima oba načina igre i sve značajke. Mogu je igrati najviše {free_players} igrača, i to {free_games} puta dnevno. Ni u jednoj verziji nema oglasa."
     - q: Što otključava puna igra?
-      a: "Neograničen broj igara i do četiri igrača, dokle god imate aplikaciju. Riječ je o jednokratnoj kupnji unutar aplikacije, a ne o pretplati, a buduća ažuriranja su uključena. App Store prikazuje cijenu u vašoj valuti."
+      a: "Neograničen broj igara i do četiri igrača, dokle god imate aplikaciju. Riječ je o jednokratnoj kupnji unutar aplikacije, a ne o pretplati, a buduća ažuriranja su uključena. App Store i Google Play prikazuju cijenu u vašoj valuti."
     - q: Kako se igra Yatzy?
       a: "U svakom potezu bacate pet kockica do tri puta i između bacanja zadržavate koje želite. Zatim kockice upisujete u jedno prazno polje u tablici bodova, primjerice kao full, skalu ili Yatzy (pet istih). Kad su sva polja popunjena, pobjeđuje najveći zbroj."
     - q: Koja je razlika između klasičnog Yatzyja i načina Duga?
       a: "Klasično je poznata igra od 13 rundi s pet kockica boje bjelokosti. U načinu Duga svaka kockica padne i crvena, zelena ili plava, a pet dodatnih polja boduje boje: Crvena, Zelena, Plava, Boja Full House i Boja Yatzy. Igra traje 18 rundi."
-    - q: Moram li igru na drugom iPhoneu ponovno platiti?
-      a: "Ne. Upotrijebite isti Apple račun, otvorite {app} i dodirnite Vrati kupnju. Otključana igra odmah se vraća."
+    - q: Moram li igru na drugom telefonu ponovno platiti?
+      a: "Ne. Upotrijebite isti Apple račun (na iPhoneu) ili Google račun (na Androidu), otvorite {app} i dodirnite Vrati kupnju. Otključana igra odmah se vraća. Kupnja na iPhoneu ne vrijedi na Androidu i obrnuto."
     - q: Kako funkcioniraju kockice u načinu Duga?
       a: "U načinu Duga svaka kockica pri svakom bacanju nasumično padne crvena, zelena ili plava, s jednakom vjerojatnošću za svaku boju. Boja nema nikakve veze s brojem, pa je crvena šestica jednako vjerojatna kao i plava."
     - q: Mogu li igrati protiv računala?
@@ -185,7 +186,7 @@ faq:
     - q: Mogu li igrati bez interneta?
       a: "Da. {app} radi potpuno bez internetske veze i ne trebate račun."
     - q: Na kojim uređajima radi igra?
-      a: "Na iPhoneu sa sustavom iOS 18 ili novijim. Verzija za Android ne postoji."
+      a: "Na iPhoneu sa sustavom iOS 18 ili novijim te na Android telefonima i tabletima sa sustavom Android 8 ili novijim."
     - q: Koje podatke prikupljate?
       a: "Vrlo malo, i ništa po čemu bi vas se moglo identificirati: anonimna izvješća o rušenju kako bismo mogli popravljati pogreške i anonimne brojke, primjerice o broju odigranih igara, kako bismo mogli poboljšavati igru. Nema oglasa ni praćenja."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Sjednite za stol
-  body: "Vaš stol je spreman. Preuzmite {app} besplatno na iPhone i provjerite koliko će vam trebati da bacite svoj prvi Boja Yatzy."
+  body: "Vaš stol je spreman. Preuzmite {app} besplatno na iPhone ili Android i provjerite koliko će vam trebati da bacite svoj prvi Boja Yatzy."
 
 footer:
   privacy: Privatnost
@@ -201,7 +202,7 @@ footer:
   more_by: "Više aplikacija: {developer}"
   language: Jezik
   copyright: "© {year} {developer}. Sva prava pridržana."
-  trademark: "Apple, logotip Apple i iPhone zaštitni su znakovi tvrtke Apple Inc., registrirani u SAD-u i drugim zemljama. App Store je uslužni znak tvrtke Apple Inc."
+  trademark: "Apple, logotip Apple i iPhone zaštitni su znakovi tvrtke Apple Inc., registrirani u SAD-u i drugim zemljama. App Store je uslužni znak tvrtke Apple Inc. Google Play i logotip Google Play zaštitni su znakovi tvrtke Google LLC."
 
 privacy:
   title: Pravila o privatnosti
@@ -214,16 +215,16 @@ privacy:
     <p>{app} izrađuje {developer}, neovisni razvojni programer iz Ujedinjenog Kraljevstva, koji je voditelj obrade ono malo podataka opisanih ovdje.</p>
 
     <h2>Što ostaje na vašem uređaju</h2>
-    <p>Igre u tijeku, imena igrača, rezultati, broj pobjeda i postavke pohranjuju se samo na vašem iPhoneu. Mi ih nikada ne vidimo.</p>
+    <p>Igre u tijeku, imena igrača, rezultati, broj pobjeda i postavke pohranjuju se samo na vašem uređaju. Mi ih nikada ne vidimo.</p>
 
     <h2>Izvješća o rušenju i pogreškama</h2>
-    <p>Ako se {app} sruši ili naiđe na pogrešku, šalje izvješće našoj usluzi za praćenje pogrešaka <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Izvješće sadrži samo tehničke podatke: što je pošlo po zlu u kodu, verziju aplikacije, model vašeg iPhonea, verziju iOS-a i jezik. Ne sadrži vaše ime, imena igrača, vaš Apple račun, vašu lokaciju ni identifikator za oglašavanje. Ta izvješća koristimo isključivo za pronalaženje i ispravljanje pogrešaka i čuvamo ih najdulje 90 dana.</p>
+    <p>Ako se {app} sruši ili naiđe na pogrešku, šalje izvješće našoj usluzi za praćenje pogrešaka <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Izvješće sadrži samo tehničke podatke: što je pošlo po zlu u kodu, verziju aplikacije, model vašeg uređaja, verziju iOS-a ili Androida i jezik. Ne sadrži vaše ime, imena igrača, vaš Apple ili Google račun, vašu lokaciju ni identifikator za oglašavanje. Ta izvješća koristimo isključivo za pronalaženje i ispravljanje pogrešaka i čuvamo ih najdulje 90 dana.</p>
 
     <h2>Statistika korištenja</h2>
-    <p>Kako bismo saznali koji se dijelovi igre igračima sviđaju, {app} broji anonimne događaje, primjerice početak ili završetak igre, način igre i broj igrača. Koristimo <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Njemačka), analitičku uslugu usmjerenu na privatnost, osmišljenu tako da nikoga ne može identificirati. Umjesto identifikatora uređaja ili korisnika ona prima nasumičnu vrijednost koja se na vašem iPhoneu soli i hashira, pa se ne može povezati s vama, a IP adrese ne pohranjuje. Brojke se ne koriste za oglašavanje, ne kombiniraju se s drugim podacima i ne dijele se ni s kim drugim.</p>
+    <p>Kako bismo saznali koji se dijelovi igre igračima sviđaju, {app} broji anonimne događaje, primjerice početak ili završetak igre, način igre i broj igrača. Koristimo <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Njemačka), analitičku uslugu usmjerenu na privatnost, osmišljenu tako da nikoga ne može identificirati. Umjesto identifikatora uređaja ili korisnika ona prima nasumičnu vrijednost koja se na vašem uređaju soli i hashira, pa se ne može povezati s vama, a IP adrese ne pohranjuje. Brojke se ne koriste za oglašavanje, ne kombiniraju se s drugim podacima i ne dijele se ni s kim drugim.</p>
 
     <h2>Kupnje</h2>
-    <p>Otključavanje pune igre u potpunosti obavlja Apple putem App Storea. Vaše podatke o plaćanju nikada ne vidimo. Apple aplikaciji javlja samo je li otključavanje kupljeno.</p>
+    <p>Otključavanje pune igre na iPhoneu u potpunosti obavlja Apple putem App Storea, a na Androidu Google putem Google Playa. Vaše podatke o plaćanju nikada ne vidimo. Trgovina aplikaciji javlja samo je li otključavanje kupljeno.</p>
 
     <h2>Što nikada ne radimo</h2>
     <p>Ne prikazujemo oglase, ne prodajemo podatke, ne koristimo identifikatore za oglašavanje, ne pratimo vas u drugim aplikacijama ni na web-mjestima i ne tražimo pristup vašim kontaktima, fotografijama, lokaciji, kameri ni mikrofonu.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Pomoć za {app}: kako igrati Yatzy i način Duga, kako vratiti kupnju i kako nas kontaktirati."
   intro: "Nešto ne radi ili imate pitanje o pravilima? Većinu odgovora pronaći ćete u nastavku. Ako vašeg nema, javite nam se i odgovorit ćemo što prije."
   contact_title: Javite nam se
-  contact_body: "Pošaljite nam e-poruku i navedite koji iPhone i koju verziju iOS-a koristite. Snimka zaslona također pomaže."
+  contact_body: "Pošaljite nam e-poruku i navedite koji telefon i koju verziju iOS-a ili Androida koristite. Snimka zaslona također pomaže."
   contact_cta: Pišite podršci
   contact_pending: "Adresa e-pošte za podršku bit će dodana ovdje prije objave."
   restore_title: Vraćanje kupnje
-  restore_body: "Na novom ili resetiranom iPhoneu otvorite {app}, otvorite izbornik i dodirnite Vrati kupnju. Provjerite jeste li prijavljeni Apple računom kojim je igra kupljena."
+  restore_body: "Na novom ili resetiranom telefonu otvorite {app}, otvorite izbornik i dodirnite Vrati kupnju. Provjerite jeste li prijavljeni Apple ili Google računom kojim je igra kupljena."
   rules_title: Pravila
   rules_body: "U svakom potezu bacate do tri puta. Između bacanja zadržite koje god kockice želite, a ostale bacite ponovno. Zatim kockice upišite u jedno prazno polje, čak i ako to znači nulu. Kad su sva polja popunjena, pobjeđuje najveći zbroj. Za 63 ili više bodova u gornjem redu dobivate bonus od 35 bodova, a svaki dodatni Yatzy nakon prvog (vrijednog 50 bodova) donosi još 100 bodova."
   rules_rainbow: "Način Duga dodaje polja Crvena, Zelena, Plava, Boja Full House i Boja Yatzy. U aplikaciji zadržite prst na bilo kojem polju da vidite njegovo pravilo."

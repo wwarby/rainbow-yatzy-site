@@ -70,7 +70,7 @@ layout: null
       </nav>
       {%- endif %}
       {% include lang-menu.html class="lang--nav" %}
-      <a class="btn btn--bone btn--sm nav__cta" href="{{ site.store.url }}" rel="noopener" data-store-link>{{ t.nav.get }}</a>
+      <a class="btn btn--bone btn--sm nav__cta" href="{{ base }}/#get" data-store-link data-ios="{{ site.store.url }}" data-android="{{ site.google_play.url }}&amp;hl={{ page.lang }}">{{ t.nav.get }}</a>
     </div>
   </header>
 
