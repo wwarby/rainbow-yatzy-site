@@ -8,10 +8,10 @@
 meta:
   locale: en_GB
   # Search results show about 60 characters of the title and 155 of the description.
-  title: "{app}: Free Yatzy Dice Game for iPhone"
-  description: "Play Yatzy on iPhone with real 3D dice. Classic rules plus Rainbow mode with red, green and blue dice. Play the computer or friends. Free, offline, no ads."
+  title: "{app}: Free Yatzy Dice Game for iPhone and Android"
+  description: "Play Yatzy on iPhone and Android with real 3D dice. Classic rules plus Rainbow mode with red, green and blue dice. Play the computer or friends. Free, offline, no ads."
   og_title: "{app} · Five dice. Three colours. One perfect roll."
-  og_description: "The classic Yatzy dice game on a luxury games table, with a colourful twist. Free on iPhone, no ads, one payment unlocks everything."
+  og_description: "The classic Yatzy dice game on a luxury games table, with a colourful twist. Free on iPhone and Android, no ads, one payment unlocks everything."
   og_image_alt: "Red, green and blue dice on a walnut and felt games table, beside a leather scorebook"
 
 nav:
@@ -29,13 +29,14 @@ nav:
 
 store:
   badge_alt: Download on the App Store
-  platform: For iPhone
+  play_badge_alt: Get it on Google Play
+  platform: For iPhone and Android
   language: Language
 
 hero:
   eyebrow: The Yatzy dice game, made beautiful
   tagline: Five dice. Three colours. One perfect roll.
-  lede: "Yatzy for iPhone, played on a luxury games table. Glossy lacquered dice tumble across walnut and felt, and your scores are written in gold in a leather scorebook. Play classic Yatzy, or switch to <em>Rainbow</em>, where every die also lands red, green or blue."
+  lede: "Yatzy for iPhone and Android, played on a luxury games table. Glossy lacquered dice tumble across walnut and felt, and your scores are written in gold in a leather scorebook. Play classic Yatzy, or switch to <em>Rainbow</em>, where every die also lands red, green or blue."
   free_note: "Free to play · One purchase unlocks everything"
   screenshot_alt: "A game in progress: the scorebook at the top, dice on the felt in the middle, and two dice kept in the rack"
   scroll: Try a turn
@@ -169,7 +170,7 @@ pricing:
     - No ads. Not now, not ever.
     - No subscriptions or annual plans.
     - No coins, gems, energy or loot boxes.
-  price_note: "The App Store shows the price in your own currency before you buy."
+  price_note: "The App Store and Google Play show the price in your own currency before you buy."
 
 faq:
   eyebrow: Questions
@@ -178,13 +179,13 @@ faq:
     - q: Is it really free?
       a: "Yes. The free version has both game modes and every feature. It's limited to {free_players} players and {free_games} games a day. There are no ads in either version."
     - q: What does the full game unlock?
-      a: "Unlimited games and up to four players, for as long as you have the app. It's a single in-app purchase, not a subscription, and future updates are included. The App Store shows the price in your currency."
+      a: "Unlimited games and up to four players, for as long as you have the app. It's a single in-app purchase, not a subscription, and future updates are included. The App Store and Google Play show the price in your currency."
     - q: How do you play Yatzy?
       a: "Each turn you roll five dice up to three times, keeping any you like between rolls. Then you score the dice in one empty box on the scorecard, such as a full house, a straight or Yatzy (five of a kind). After every box is filled, the highest total wins."
     - q: What's the difference between classic Yatzy and Rainbow?
       a: "Classic is the familiar 13-round game with five ivory dice. In Rainbow, each die also lands red, green or blue, and five extra boxes score colours: Red, Green, Blue, Colour full house and Colour Yatzy. A game lasts 18 rounds."
-    - q: I bought it on another iPhone. Do I pay again?
-      a: "No. Open {app} while signed in with the same Apple Account and tap Restore purchase. Your unlock comes straight back."
+    - q: I bought it on another phone. Do I pay again?
+      a: "No. Open {app} while signed in with the same Apple Account (on iPhone) or Google account (on Android) and tap Restore purchase. Your unlock comes straight back. A purchase on iPhone doesn't carry over to Android, or the other way round."
     - q: How do the rainbow dice work?
       a: "In Rainbow mode, every die lands red, green or blue at random on every throw, with an equal chance of each. The colour has nothing to do with the number, so a red 6 is just as likely as a blue 6."
     - q: Can I play against the computer?
@@ -192,7 +193,7 @@ faq:
     - q: Can I play offline?
       a: "Yes. {app} plays entirely offline, and you don't need an account."
     - q: Which devices does it run on?
-      a: "iPhone with iOS 18 or later. There's no Android version."
+      a: "iPhone with iOS 18 or later, and Android phones and tablets with Android 8 or later."
     - q: What data do you collect?
       a: "Very little, and nothing that identifies you: anonymous crash reports so we can fix bugs, and anonymous counts of things like games played so we can improve the game. There are no ads and no tracking."
       link: privacy
@@ -200,7 +201,7 @@ faq:
 
 cta:
   title: Pull up a chair
-  body: "Your table's ready. Download {app} for free on iPhone and see how long it takes to roll your first Colour Yatzy."
+  body: "Your table's ready. Download {app} for free on iPhone or Android and see how long it takes to roll your first Colour Yatzy."
 
 footer:
   privacy: Privacy
@@ -208,7 +209,7 @@ footer:
   more_by: "More from {developer}"
   language: Language
   copyright: "© {year} {developer}"
-  trademark: "Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc."
+  trademark: "Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC."
 
 privacy:
   title: Privacy policy
@@ -221,16 +222,16 @@ privacy:
     <p>{app} is made by {developer}, an independent developer in the United Kingdom, who is the data controller for the little data described here.</p>
 
     <h2>What stays on your device</h2>
-    <p>Your games in progress, player names, scores, win tallies and settings are stored on your iPhone only. We never see them.</p>
+    <p>Your games in progress, player names, scores, win tallies and settings are stored on your device only. We never see them.</p>
 
     <h2>Crash and error reports</h2>
-    <p>If {app} crashes or hits an error, it sends a report to our error-monitoring service, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). A report contains technical details only: what went wrong in the code, the app version, your iPhone model, iOS version and language. It doesn't include your name, player names, your Apple Account, your location or an advertising identifier. We use these reports only to find and fix bugs, and they are kept for no more than 90 days.</p>
+    <p>If {app} crashes or hits an error, it sends a report to our error-monitoring service, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). A report contains technical details only: what went wrong in the code, the app version, your device model, its iOS or Android version and language. It doesn't include your name, player names, your Apple Account or Google account, your location or an advertising identifier. We use these reports only to find and fix bugs, and they are kept for no more than 90 days.</p>
 
     <h2>Usage statistics</h2>
-    <p>To learn which parts of the game people enjoy, {app} counts anonymous events, such as a game being started or finished, the game mode and the number of players. We use <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Germany), a privacy-first analytics service built so that it can't identify anyone. Instead of a device or user ID it receives a random value that is salted and hashed on your iPhone, so it can't be traced back to you, and it doesn't store IP addresses. The counts aren't used for advertising, aren't combined with other data and aren't shared with anyone else.</p>
+    <p>To learn which parts of the game people enjoy, {app} counts anonymous events, such as a game being started or finished, the game mode and the number of players. We use <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Germany), a privacy-first analytics service built so that it can't identify anyone. Instead of a device or user ID it receives a random value that is salted and hashed on your device, so it can't be traced back to you, and it doesn't store IP addresses. The counts aren't used for advertising, aren't combined with other data and aren't shared with anyone else.</p>
 
     <h2>Purchases</h2>
-    <p>The full-game unlock is handled entirely by Apple through the App Store. We never see your payment details. Apple tells the app only whether the unlock has been bought.</p>
+    <p>The full-game unlock is handled entirely by Apple through the App Store on iPhone, and by Google through Google Play on Android. We never see your payment details. The store tells the app only whether the unlock has been bought.</p>
 
     <h2>What we never do</h2>
     <p>We don't show ads, sell data, use advertising identifiers, track you across other apps or websites, or ask for your contacts, photos, location, camera or microphone.</p>
@@ -252,11 +253,11 @@ support:
   meta_description: "Help with {app}: how to play Yatzy and Rainbow mode, restoring your purchase, and how to get in touch."
   intro: "Something not working, or a question about the rules? Most answers are below. If yours isn't, get in touch and we'll reply as soon as we can."
   contact_title: Get in touch
-  contact_body: "Email us and tell us which iPhone and iOS version you're using. A screenshot helps too."
+  contact_body: "Email us and tell us which phone and which version of iOS or Android you're using. A screenshot helps too."
   contact_cta: Email support
   contact_pending: "A support email address will be added here before launch."
   restore_title: Restoring your purchase
-  restore_body: "On a new or reset iPhone, open {app}, open the menu and tap Restore purchase. Make sure you're signed in with the Apple Account you bought it with."
+  restore_body: "On a new or reset phone, open {app}, open the menu and tap Restore purchase. Make sure you're signed in with the Apple Account or Google account you bought it with."
   rules_title: The rules
   rules_body: "Each turn, roll up to three times. Between rolls, keep any dice you like and roll the rest. Then score your dice in one empty box, even if that means a zero. When every box is full, the highest total wins. Score 63 or more in the top row for a 35-point bonus, and every extra Yatzy after your first 50 is worth 100 more."
   rules_rainbow: "Rainbow mode adds Red, Green, Blue, Colour full house and Colour Yatzy. In the app, press and hold any box for its rule."

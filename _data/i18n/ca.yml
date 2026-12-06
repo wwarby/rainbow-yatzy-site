@@ -2,10 +2,10 @@
 
 meta:
   locale: ca_ES
-  title: "{app}: joc de daus Yatzy gratis per a iPhone"
-  description: "El Yatzy a l’iPhone amb daus 3D reals. Clàssic o Rainbow, amb daus vermells, verds i blaus. Contra l’ordinador o amics. Gratis, sense connexió ni anuncis."
+  title: "{app}: joc de daus Yatzy gratis per a iPhone i Android"
+  description: "El Yatzy a l’iPhone i l’Android amb daus 3D reals. Clàssic o Rainbow, amb daus vermells, verds i blaus. Contra l’ordinador o amics. Gratis, sense connexió ni anuncis."
   og_title: "{app} · Cinc daus. Tres colors. Una tirada perfecta."
-  og_description: "El clàssic joc de daus Yatzy sobre una luxosa taula de joc, amb un toc de color. Gratis a l’iPhone, sense anuncis, i una sola compra ho desbloqueja tot."
+  og_description: "El clàssic joc de daus Yatzy sobre una luxosa taula de joc, amb un toc de color. Gratis a l’iPhone i l’Android, sense anuncis, i una sola compra ho desbloqueja tot."
   og_image_alt: "Daus vermells, verds i blaus sobre una taula de joc de noguera i feltre, al costat d’una llibreta de punts de pell"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: "Descarrega-la a l’App Store"
-  platform: "Per a iPhone"
+  play_badge_alt: Disponible a Google Play
+  platform: "Per a iPhone i Android"
   language: "Idioma"
 
 hero:
   eyebrow: "El joc de daus Yatzy, més bonic que mai"
   tagline: "Cinc daus. Tres colors. Una tirada perfecta."
-  lede: "El Yatzy per a iPhone, sobre una luxosa taula de joc. Uns daus lacats i brillants rodolen per la noguera i el feltre, i les teves puntuacions s’escriuen amb lletres d’or en una llibreta de pell. Juga al Yatzy clàssic o passa al mode <em>Rainbow</em>, on cada dau també surt vermell, verd o blau."
+  lede: "El Yatzy per a iPhone i Android, sobre una luxosa taula de joc. Uns daus lacats i brillants rodolen per la noguera i el feltre, i les teves puntuacions s’escriuen amb lletres d’or en una llibreta de pell. Juga al Yatzy clàssic o passa al mode <em>Rainbow</em>, on cada dau també surt vermell, verd o blau."
   free_note: "Gratis · Una sola compra ho desbloqueja tot"
   screenshot_alt: "Una partida en curs: la llibreta de punts a dalt, els daus sobre el feltre al mig i dos daus guardats al suport"
   scroll: "Prova una tirada"
@@ -162,7 +163,7 @@ pricing:
     - "Sense anuncis. Ni ara ni mai."
     - "Sense subscripcions ni plans anuals."
     - "Sense monedes, gemmes, energia ni caixes de botí."
-  price_note: "L’App Store et mostra el preu en la teva moneda abans de comprar."
+  price_note: "L’App Store i Google Play et mostren el preu en la teva moneda abans de comprar."
 
 faq:
   eyebrow: "Preguntes"
@@ -171,13 +172,13 @@ faq:
     - q: "És gratis de veritat?"
       a: "Sí. La versió gratuïta té tots dos modes de joc i totes les funcions. Està limitada a {free_players} jugadors i {free_games} partides al dia. Cap de les dues versions té anuncis."
     - q: "Què desbloqueja el joc complet?"
-      a: "Partides il·limitades i fins a quatre jugadors, mentre tinguis l’app. És una sola compra dins l’app, no una subscripció, i les actualitzacions futures hi estan incloses. L’App Store et mostra el preu en la teva moneda."
+      a: "Partides il·limitades i fins a quatre jugadors, mentre tinguis l’app. És una sola compra dins l’app, no una subscripció, i les actualitzacions futures hi estan incloses. L’App Store i Google Play et mostren el preu en la teva moneda."
     - q: "Com es juga al Yatzy?"
       a: "A cada torn tires cinc daus fins a tres vegades i guardes els que vulguis entre tirades. Després anotes els daus en una casella buida del full de punts, com ara un full house, una escala o un Yatzy (cinc daus iguals). Quan totes les caselles són plenes, guanya el total més alt."
     - q: "Quina diferència hi ha entre el Yatzy clàssic i el mode Rainbow?"
       a: "El Clàssic és el joc de sempre, de 13 rondes amb cinc daus de color ivori. Al Rainbow, cada dau també surt vermell, verd o blau, i cinc caselles més puntuen els colors: Vermell, Verd, Blau, Full house de colors i Yatzy de colors. Una partida dura 18 rondes."
-    - q: "El vaig comprar en un altre iPhone. He de tornar a pagar?"
-      a: "No. Obre {app} amb la sessió iniciada amb el mateix compte d’Apple i toca Restaura la compra. El desbloqueig torna a l’instant."
+    - q: "El vaig comprar en un altre telèfon. He de tornar a pagar?"
+      a: "No. Obre {app} amb la sessió iniciada amb el mateix compte d’Apple (a l’iPhone) o de Google (a l’Android) i toca Restaura la compra. El desbloqueig torna a l’instant. Una compra a l’iPhone no serveix a l’Android, ni a l’inrevés."
     - q: "Com funcionen els daus de colors del mode Rainbow?"
       a: "Al mode Rainbow, cada dau surt vermell, verd o blau a l’atzar a cada tirada, amb la mateixa probabilitat per a cada color. El color no té res a veure amb el número, així que un 6 vermell és tan probable com un 6 blau."
     - q: "Puc jugar contra l’ordinador?"
@@ -185,7 +186,7 @@ faq:
     - q: "Puc jugar sense connexió?"
       a: "Sí. {app} funciona del tot sense connexió i no necessites cap compte."
     - q: "En quins dispositius funciona?"
-      a: "A l’iPhone amb iOS 18 o posterior. No hi ha versió per a Android."
+      a: "A l’iPhone amb iOS 18 o posterior, i a telèfons i tauletes Android amb Android 8 o posterior."
     - q: "Quines dades recolliu?"
       a: "Molt poques, i res que t’identifiqui: informes d’errors anònims per poder corregir-los, i recomptes anònims de coses com les partides jugades per millorar el joc. No hi ha anuncis ni seguiment."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: "Agafa una cadira"
-  body: "La teva taula t’espera. Descarrega {app} gratis a l’iPhone i descobreix quant trigues a treure el teu primer Yatzy de colors."
+  body: "La teva taula t’espera. Descarrega {app} gratis a l’iPhone o l’Android i descobreix quant trigues a treure el teu primer Yatzy de colors."
 
 footer:
   privacy: "Privadesa"
@@ -201,7 +202,7 @@ footer:
   more_by: "Més de {developer}"
   language: "Idioma"
   copyright: "© {year} {developer}. Tots els drets reservats."
-  trademark: "Apple, el logotip d’Apple i iPhone són marques comercials d’Apple Inc., registrades als Estats Units i en altres països. App Store és una marca de servei d’Apple Inc."
+  trademark: "Apple, el logotip d’Apple i iPhone són marques comercials d’Apple Inc., registrades als Estats Units i en altres països. App Store és una marca de servei d’Apple Inc. Google Play i el logotip de Google Play són marques comercials de Google LLC."
 
 privacy:
   title: "Política de privadesa"
@@ -214,16 +215,16 @@ privacy:
     <p>{app} és obra de {developer}, un desenvolupador independent del Regne Unit, que és el responsable del tractament de les poques dades que es descriuen aquí.</p>
 
     <h2>Què es queda al teu dispositiu</h2>
-    <p>Les partides en curs, els noms dels jugadors, les puntuacions, el recompte de victòries i la configuració es desen només al teu iPhone. Nosaltres no els veiem mai.</p>
+    <p>Les partides en curs, els noms dels jugadors, les puntuacions, el recompte de victòries i la configuració es desen només al teu dispositiu. Nosaltres no els veiem mai.</p>
 
     <h2>Informes d’errors i de bloquejos</h2>
-    <p>Si {app} es bloqueja o troba un error, envia un informe al nostre servei de supervisió d’errors, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Un informe només conté detalls tècnics: què ha fallat al codi, la versió de l’app, el model d’iPhone, la versió d’iOS i l’idioma. No inclou el teu nom, els noms dels jugadors, el teu compte d’Apple, la teva ubicació ni cap identificador publicitari. Fem servir aquests informes només per trobar i corregir errors, i es conserven un màxim de 90 dies.</p>
+    <p>Si {app} es bloqueja o troba un error, envia un informe al nostre servei de supervisió d’errors, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Un informe només conté detalls tècnics: què ha fallat al codi, la versió de l’app, el model del dispositiu, la versió d’iOS o d’Android i l’idioma. No inclou el teu nom, els noms dels jugadors, el teu compte d’Apple o de Google, la teva ubicació ni cap identificador publicitari. Fem servir aquests informes només per trobar i corregir errors, i es conserven un màxim de 90 dies.</p>
 
     <h2>Estadístiques d’ús</h2>
-    <p>Per saber quines parts del joc agraden més, {app} compta esdeveniments anònims, com ara l’inici o el final d’una partida, el mode de joc i el nombre de jugadors. Fem servir <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Alemanya), un servei d’analítica centrat en la privadesa i dissenyat perquè no pugui identificar ningú. En lloc d’un identificador del dispositiu o de l’usuari, rep un valor aleatori que se sala i es converteix en un hash al teu iPhone, de manera que no es pot relacionar amb tu, i no desa adreces IP. Els recomptes no s’utilitzen per a publicitat, no es combinen amb altres dades i no es comparteixen amb ningú més.</p>
+    <p>Per saber quines parts del joc agraden més, {app} compta esdeveniments anònims, com ara l’inici o el final d’una partida, el mode de joc i el nombre de jugadors. Fem servir <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Alemanya), un servei d’analítica centrat en la privadesa i dissenyat perquè no pugui identificar ningú. En lloc d’un identificador del dispositiu o de l’usuari, rep un valor aleatori que se sala i es converteix en un hash al teu dispositiu, de manera que no es pot relacionar amb tu, i no desa adreces IP. Els recomptes no s’utilitzen per a publicitat, no es combinen amb altres dades i no es comparteixen amb ningú més.</p>
 
     <h2>Compres</h2>
-    <p>El desbloqueig del joc complet el gestiona íntegrament Apple a través de l’App Store. Nosaltres no veiem mai les teves dades de pagament. Apple només comunica a l’app si s’ha comprat el desbloqueig.</p>
+    <p>El desbloqueig del joc complet el gestiona íntegrament Apple a través de l’App Store a l’iPhone, i Google a través de Google Play a l’Android. Nosaltres no veiem mai les teves dades de pagament. La botiga només comunica a l’app si s’ha comprat el desbloqueig.</p>
 
     <h2>El que no fem mai</h2>
     <p>No mostrem anuncis, no venem dades, no fem servir identificadors publicitaris, no et fem seguiment a través d’altres apps o llocs web i no et demanem accés als contactes, les fotos, la ubicació, la càmera ni el micròfon.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Ajuda amb {app}: com es juga al Yatzy i al mode Rainbow, com restaurar la compra i com contactar amb nosaltres."
   intro: "Alguna cosa no funciona o tens un dubte sobre les regles? La majoria de respostes són aquí sota. Si no hi trobes la teva, escriu-nos i et respondrem tan aviat com puguem."
   contact_title: "Contacta’ns"
-  contact_body: "Envia’ns un correu i digues-nos quin iPhone i quina versió d’iOS fas servir. Una captura de pantalla també ajuda."
+  contact_body: "Envia’ns un correu i digues-nos quin telèfon i quina versió d’iOS o d’Android fas servir. Una captura de pantalla també ajuda."
   contact_cta: "Escriu a l’assistència"
   contact_pending: "Abans del llançament afegirem aquí una adreça de correu d’assistència."
   restore_title: "Restaurar la compra"
-  restore_body: "En un iPhone nou o restablert, obre {app}, obre el menú i toca Restaura la compra. Assegura’t que has iniciat la sessió amb el compte d’Apple amb què el vas comprar."
+  restore_body: "En un telèfon nou o restablert, obre {app}, obre el menú i toca Restaura la compra. Assegura’t que has iniciat la sessió amb el compte d’Apple o de Google amb què el vas comprar."
   rules_title: "Les regles"
   rules_body: "A cada torn, tira fins a tres vegades. Entre tirades, guarda els daus que vulguis i torna a tirar la resta. Després anota els daus en una casella buida, encara que signifiqui fer-hi un zero. Quan totes les caselles són plenes, guanya el total més alt. Fes 63 o més a la fila de dalt per a una bonificació de 35 punts; cada Yatzy extra després del primer, de 50, en val 100 més."
   rules_rainbow: "El mode Rainbow afegeix Vermell, Verd, Blau, Full house de colors i Yatzy de colors. A l’app, mantén premuda qualsevol casella per veure’n la regla."

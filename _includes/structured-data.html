@@ -7,13 +7,13 @@
   "description": {{ t.meta.description | jsonify }},
   "applicationCategory": "GameApplication",
   "applicationSubCategory": "Dice game",
-  "operatingSystem": "iOS 18.0 or later",
+  "operatingSystem": "iOS 18.0 or later, Android 8.0 or later",
   "url": "{{ site.url }}{{ base }}/",
   "image": "{{ site.url }}/assets/img/og.png",
   "inLanguage": {{ enabled_langs | jsonify }},
   "author": { "@type": "Person", "name": "{{ site.app.developer }}" },
   "downloadUrl": "{{ site.store.url }}",
-  "installUrl": "{{ site.store.url }}",
+  "installUrl": ["{{ site.store.url }}", "{{ site.google_play.url }}"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{ site.store.currency }}" }
 }
 </script>

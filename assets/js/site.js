@@ -23,6 +23,17 @@
     });
   });
 
+  // The Download button goes straight to this phone's store; elsewhere it shows both badges.
+  var ua = navigator.userAgent;
+  var platform = /android/i.test(ua) ? 'android'
+    : (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) ? 'ios' : null;
+  if (platform) {
+    document.querySelectorAll('[data-store-link]').forEach(function (a) {
+      a.href = a.getAttribute('data-' + platform);
+      a.rel = 'noopener';
+    });
+  }
+
   if ('IntersectionObserver' in window) {
     var revealables = document.querySelectorAll('.section__head, .mode, .combo, .feature, .plan, .promise, .qa, .closing__tray, .board__card, .board__table');
     var io = new IntersectionObserver(function (entries) {

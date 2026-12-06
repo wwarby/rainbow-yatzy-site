@@ -2,10 +2,10 @@
 
 meta:
   locale: da_DK
-  title: "{app}: Gratis Yatzy-terningspil til iPhone"
-  description: "Terningspillet Yatzy på iPhone med ægte 3D-terninger: klassisk eller i rød, grøn og blå. Mod computeren eller vennerne. Gratis, offline og uden reklamer."
+  title: "{app}: Gratis Yatzy-terningspil til iPhone og Android"
+  description: "Terningspillet Yatzy på iPhone og Android med ægte 3D-terninger: klassisk eller i rød, grøn og blå. Mod computeren eller vennerne. Gratis, offline og uden reklamer."
   og_title: "{app} · Fem terninger. Tre farver. Ét perfekt slag."
-  og_description: "Det klassiske Yatzy-terningspil på et luksuriøst spillebord, med et farverigt twist. Gratis på iPhone, uden reklamer, og ét køb låser alt op."
+  og_description: "Det klassiske Yatzy-terningspil på et luksuriøst spillebord, med et farverigt twist. Gratis på iPhone og Android, uden reklamer, og ét køb låser alt op."
   og_image_alt: "Røde, grønne og blå terninger på et spillebord af valnød og filt ved siden af en pointbog i læder"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: "Hent i App Store"
-  platform: "Til iPhone"
+  play_badge_alt: Nu på Google Play
+  platform: "Til iPhone og Android"
   language: "Sprog"
 
 hero:
   eyebrow: "Terningspillet Yatzy, smukkere end nogensinde"
   tagline: "Fem terninger. Tre farver. Ét perfekt slag."
-  lede: "Yatzy til iPhone, spillet på et luksuriøst spillebord. Blanke, lakerede terninger triller hen over valnød og filt, og dine point skrives med guld i en pointbog i læder. Spil klassisk Yatzy, eller skift til <em>Regnbue</em>, hvor hver terning også lander rød, grøn eller blå."
+  lede: "Yatzy til iPhone og Android, spillet på et luksuriøst spillebord. Blanke, lakerede terninger triller hen over valnød og filt, og dine point skrives med guld i en pointbog i læder. Spil klassisk Yatzy, eller skift til <em>Regnbue</em>, hvor hver terning også lander rød, grøn eller blå."
   free_note: "Gratis at spille · Ét køb låser alt op"
   screenshot_alt: "Et spil i gang: pointbogen øverst, terningerne på filten i midten og to holdte terninger i holderen"
   scroll: "Prøv en tur"
@@ -162,7 +163,7 @@ pricing:
     - "Ingen reklamer. Hverken nu eller nogensinde."
     - "Ingen abonnementer eller årsplaner."
     - "Ingen mønter, ædelsten, energi eller lootbokse."
-  price_note: "App Store viser prisen i din egen valuta, før du køber."
+  price_note: "App Store og Google Play viser prisen i din egen valuta, før du køber."
 
 faq:
   eyebrow: "Spørgsmål"
@@ -171,13 +172,13 @@ faq:
     - q: "Er spillet virkelig gratis?"
       a: "Ja. Gratisversionen har begge spiltilstande og alle funktioner. Den er begrænset til {free_players} spillere og {free_games} spil om dagen. Der er ingen reklamer i nogen af versionerne."
     - q: "Hvad låser det fulde spil op for?"
-      a: "Ubegrænset antal spil og op til fire spillere, så længe du har appen. Det er ét enkelt køb i appen, ikke et abonnement, og fremtidige opdateringer er inkluderet. App Store viser prisen i din valuta."
+      a: "Ubegrænset antal spil og op til fire spillere, så længe du har appen. Det er ét enkelt køb i appen, ikke et abonnement, og fremtidige opdateringer er inkluderet. App Store og Google Play viser prisen i din valuta."
     - q: "Hvordan spiller man Yatzy?"
       a: "I hver tur slår du med fem terninger op til tre gange og beholder dem, du vil, mellem slagene. Derefter skriver du terningerne i ét tomt felt på pointskemaet, for eksempel fuldt hus, en straight eller Yatzy (fem ens). Når alle felter er udfyldt, vinder den højeste sum."
     - q: "Hvad er forskellen på klassisk Yatzy og Regnbue?"
       a: "Klassisk er det velkendte spil på 13 runder med fem elfenbensfarvede terninger. I Regnbue lander hver terning også rød, grøn eller blå, og fem ekstra felter giver point for farver: Rød, Grøn, Blå, Farve fuldt hus og Farve Yatzy. Et spil varer 18 runder."
-    - q: "Købt på en anden iPhone – skal jeg betale igen?"
-      a: "Nej. Åbn {app}, mens du er logget ind med den samme Apple-konto, og tryk på Gendan køb. Så er det fulde spil låst op igen med det samme."
+    - q: "Købt på en anden telefon – skal jeg betale igen?"
+      a: "Nej. Åbn {app}, mens du er logget ind med den samme Apple-konto (iPhone) eller Google-konto (Android), og tryk på Gendan køb. Så er det fulde spil låst op igen med det samme. Et køb på iPhone gælder ikke på Android og omvendt."
     - q: "Hvordan virker regnbueterningerne?"
       a: "I Regnbuetilstand lander hver terning tilfældigt rød, grøn eller blå ved hvert kast, med lige stor chance for hver farve. Farven har intet med tallet at gøre, så en rød 6'er er lige så sandsynlig som en blå 6'er."
     - q: "Kan jeg spille mod computeren?"
@@ -185,7 +186,7 @@ faq:
     - q: "Kan jeg spille offline?"
       a: "Ja. {app} kan spilles helt offline, og du behøver ikke en konto."
     - q: "Hvilke enheder kører spillet på?"
-      a: "iPhone med iOS 18 eller nyere. Der findes ingen Android-version."
+      a: "iPhone med iOS 18 eller nyere samt Android-telefoner og -tablets med Android 8 eller nyere."
     - q: "Hvilke data indsamler I?"
       a: "Meget lidt, og intet, der identificerer dig: anonyme nedbrudsrapporter, så vi kan rette fejl, og anonyme optællinger af f.eks. spillede spil, så vi kan gøre spillet bedre. Der er ingen reklamer og ingen sporing."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: "Tag plads ved bordet"
-  body: "Dit bord er klar. Hent {app} gratis til iPhone, og se, hvor længe der går, før du slår din første Farve Yatzy."
+  body: "Dit bord er klar. Hent {app} gratis til iPhone eller Android, og se, hvor længe der går, før du slår din første Farve Yatzy."
 
 footer:
   privacy: "Privatliv"
@@ -201,7 +202,7 @@ footer:
   more_by: "Mere fra {developer}"
   language: "Sprog"
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple-logoet og iPhone er varemærker tilhørende Apple Inc., der er registreret i USA og andre lande. App Store er et servicemærke tilhørende Apple Inc."
+  trademark: "Apple, Apple-logoet og iPhone er varemærker tilhørende Apple Inc., der er registreret i USA og andre lande. App Store er et servicemærke tilhørende Apple Inc. Google Play og Google Play-logoet er varemærker tilhørende Google LLC."
 
 privacy:
   title: "Privatlivspolitik"
@@ -214,16 +215,16 @@ privacy:
     <p>{app} er udviklet af {developer}, en uafhængig udvikler i Det Forenede Kongerige, som er dataansvarlig for de få data, der beskrives her.</p>
 
     <h2>Det, der bliver på din enhed</h2>
-    <p>Dine igangværende spil, spillernavne, point, sejre og indstillinger gemmes kun på din iPhone. Vi ser dem aldrig.</p>
+    <p>Dine igangværende spil, spillernavne, point, sejre og indstillinger gemmes kun på din enhed. Vi ser dem aldrig.</p>
 
     <h2>Nedbruds- og fejlrapporter</h2>
-    <p>Hvis {app} går ned eller støder på en fejl, sender appen en rapport til vores fejlovervågningstjeneste, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). En rapport indeholder kun tekniske oplysninger: hvad der gik galt i koden, appversionen, din iPhone-model, iOS-version og sprog. Den indeholder ikke dit navn, spillernavne, din Apple-konto, din placering eller et annoncerings-id. Vi bruger kun disse rapporter til at finde og rette fejl, og de opbevares i højst 90 dage.</p>
+    <p>Hvis {app} går ned eller støder på en fejl, sender appen en rapport til vores fejlovervågningstjeneste, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). En rapport indeholder kun tekniske oplysninger: hvad der gik galt i koden, appversionen, din enhedsmodel, iOS- eller Android-version og sprog. Den indeholder ikke dit navn, spillernavne, din Apple- eller Google-konto, din placering eller et annoncerings-id. Vi bruger kun disse rapporter til at finde og rette fejl, og de opbevares i højst 90 dage.</p>
 
     <h2>Brugsstatistik</h2>
-    <p>For at finde ud af, hvilke dele af spillet folk kan lide, tæller {app} anonyme hændelser, f.eks. at et spil startes eller afsluttes, spiltilstanden og antallet af spillere. Vi bruger <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Tyskland), en analysetjeneste med fokus på privatliv, der er bygget, så den ikke kan identificere nogen. I stedet for et enheds- eller bruger-id modtager den en tilfældig værdi, der saltes og hashes på din iPhone, så den ikke kan spores tilbage til dig, og den gemmer ikke IP-adresser. Optællingerne bruges ikke til reklamer, kombineres ikke med andre data og deles ikke med andre.</p>
+    <p>For at finde ud af, hvilke dele af spillet folk kan lide, tæller {app} anonyme hændelser, f.eks. at et spil startes eller afsluttes, spiltilstanden og antallet af spillere. Vi bruger <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Tyskland), en analysetjeneste med fokus på privatliv, der er bygget, så den ikke kan identificere nogen. I stedet for et enheds- eller bruger-id modtager den en tilfældig værdi, der saltes og hashes på din enhed, så den ikke kan spores tilbage til dig, og den gemmer ikke IP-adresser. Optællingerne bruges ikke til reklamer, kombineres ikke med andre data og deles ikke med andre.</p>
 
     <h2>Køb</h2>
-    <p>Oplåsningen af det fulde spil håndteres udelukkende af Apple via App Store. Vi ser aldrig dine betalingsoplysninger. Apple fortæller kun appen, om oplåsningen er købt.</p>
+    <p>Oplåsningen af det fulde spil håndteres udelukkende af Apple via App Store på iPhone og af Google via Google Play på Android. Vi ser aldrig dine betalingsoplysninger. Butikken fortæller kun appen, om oplåsningen er købt.</p>
 
     <h2>Det gør vi aldrig</h2>
     <p>Vi viser ikke reklamer, sælger ikke data, bruger ikke annoncerings-id'er, sporer dig ikke på tværs af andre apps eller websteder og beder ikke om adgang til dine kontakter, fotos, placering, kamera eller mikrofon.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Hjælp til {app}: sådan spiller du Yatzy og Regnbuetilstand, sådan gendanner du dit køb, og sådan kontakter du os."
   intro: "Virker noget ikke, eller har du et spørgsmål om reglerne? De fleste svar finder du nedenfor. Hvis dit svar ikke er der, så skriv til os, så svarer vi så hurtigt som muligt."
   contact_title: "Kontakt os"
-  contact_body: "Send os en e-mail, og fortæl os, hvilken iPhone og hvilken iOS-version du bruger. Et skærmbillede hjælper også."
+  contact_body: "Send os en e-mail, og fortæl os, hvilken telefon og hvilken iOS- eller Android-version du bruger. Et skærmbillede hjælper også."
   contact_cta: "Skriv til support"
   contact_pending: "Der kommer en e-mailadresse til support her inden lanceringen."
   restore_title: "Gendan dit køb"
-  restore_body: "På en ny eller nulstillet iPhone skal du åbne {app}, åbne menuen og trykke på Gendan køb. Sørg for, at du er logget ind med den Apple-konto, du købte spillet med."
+  restore_body: "På en ny eller nulstillet telefon skal du åbne {app}, åbne menuen og trykke på Gendan køb. Sørg for, at du er logget ind med den Apple- eller Google-konto, du købte spillet med."
   rules_title: "Reglerne"
   rules_body: "I hver tur slår du op til tre gange. Mellem slagene beholder du de terninger, du vil, og slår med resten. Derefter skriver du dine terninger i ét tomt felt, også selvom det giver nul. Når alle felter er udfyldt, vinder den højeste sum. Få 63 eller mere i øverste række for en bonus på 35 point, og hver ekstra Yatzy efter din første på 50 giver 100 point mere."
   rules_rainbow: "Regnbuetilstand tilføjer Rød, Grøn, Blå, Farve fuldt hus og Farve Yatzy. I appen kan du holde fingeren på et felt for at se reglen."
