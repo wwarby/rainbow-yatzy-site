@@ -23,7 +23,7 @@ nav:
 
 store:
   badge_alt: "在 App Store 下载"
-  badge_alt_play: "去商店下载 Google Play"
+  badge_alt_play: "在 Google Play 上下载"
   platform: "适用于 iPhone、iPad、Mac 和 Android"
   language: "语言"
 
