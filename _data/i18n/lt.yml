@@ -2,10 +2,10 @@
 
 meta:
   locale: lt_LT
-  title: "{app}: nemokamas Yatzy kauliukų žaidimas iPhone"
-  description: "Yatzy jūsų iPhone su tikrais 3D kauliukais: klasikinės taisyklės ir Vaivorykštės režimas. Prieš kompiuterį ar draugus. Nemokamai, be interneto, be reklamų."
+  title: "{app}: nemokamas Yatzy – iPhone, Mac ir Android"
+  description: "Yatzy su tikrais 3D kauliukais jūsų iPhone, iPad, Mac ar Android įrenginyje: klasikinės taisyklės ir Vaivorykštės režimas. Nemokamai, be interneto, be reklamų."
   og_title: "„{app}“ · Penki kauliukai. Trys spalvos. Vienas tobulas metimas."
-  og_description: "Klasikinis Yatzy kauliukų žaidimas ant prabangaus žaidimų stalo – su spalvingu posūkiu. Nemokamas iPhone, be reklamų, o vienas mokėjimas atrakina viską."
+  og_description: "Klasikinis Yatzy kauliukų žaidimas ant prabangaus žaidimų stalo – su spalvingu posūkiu. Nemokamas iPhone, iPad, Mac ir Android įrenginiams. Be reklamų, o vienas mokėjimas atrakina viską."
   og_image_alt: "Raudoni, žali ir mėlyni kauliukai ant riešutmedžio žaidimų stalo su veltinio paviršiumi šalia odinės taškų knygos"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: Atsisiųskite iš App Store
-  platform: Skirta iPhone
+  badge_alt_play: Gauti iš Google Play
+  platform: "Skirta iPhone, iPad, Mac ir Android"
   language: Kalba
 
 hero:
   eyebrow: Yatzy kauliukų žaidimas – gražesnis nei bet kada
   tagline: Penki kauliukai. Trys spalvos. Vienas tobulas metimas.
-  lede: "Yatzy jūsų iPhone – ant prabangaus žaidimų stalo. Blizgūs lakuoti kauliukai rieda per riešutmedį ir veltinį, o jūsų taškai auksu įrašomi į odinę taškų knygą. Žaiskite klasikinį Yatzy arba perjunkite į <em>Vaivorykštę</em>, kur kiekvienas kauliukas dar iškrenta raudonas, žalias arba mėlynas."
+  lede: "Yatzy jūsų iPhone, iPad, Mac ar Android įrenginyje – ant prabangaus žaidimų stalo. Blizgūs lakuoti kauliukai rieda per riešutmedį ir veltinį, o jūsų taškai auksu įrašomi į odinę taškų knygą. Žaiskite klasikinį Yatzy arba perjunkite į <em>Vaivorykštę</em>, kur kiekvienas kauliukas dar iškrenta raudonas, žalias arba mėlynas."
   free_note: "Žaiskite nemokamai · Vienas pirkinys atrakina viską"
   screenshot_alt: "Vykstantis žaidimas: viršuje taškų knyga, viduryje kauliukai ant veltinio, o du pasilikti kauliukai – stovelyje"
   scroll: Išbandykite ėjimą
@@ -128,7 +129,7 @@ features:
       body: "Kompiuteris apskaičiuoja kiekvieno metimo ir kiekvieno langelio tikimybes, o jūs galite stebėti, kaip jis žaisdamas pasilieka kauliukus ir renkasi taškus. Vertas varžovas."
     - icon: friends
       title: Žaiskite paeiliui
-      body: "Iki keturių žaidėjų viename telefone – žmonės ir kompiuteriniai žaidėjai bet kokiu deriniu. „{app}“ įsimena jūsų vardus ir skaičiuoja pergales."
+      body: "Iki keturių žaidėjų viename įrenginyje – žmonės ir kompiuteriniai žaidėjai bet kokiu deriniu. „{app}“ įsimena jūsų vardus ir skaičiuoja pergales."
     - icon: offline
       title: Žaiskite bet kur
       body: "Nereikia nei paskyros, nei prisijungimo, nei interneto ryšio. Žaidimas išsaugomas eigoje, tad galite jį pratęsti vėliau."
@@ -139,7 +140,7 @@ features:
 pricing:
   eyebrow: Kainos
   title: Žaiskite nemokamai. Atrakinkite kartą – ir turėkite visam laikui.
-  intro: "Išbandykite visas žaidimo dalis nemokamai. Jei įprasite, atrakinkite jį vienu pirkiniu, ir jis bus jūsų – visuose jūsų įrenginiuose ir visam laikui."
+  intro: "Išbandykite visas žaidimo dalis nemokamai. Jei įprasite, atrakinkite jį vienu pirkiniu, ir jis bus jūsų visam laikui – kiekviename įrenginyje, prisijungusiame prie tos pačios parduotuvės paskyros."
   free_name: Nemokama
   free_price: "Nemokamai"
   free_caption: Išbandymui
@@ -162,7 +163,7 @@ pricing:
     - Jokių reklamų. Nei dabar, nei kada nors.
     - Jokių prenumeratų ar metinių planų.
     - Jokių monetų, brangakmenių, energijos ar prizų dėžučių.
-  price_note: "Prieš pirkdami App Store matysite kainą savo valiuta."
+  price_note: "Prieš pirkdami App Store ir Google Play parduotuvėse matysite kainą savo valiuta."
 
 faq:
   eyebrow: Klausimai
@@ -171,13 +172,13 @@ faq:
     - q: Ar žaidimas tikrai nemokamas?
       a: "Taip. Nemokamoje versijoje yra abu žaidimo režimai ir visos funkcijos. Ji ribojama iki {free_players} žaidėjų ir {free_games} žaidimų per dieną. Reklamų nėra nė vienoje versijoje."
     - q: Ką atrakina pilnas žaidimas?
-      a: "Neribotą žaidimų skaičių ir iki keturių žaidėjų – tol, kol turite programėlę. Tai vienas pirkinys programėlėje, o ne prenumerata, ir būsimi atnaujinimai įskaičiuoti. App Store rodo kainą jūsų valiuta."
+      a: "Neribotą žaidimų skaičių ir iki keturių žaidėjų – tol, kol turite programėlę. Tai vienas pirkinys programėlėje, o ne prenumerata, ir būsimi atnaujinimai įskaičiuoti. Parduotuvė rodo kainą jūsų valiuta."
     - q: Kaip žaisti Yatzy?
       a: "Per kiekvieną ėjimą penkis kauliukus metate iki trijų kartų, o tarp metimų galite pasilikti norimus. Tada taškus įrašote į vieną tuščią taškų lentelės langelį, pavyzdžiui, pilną trobą, eilę ar jacą (penki vienodi). Kai visi langeliai užpildyti, laimi didžiausia suma."
     - q: Kuo skiriasi klasikinis Yatzy ir Vaivorykštė?
       a: "Klasikinis – tai pažįstamas 13 raundų žaidimas su penkiais dramblio kaulo spalvos kauliukais. Vaivorykštėje kiekvienas kauliukas dar iškrenta raudonas, žalias arba mėlynas, o penki papildomi langeliai skiria taškus už spalvas: Raudona, Žalia, Mėlyna, Spalvota pilna troba ir Spalvotas jacas. Žaidimas trunka 18 raundų."
-    - q: Pirkau kitame iPhone. Ar reikės mokėti dar kartą?
-      a: "Ne. Atidarykite „{app}“ prisijungę ta pačia Apple paskyra ir bakstelėkite „Atkurti pirkinį“. Pilnas žaidimas iškart vėl bus atrakintas."
+    - q: "Pirkau kitame įrenginyje. Ar reikės mokėti dar kartą?"
+      a: "Ne. Atidarykite „{app}“ bet kuriame iPhone, iPad ar Mac, prisijungę ta pačia Apple paskyra, arba bet kuriame Android įrenginyje, prisijungę ta pačia Google paskyra, ir bakstelėkite „Atkurti pirkinį“. Pilnas žaidimas iškart vėl bus atrakintas. Pirkiniai neperkeliami tarp Apple ir Android."
     - q: Kaip veikia vaivorykštės kauliukai?
       a: "Vaivorykštės režime kiekvienas kauliukas per kiekvieną metimą atsitiktinai iškrenta raudonas, žalias arba mėlynas, o kiekvienos spalvos tikimybė vienoda. Spalva nesusijusi su skaičiumi, todėl raudonas šešetas tiek pat tikėtinas kaip ir mėlynas šešetas."
     - q: Ar galima žaisti prieš kompiuterį?
@@ -185,7 +186,7 @@ faq:
     - q: Ar galima žaisti be interneto?
       a: "Taip. „{app}“ veikia visiškai be interneto, o paskyros nereikia."
     - q: Kokiuose įrenginiuose veikia žaidimas?
-      a: "iPhone su iOS 18 ar naujesne versija. Android versijos nėra."
+      a: "iPhone ir iPad su iOS 18 ar naujesne versija, Mac kompiuteriai su macOS 15 Sequoia ar naujesne versija ir Android telefonai bei planšetės su Android 8.0 ar naujesne versija."
     - q: Kokius duomenis renkate?
       a: "Labai mažai ir nieko, kas leistų nustatyti jūsų tapatybę: anoniminius strigčių pranešimus, kad galėtume taisyti klaidas, ir anoniminę statistiką, pavyzdžiui, kiek sužaista žaidimų, kad galėtume tobulinti žaidimą. Nėra nei reklamų, nei sekimo."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Prisitraukite kėdę
-  body: "Jūsų stalas paruoštas. Atsisiųskite „{app}“ į savo iPhone nemokamai ir pažiūrėkite, kiek užtruks, kol išmesite pirmąjį spalvotą jacą."
+  body: "Jūsų stalas paruoštas. Atsisiųskite „{app}“ nemokamai ir pažiūrėkite, kiek užtruks, kol išmesite pirmąjį spalvotą jacą."
 
 footer:
   privacy: Privatumas
@@ -201,7 +202,7 @@ footer:
   more_by: "Kitos {developer} programėlės"
   language: Kalba
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple logotipas ir iPhone yra Apple Inc. prekių ženklai, registruoti JAV ir kitose šalyse. App Store yra Apple Inc. paslaugų ženklas."
+  trademark: "Apple, Apple logotipas, iPhone, iPad ir Mac yra Apple Inc. prekių ženklai, registruoti JAV ir kitose šalyse. App Store yra Apple Inc. paslaugų ženklas. Google Play ir Google Play logotipas yra Google LLC prekių ženklai."
 
 privacy:
   title: Privatumo politika
@@ -214,16 +215,16 @@ privacy:
     <p>„{app}“ sukūrė {developer} – nepriklausomas kūrėjas iš Jungtinės Karalystės, kuris yra čia aprašytų nedaugelio duomenų valdytojas.</p>
 
     <h2>Kas lieka jūsų įrenginyje</h2>
-    <p>Jūsų nebaigti žaidimai, žaidėjų vardai, rezultatai, pergalių suvestinės ir nustatymai saugomi tik jūsų iPhone. Mes jų niekada nematome.</p>
+    <p>Jūsų nebaigti žaidimai, žaidėjų vardai, rezultatai, pergalių suvestinės ir nustatymai saugomi tik jūsų įrenginyje. Mes jų niekada nematome.</p>
 
     <h2>Strigčių ir klaidų pranešimai</h2>
-    <p>Jei „{app}“ užstringa arba įvyksta klaida, programėlė siunčia pranešimą mūsų klaidų stebėjimo paslaugai <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Pranešime yra tik techninė informacija: kas nutiko kode, programėlės versija, jūsų iPhone modelis, iOS versija ir kalba. Jame nėra jūsų vardo, žaidėjų vardų, jūsų Apple paskyros, buvimo vietos ar reklamos identifikatoriaus. Šiuos pranešimus naudojame tik klaidoms rasti ir taisyti, o saugome juos ne ilgiau kaip 90 dienų.</p>
+    <p>Jei „{app}“ užstringa arba įvyksta klaida, programėlė siunčia pranešimą mūsų klaidų stebėjimo paslaugai <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Pranešime yra tik techninė informacija: kas nutiko kode, programėlės versija, jūsų įrenginio modelis, operacinės sistemos versija ir kalba. Jame nėra jūsų vardo, žaidėjų vardų, jūsų Apple ar Google paskyros, buvimo vietos ar reklamos identifikatoriaus. Šiuos pranešimus naudojame tik klaidoms rasti ir taisyti, o saugome juos ne ilgiau kaip 90 dienų.</p>
 
     <h2>Naudojimo statistika</h2>
-    <p>Kad sužinotume, kurios žaidimo dalys žmonėms patinka, „{app}“ skaičiuoja anoniminius įvykius, pavyzdžiui, žaidimo pradžią ar pabaigą, žaidimo režimą ir žaidėjų skaičių. Naudojame <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Vokietija) – privatumui pirmenybę teikiančią analitikos paslaugą, sukurtą taip, kad ji negalėtų nustatyti niekieno tapatybės. Vietoj įrenginio ar naudotojo ID ji gauna atsitiktinę reikšmę, kuriai jūsų iPhone pritaikoma druska (salt) ir maišos funkcija (hash), todėl jos neįmanoma susieti su jumis, o IP adresų paslauga nesaugo. Suskaičiuoti duomenys nenaudojami reklamai, nesujungiami su kitais duomenimis ir niekam kitam neperduodami.</p>
+    <p>Kad sužinotume, kurios žaidimo dalys žmonėms patinka, „{app}“ skaičiuoja anoniminius įvykius, pavyzdžiui, žaidimo pradžią ar pabaigą, žaidimo režimą ir žaidėjų skaičių. Naudojame <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Vokietija) – privatumui pirmenybę teikiančią analitikos paslaugą, sukurtą taip, kad ji negalėtų nustatyti niekieno tapatybės. Vietoj įrenginio ar naudotojo ID ji gauna atsitiktinę reikšmę, kuriai jūsų įrenginyje pritaikoma druska (salt) ir maišos funkcija (hash), todėl jos neįmanoma susieti su jumis, o IP adresų paslauga nesaugo. Suskaičiuoti duomenys nenaudojami reklamai, nesujungiami su kitais duomenimis ir niekam kitam neperduodami.</p>
 
     <h2>Pirkimai</h2>
-    <p>Pilno žaidimo atrakinimą visiškai tvarko Apple per App Store. Mes niekada nematome jūsų mokėjimo duomenų. Apple programėlei praneša tik tai, ar atrakinimas nupirktas.</p>
+    <p>Pilno žaidimo atrakinimą visiškai tvarko Apple per App Store arba Google per Google Play. Mes niekada nematome jūsų mokėjimo duomenų. Parduotuvė programėlei praneša tik tai, ar atrakinimas nupirktas.</p>
 
     <h2>Ko mes niekada nedarome</h2>
     <p>Mes nerodome reklamų, neparduodame duomenų, nenaudojame reklamos identifikatorių, nesekame jūsų kitose programėlėse ar svetainėse ir neprašome prieigos prie jūsų kontaktų, nuotraukų, buvimo vietos, kameros ar mikrofono.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Pagalba dėl „{app}“: kaip žaisti Yatzy ir Vaivorykštės režimą, kaip atkurti pirkinį ir kaip su mumis susisiekti."
   intro: "Kažkas neveikia arba turite klausimą apie taisykles? Daugumą atsakymų rasite žemiau. Jei savojo nerandate, susisiekite su mumis ir atsakysime kuo greičiau."
   contact_title: Susisiekite
-  contact_body: "Parašykite mums el. laišką ir nurodykite, kokį iPhone ir kokią iOS versiją naudojate. Ekrano kopija taip pat padės."
+  contact_body: "Parašykite mums el. laišką ir nurodykite, kokį įrenginį ir kokią sistemos versiją naudojate, pvz., iOS, macOS ar Android. Ekrano kopija taip pat padės."
   contact_cta: Rašyti pagalbos tarnybai
   contact_pending: "Pagalbos el. pašto adresas čia bus pridėtas prieš išleidimą."
   restore_title: Pirkinio atkūrimas
-  restore_body: "Naujame ar iš naujo nustatytame iPhone atidarykite „{app}“, atidarykite meniu ir bakstelėkite „Atkurti pirkinį“. Įsitikinkite, kad esate prisijungę ta Apple paskyra, kuria pirkote."
+  restore_body: "Naujame ar iš naujo nustatytame įrenginyje atidarykite „{app}“, atidarykite meniu ir bakstelėkite „Atkurti pirkinį“. Įsitikinkite, kad esate prisijungę ta Apple ar Google paskyra, kuria pirkote."
   rules_title: Taisyklės
   rules_body: "Per kiekvieną ėjimą meskite iki trijų kartų. Tarp metimų pasilikite norimus kauliukus, o likusius meskite iš naujo. Tada įrašykite taškus į vieną tuščią langelį, net jei tai reiškia nulį. Kai visi langeliai užpildyti, laimi didžiausia suma. Surinkite 63 ar daugiau taškų viršutinėje dalyje ir gausite 35 taškų premiją, o kiekvienas papildomas jacas po pirmojo 50 taškų jaco duoda dar 100 taškų."
   rules_rainbow: "Vaivorykštės režimas prideda langelius Raudona, Žalia, Mėlyna, Spalvota pilna troba ir Spalvotas jacas. Programėlėje palaikykite paspaudę bet kurį langelį, kad pamatytumėte jo taisyklę."

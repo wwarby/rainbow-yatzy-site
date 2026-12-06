@@ -2,10 +2,10 @@
 
 meta:
   locale: tr_TR
-  title: "{app}: iPhone için Ücretsiz Yatzy Zar Oyunu"
-  description: "iPhone'da gerçek 3D zarlarla Yatzy zar oyunu. Klasik kurallar ve renkli zarlı Gökkuşağı modu. Bilgisayara veya arkadaşlarına karşı oyna. Ücretsiz, reklamsız."
+  title: "{app}: iPhone, Mac ve Android için Ücretsiz Yatzy"
+  description: "iPhone, iPad, Mac ve Android'de gerçek 3D zarlarla Yatzy zar oyunu. Klasik kurallar ve renkli zarlı Gökkuşağı modu. Ücretsiz, reklamsız."
   og_title: "{app} · Beş zar. Üç renk. Tek bir mükemmel atış."
-  og_description: "Klasik Yatzy zar oyunu, lüks bir oyun masasında ve rengârenk bir dokunuşla. iPhone'da ücretsiz, reklamsız; tek ödemeyle her şeyin kilidi açılır."
+  og_description: "Klasik Yatzy zar oyunu, lüks bir oyun masasında ve rengârenk bir dokunuşla. iPhone, iPad, Mac ve Android'de ücretsiz, reklamsız; tek ödemeyle her şeyin kilidi açılır."
   og_image_alt: "Ceviz ve çuha kaplı bir oyun masasında, deri bir puan defterinin yanında kırmızı, yeşil ve mavi zarlar"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: "App Store'dan İndirin"
-  platform: "iPhone için"
+  badge_alt_play: "İndirin Google Play"
+  platform: "iPhone, iPad, Mac ve Android için"
   language: "Dil"
 
 hero:
   eyebrow: "Yatzy zar oyunu, en güzel hâliyle"
   tagline: "Beş zar. Üç renk. Tek bir mükemmel atış."
-  lede: "iPhone için Yatzy, lüks bir oyun masasında. Parlak cilalı zarlar ceviz ve çuha üzerinde yuvarlanır, puanların deri bir puan defterine altın harflerle yazılır. Klasik Yatzy oyna ya da her zarın ayrıca kırmızı, yeşil veya mavi geldiği <em>Gökkuşağı</em> moduna geç."
+  lede: "iPhone, iPad, Mac ve Android için Yatzy, lüks bir oyun masasında. Parlak cilalı zarlar ceviz ve çuha üzerinde yuvarlanır, puanların deri bir puan defterine altın harflerle yazılır. Klasik Yatzy oyna ya da her zarın ayrıca kırmızı, yeşil veya mavi geldiği <em>Gökkuşağı</em> moduna geç."
   free_note: "Ücretsiz oyna · Tek satın alımla her şey açılır"
   screenshot_alt: "Devam eden bir oyun: üstte puan defteri, ortada çuhanın üzerinde zarlar ve rafta tutulan iki zar"
   scroll: "Bir tur dene"
@@ -128,7 +129,7 @@ features:
       body: "Bilgisayar her atışta ve her kutu için olasılıkları hesaplar; oynarken hangi zarları tuttuğunu ve puanını nereye yazdığını izleyebilirsin. Tam sana layık bir rakip."
     - icon: friends
       title: "Sırayla oyna"
-      body: "Tek telefonda dört oyuncuya kadar, insan ve bilgisayar oyuncuları istediğin gibi karıştırarak. {app} isimlerinizi hatırlar ve galibiyetlerin sayısını tutar."
+      body: "Tek cihazda dört oyuncuya kadar, insan ve bilgisayar oyuncuları istediğin gibi karıştırarak. {app} isimlerinizi hatırlar ve galibiyetlerin sayısını tutar."
     - icon: offline
       title: "Her yerde oyna"
       body: "Hesap, oturum açma ya da internet bağlantısı gerekmez. Oyunun sen oynadıkça kaydedilir; daha sonra kaldığın yerden devam edebilirsin."
@@ -139,7 +140,7 @@ features:
 pricing:
   eyebrow: "Fiyat"
   title: "Ücretsiz oyna. Bir kez aç, ömür boyu senin olsun."
-  intro: "Oyunun her bölümünü ücretsiz dene. Alışkanlık hâline gelirse tek bir satın alımla kilidini aç; oyun tüm cihazlarında, sonsuza kadar senin olsun."
+  intro: "Oyunun her bölümünü ücretsiz dene. Alışkanlık hâline gelirse tek bir satın alımla kilidini aç; oyun, aynı mağaza hesabıyla oturum açılmış her cihazda sonsuza kadar senin olsun."
   free_name: "Ücretsiz"
   free_price: "Ücretsiz"
   free_caption: "Denemek için"
@@ -162,7 +163,7 @@ pricing:
     - "Reklam yok. Ne şimdi ne de hiçbir zaman."
     - "Abonelik ya da yıllık plan yok."
     - "Jeton, mücevher, enerji ya da ganimet kutusu yok."
-  price_note: "App Store, satın almadan önce fiyatı kendi para biriminde gösterir."
+  price_note: "App Store ve Google Play, satın almadan önce fiyatı kendi para biriminde gösterir."
 
 faq:
   eyebrow: "Sorular"
@@ -171,13 +172,13 @@ faq:
     - q: "Gerçekten ücretsiz mi?"
       a: "Evet. Ücretsiz sürümde iki oyun modu ve tüm özellikler var. Yalnızca {free_players} oyuncu ve günde {free_games} oyunla sınırlıdır. İki sürümde de reklam yok."
     - q: "Tam oyun neleri açar?"
-      a: "Uygulama sende olduğu sürece sınırsız oyun ve dört oyuncuya kadar oynama imkânı. Abonelik değil, tek bir uygulama içi satın alımdır ve gelecekteki güncellemeler de dahildir. App Store fiyatı kendi para biriminde gösterir."
+      a: "Uygulama sende olduğu sürece sınırsız oyun ve dört oyuncuya kadar oynama imkânı. Abonelik değil, tek bir uygulama içi satın alımdır ve gelecekteki güncellemeler de dahildir. Mağaza fiyatı kendi para biriminde gösterir."
     - q: "Yatzy nasıl oynanır?"
       a: "Her turda beş zarı en fazla üç kez atarsın ve atışlar arasında istediğin zarları tutarsın. Sonra zarlarını puan tablosundaki boş kutulardan birine yazarsın; örneğin full house, sıralı ya da Yatzy (beş aynı zar). Tüm kutular dolunca en yüksek toplam kazanır."
     - q: "Klasik Yatzy ile Gökkuşağı modu arasındaki fark nedir?"
       a: "Klasik, beş beyaz zarla oynanan bildik 13 turluk oyundur. Gökkuşağı modunda her zar ayrıca kırmızı, yeşil ya da mavi gelir ve beş ek kutu renklere puan verir: Kırmızı, Yeşil, Mavi, Renkli Full House ve Renkli Yatzy. Bir oyun 18 tur sürer."
-    - q: "Başka bir iPhone'da satın aldım. Tekrar ödeme yapacak mıyım?"
-      a: "Hayır. Aynı Apple Hesabı ile oturum açmışken {app} uygulamasını aç ve Satın alımı geri yükle'ye dokun. Kilidin hemen geri gelir."
+    - q: "Başka bir cihazda satın aldım. Tekrar ödeme yapacak mıyım?"
+      a: "Hayır. {app} uygulamasını aynı Apple Hesabı ile oturum açılmış bir iPhone, iPad veya Mac'te ya da aynı Google Hesabı ile oturum açılmış bir Android cihazda aç ve Satın alımı geri yükle'ye dokun. Kilidin hemen geri gelir. Satın alımlar Apple ile Android arasında aktarılmaz."
     - q: "Gökkuşağı zarları nasıl çalışır?"
       a: "Gökkuşağı modunda her zar, her atışta eşit olasılıkla rastgele kırmızı, yeşil ya da mavi gelir. Rengin sayıyla hiçbir ilgisi yoktur; yani kırmızı bir 6 gelme olasılığı mavi bir 6 ile tamamen aynıdır."
     - q: "Bilgisayara karşı oynayabilir miyim?"
@@ -185,7 +186,7 @@ faq:
     - q: "İnternetsiz oynanabilir mi?"
       a: "Evet. {app} tamamen çevrimdışı oynanır ve hesap gerektirmez."
     - q: "Hangi cihazlarda çalışır?"
-      a: "iOS 18 veya sonraki sürümlere sahip iPhone'larda. Android sürümü yoktur."
+      a: "iOS 18 veya sonraki sürümlere sahip iPhone ve iPad'lerde, macOS 15 Sequoia veya sonraki sürümlere sahip Mac'lerde ve Android 8.0 veya sonraki sürümlere sahip Android telefon ve tabletlerde."
     - q: "Hangi verileri topluyorsunuz?"
       a: "Çok az ve seni tanımlayabilecek hiçbir şey yok: hataları düzeltebilmemiz için anonim çökme raporları ve oyunu geliştirebilmemiz için oynanan oyun sayısı gibi anonim sayımlar. Reklam ve takip yoktur."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: "Gel, masaya otur"
-  body: "Masan hazır. {app} uygulamasını iPhone'una ücretsiz indir ve ilk Renkli Yatzy'ni atman ne kadar sürecek, gör."
+  body: "Masan hazır. {app} uygulamasını ücretsiz indir ve ilk Renkli Yatzy'ni atman ne kadar sürecek, gör."
 
 footer:
   privacy: "Gizlilik"
@@ -201,7 +202,7 @@ footer:
   more_by: "{developer} imzalı diğer uygulamalar"
   language: "Dil"
   copyright: "Telif hakkı © {year} {developer}"
-  trademark: "Apple, Apple logosu ve iPhone, Apple Inc.'in ABD ve diğer ülkelerde tescilli ticari markalarıdır. App Store, Apple Inc.'in bir hizmet markasıdır."
+  trademark: "Apple, Apple logosu, iPhone, iPad ve Mac, Apple Inc.'in ABD ve diğer ülkelerde tescilli ticari markalarıdır. App Store, Apple Inc.'in bir hizmet markasıdır. Google Play ve Google Play logosu, Google LLC'nin ticari markalarıdır."
 
 privacy:
   title: "Gizlilik politikası"
@@ -214,16 +215,16 @@ privacy:
     <p>{app}, Birleşik Krallık'ta bağımsız bir geliştirici olan {developer} tarafından geliştirilmektedir. Burada açıklanan az miktardaki verinin veri sorumlusu da odur.</p>
 
     <h2>Cihazında kalanlar</h2>
-    <p>Devam eden oyunların, oyuncu adları, puanlar, galibiyet sayıları ve ayarların yalnızca iPhone'unda saklanır. Biz bunları hiçbir zaman görmeyiz.</p>
+    <p>Devam eden oyunların, oyuncu adları, puanlar, galibiyet sayıları ve ayarların yalnızca cihazında saklanır. Biz bunları hiçbir zaman görmeyiz.</p>
 
     <h2>Çökme ve hata raporları</h2>
-    <p>{app} çökerse veya bir hatayla karşılaşırsa, hata izleme hizmetimiz olan <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.) hizmetine bir rapor gönderir. Rapor yalnızca teknik ayrıntılar içerir: kodda neyin ters gittiği, uygulama sürümü, iPhone modelin, iOS sürümün ve dilin. Adını, oyuncu adlarını, Apple Hesabını, konumunu veya bir reklam tanımlayıcısını içermez. Bu raporları yalnızca hataları bulup düzeltmek için kullanırız ve en fazla 90 gün saklarız.</p>
+    <p>{app} çökerse veya bir hatayla karşılaşırsa, hata izleme hizmetimiz olan <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.) hizmetine bir rapor gönderir. Rapor yalnızca teknik ayrıntılar içerir: kodda neyin ters gittiği, uygulama sürümü, cihaz modelin, işletim sistemi sürümün ve dilin. Adını, oyuncu adlarını, Apple Hesabını veya Google Hesabını, konumunu veya bir reklam tanımlayıcısını içermez. Bu raporları yalnızca hataları bulup düzeltmek için kullanırız ve en fazla 90 gün saklarız.</p>
 
     <h2>Kullanım istatistikleri</h2>
-    <p>Oyunun hangi bölümlerinin sevildiğini öğrenmek için {app}, bir oyunun başlatılması veya bitirilmesi, oyun modu ve oyuncu sayısı gibi anonim olayları sayar. Bunun için, kimseyi tanımlayamayacak şekilde tasarlanmış, gizliliği ön planda tutan bir analiz hizmeti olan <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Almanya) kullanırız. Bu hizmet, cihaz veya kullanıcı kimliği yerine iPhone'unda tuzlanıp karma değere dönüştürülen rastgele bir değer alır; böylece bu değerden sana ulaşılamaz. IP adreslerini de saklamaz. Sayımlar reklam amacıyla kullanılmaz, başka verilerle birleştirilmez ve başka hiç kimseyle paylaşılmaz.</p>
+    <p>Oyunun hangi bölümlerinin sevildiğini öğrenmek için {app}, bir oyunun başlatılması veya bitirilmesi, oyun modu ve oyuncu sayısı gibi anonim olayları sayar. Bunun için, kimseyi tanımlayamayacak şekilde tasarlanmış, gizliliği ön planda tutan bir analiz hizmeti olan <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Almanya) kullanırız. Bu hizmet, cihaz veya kullanıcı kimliği yerine cihazında tuzlanıp karma değere dönüştürülen rastgele bir değer alır; böylece bu değerden sana ulaşılamaz. IP adreslerini de saklamaz. Sayımlar reklam amacıyla kullanılmaz, başka verilerle birleştirilmez ve başka hiç kimseyle paylaşılmaz.</p>
 
     <h2>Satın alımlar</h2>
-    <p>Tam oyunun kilidinin açılması tamamen Apple tarafından App Store üzerinden gerçekleştirilir. Ödeme bilgilerini hiçbir zaman görmeyiz. Apple, uygulamaya yalnızca kilidin satın alınıp alınmadığını bildirir.</p>
+    <p>Tam oyunun kilidinin açılması tamamen Apple tarafından App Store üzerinden veya Google tarafından Google Play üzerinden gerçekleştirilir. Ödeme bilgilerini hiçbir zaman görmeyiz. Mağaza, uygulamaya yalnızca kilidin satın alınıp alınmadığını bildirir.</p>
 
     <h2>Asla yapmadıklarımız</h2>
     <p>Reklam göstermeyiz, veri satmayız, reklam tanımlayıcıları kullanmayız, seni başka uygulamalarda veya web sitelerinde takip etmeyiz; kişilerine, fotoğraflarına, konumuna, kamerana veya mikrofonuna erişim istemeyiz.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "{app} yardım sayfası: Yatzy ve Gökkuşağı modu nasıl oynanır, satın alım nasıl geri yüklenir ve bize nasıl ulaşılır."
   intro: "Bir şey çalışmıyor mu, yoksa kurallarla ilgili bir sorun mu var? Yanıtların çoğu aşağıda. Seninki yoksa bize yaz, en kısa sürede yanıt verelim."
   contact_title: "Bize ulaş"
-  contact_body: "Bize e-posta gönder ve hangi iPhone ile hangi iOS sürümünü kullandığını belirt. Bir ekran görüntüsü de çok işe yarar."
+  contact_body: "Bize e-posta gönder ve hangi cihazı ve hangi sistem sürümünü kullandığını belirt (ör. iOS, macOS veya Android). Bir ekran görüntüsü de çok işe yarar."
   contact_cta: "Destek ekibine e-posta gönder"
   contact_pending: "Destek e-posta adresi, yayından önce buraya eklenecek."
   restore_title: "Satın alımını geri yükleme"
-  restore_body: "Yeni ya da sıfırlanmış bir iPhone'da {app} uygulamasını aç, menüyü aç ve Satın alımı geri yükle'ye dokun. Satın alırken kullandığın Apple Hesabı ile oturum açtığından emin ol."
+  restore_body: "Yeni ya da sıfırlanmış bir cihazda {app} uygulamasını aç, menüyü aç ve Satın alımı geri yükle'ye dokun. Satın alırken kullandığın Apple Hesabı veya Google Hesabı ile oturum açtığından emin ol."
   rules_title: "Kurallar"
   rules_body: "Her turda en fazla üç kez at. Atışlar arasında istediğin zarları tut, kalanları yeniden at. Sonra zarlarını boş bir kutuya yaz; sıfır yazmak zorunda kalsan bile. Tüm kutular dolunca en yüksek toplam kazanır. Üst bölümde 63 veya daha fazla yaparsan 35 puan bonus kazanırsın; ilk 50 puanlık Yatzy'nden sonraki her ek Yatzy 100 puan daha getirir."
   rules_rainbow: "Gökkuşağı modu Kırmızı, Yeşil, Mavi, Renkli Full House ve Renkli Yatzy kutularını ekler. Uygulamada herhangi bir kutunun kuralını görmek için kutuya basılı tut."

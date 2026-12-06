@@ -2,10 +2,10 @@
 
 meta:
   locale: vi_VN
-  title: "{app}: Game xúc xắc Yatzy miễn phí cho iPhone"
-  description: "Game xúc xắc Yatzy trên iPhone với xúc xắc 3D như thật. Luật cổ điển và chế độ Cầu vồng ba màu. Đấu với máy hoặc bạn bè. Miễn phí, offline, không quảng cáo."
+  title: "{app}: Yatzy miễn phí trên iPhone, Mac và Android"
+  description: "Game xúc xắc Yatzy trên iPhone, iPad, Mac và Android với xúc xắc 3D như thật. Luật cổ điển và chế độ Cầu vồng ba màu. Miễn phí, offline, không quảng cáo."
   og_title: "{app} · Năm xúc xắc. Ba màu. Một cú tung hoàn hảo."
-  og_description: "Trò chơi xúc xắc Yatzy kinh điển trên bàn chơi sang trọng, thêm chút sắc màu mới lạ. Miễn phí trên iPhone, không quảng cáo, trả một lần mở khóa tất cả."
+  og_description: "Trò chơi xúc xắc Yatzy kinh điển trên bàn chơi sang trọng, thêm chút sắc màu mới lạ. Miễn phí trên iPhone, iPad, Mac và Android. Không quảng cáo, trả một lần mở khóa tất cả."
   og_image_alt: "Xúc xắc đỏ, xanh lá và xanh dương trên bàn chơi bằng gỗ óc chó phủ nỉ, bên cạnh cuốn sổ điểm bọc da"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: Tải về trên App Store
-  platform: Dành cho iPhone
+  badge_alt_play: Tải trên Google Play
+  platform: "Dành cho iPhone, iPad, Mac và Android"
   language: Ngôn ngữ
 
 hero:
   eyebrow: Trò chơi xúc xắc Yatzy, đẹp hơn bao giờ hết
   tagline: Năm xúc xắc. Ba màu. Một cú tung hoàn hảo.
-  lede: "Yatzy trên iPhone, chơi trên một chiếc bàn sang trọng. Những viên xúc xắc sơn mài bóng loáng lăn trên mặt gỗ óc chó và nỉ, còn điểm của bạn được ghi bằng chữ vàng vào cuốn sổ điểm bọc da. Chơi Yatzy cổ điển, hoặc chuyển sang chế độ <em>Cầu vồng</em>, nơi mỗi viên xúc xắc còn ra thêm màu đỏ, xanh lá hoặc xanh dương."
+  lede: "Yatzy trên iPhone, iPad, Mac và Android, chơi trên một chiếc bàn sang trọng. Những viên xúc xắc sơn mài bóng loáng lăn trên mặt gỗ óc chó và nỉ, còn điểm của bạn được ghi bằng chữ vàng vào cuốn sổ điểm bọc da. Chơi Yatzy cổ điển, hoặc chuyển sang chế độ <em>Cầu vồng</em>, nơi mỗi viên xúc xắc còn ra thêm màu đỏ, xanh lá hoặc xanh dương."
   free_note: "Chơi miễn phí · Mua một lần, mở khóa tất cả"
   screenshot_alt: "Một ván đang diễn ra: sổ điểm ở phía trên, xúc xắc trên mặt nỉ ở giữa và hai viên được giữ lại trên giá"
   scroll: Thử một lượt
@@ -128,7 +129,7 @@ features:
       body: "Máy tính toán xác suất cho mọi lần tung và mọi ô, và bạn có thể xem nó giữ xúc xắc và chọn ô ghi điểm khi chơi. Một đối thủ thực sự đáng gờm."
     - icon: friends
       title: Chuyền máy cùng chơi
-      body: "Tối đa bốn người chơi trên một chiếc điện thoại, kết hợp người và máy tùy ý. {app} nhớ tên của mọi người và ghi lại số trận thắng của từng người."
+      body: "Tối đa bốn người chơi trên một thiết bị, kết hợp người và máy tùy ý. {app} nhớ tên của mọi người và ghi lại số trận thắng của từng người."
     - icon: offline
       title: Chơi ở bất cứ đâu
       body: "Không cần tài khoản, không cần đăng nhập, không cần kết nối mạng. Ván chơi được tự động lưu liên tục, nên bạn có thể chơi tiếp bất cứ lúc nào."
@@ -139,7 +140,7 @@ features:
 pricing:
   eyebrow: Giá
   title: Chơi miễn phí. Mở khóa một lần, dùng trọn đời.
-  intro: "Trải nghiệm mọi phần của trò chơi hoàn toàn miễn phí. Nếu bạn đã mê, hãy mở khóa bằng một lần mua duy nhất và trò chơi là của bạn mãi mãi, trên mọi thiết bị của bạn."
+  intro: "Trải nghiệm mọi phần của trò chơi hoàn toàn miễn phí. Nếu bạn đã mê, hãy mở khóa bằng một lần mua duy nhất và trò chơi là của bạn mãi mãi, trên mọi thiết bị đăng nhập cùng một tài khoản cửa hàng."
   free_name: Miễn phí
   free_price: "Miễn phí"
   free_caption: Để chơi thử
@@ -162,7 +163,7 @@ pricing:
     - Không quảng cáo. Bây giờ không, mãi mãi cũng không.
     - Không gói đăng ký hay gói theo năm.
     - Không xu, đá quý, năng lượng hay hộp quà ngẫu nhiên.
-  price_note: "App Store sẽ hiển thị giá bằng đơn vị tiền tệ của bạn trước khi mua."
+  price_note: "App Store và Google Play sẽ hiển thị giá bằng đơn vị tiền tệ của bạn trước khi mua."
 
 faq:
   eyebrow: Câu hỏi
@@ -171,13 +172,13 @@ faq:
     - q: Có thật sự miễn phí không?
       a: "Có. Bản miễn phí có cả hai chế độ chơi và mọi tính năng, chỉ giới hạn {free_players} người chơi và {free_games} ván mỗi ngày. Cả hai phiên bản đều không có quảng cáo."
     - q: Bản đầy đủ mở khóa những gì?
-      a: "Chơi không giới hạn và tối đa bốn người chơi, chừng nào bạn còn giữ ứng dụng. Đây là một lần mua trong ứng dụng duy nhất, không phải gói đăng ký, và đã bao gồm các bản cập nhật sau này. App Store hiển thị giá bằng đơn vị tiền tệ của bạn."
+      a: "Chơi không giới hạn và tối đa bốn người chơi, chừng nào bạn còn giữ ứng dụng. Đây là một lần mua trong ứng dụng duy nhất, không phải gói đăng ký, và đã bao gồm các bản cập nhật sau này. Cửa hàng ứng dụng hiển thị giá bằng đơn vị tiền tệ của bạn."
     - q: Cách chơi Yatzy như thế nào?
       a: "Mỗi lượt, bạn tung năm viên xúc xắc tối đa ba lần, giữ lại những viên bạn muốn giữa các lần tung. Sau đó ghi điểm vào một ô trống trên bảng điểm, chẳng hạn cù lũ, sảnh hay Yatzy (năm viên giống nhau). Khi mọi ô đã được lấp đầy, ai có tổng điểm cao nhất sẽ thắng."
     - q: Yatzy cổ điển và Cầu vồng khác nhau thế nào?
       a: "Cổ điển là ván 13 vòng quen thuộc với năm viên xúc xắc màu ngà. Ở chế độ Cầu vồng, mỗi viên xúc xắc còn ra thêm màu đỏ, xanh lá hoặc xanh dương, và có thêm năm ô tính điểm theo màu: Đỏ, Lục, Lam, Cù lũ màu và Yatzy màu. Một ván kéo dài 18 vòng."
-    - q: Tôi đã mua trên iPhone khác. Có phải trả tiền lại không?
-      a: "Không. Mở {app} khi đang đăng nhập cùng một Tài khoản Apple và chạm Khôi phục giao dịch mua. Quyền mở khóa của bạn sẽ quay lại ngay."
+    - q: "Tôi đã mua trên thiết bị khác. Có phải trả tiền lại không?"
+      a: "Không. Mở {app} trên bất kỳ iPhone, iPad hoặc Mac nào đăng nhập cùng một Tài khoản Apple, hoặc trên bất kỳ thiết bị Android nào đăng nhập cùng một Tài khoản Google, rồi chạm Khôi phục giao dịch mua. Quyền mở khóa của bạn sẽ quay lại ngay. Giao dịch mua không được chuyển giữa Apple và Android."
     - q: Xúc xắc cầu vồng hoạt động thế nào?
       a: "Ở chế độ Cầu vồng, mỗi lần tung, mỗi viên xúc xắc ngẫu nhiên ra màu đỏ, xanh lá hoặc xanh dương với khả năng như nhau. Màu sắc không liên quan gì đến con số, nên một viên 6 đỏ cũng dễ ra như một viên 6 xanh dương."
     - q: Có chơi với máy được không?
@@ -185,7 +186,7 @@ faq:
     - q: Có chơi offline được không?
       a: "Được. {app} chơi hoàn toàn offline và không cần tài khoản."
     - q: Trò chơi chạy trên thiết bị nào?
-      a: "iPhone chạy iOS 18 trở lên. Không có phiên bản Android."
+      a: "iPhone và iPad chạy iOS 18 trở lên, máy Mac chạy macOS 15 Sequoia trở lên, và điện thoại, máy tính bảng Android chạy Android 8.0 trở lên."
     - q: Trò chơi thu thập dữ liệu gì?
       a: "Rất ít, và không có gì nhận dạng được bạn: báo cáo sự cố ẩn danh để chúng tôi sửa lỗi, và số liệu đếm ẩn danh như số ván đã chơi để chúng tôi cải thiện trò chơi. Không quảng cáo và không theo dõi."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Mời bạn ngồi vào bàn
-  body: "Bàn chơi đã sẵn sàng. Tải {app} miễn phí trên iPhone và xem bạn mất bao lâu để tung được Yatzy màu đầu tiên."
+  body: "Bàn chơi đã sẵn sàng. Tải {app} miễn phí và xem bạn mất bao lâu để tung được Yatzy màu đầu tiên."
 
 footer:
   privacy: Quyền riêng tư
@@ -201,7 +202,7 @@ footer:
   more_by: "Thêm từ {developer}"
   language: Ngôn ngữ
   copyright: "Bản quyền © {year} {developer}"
-  trademark: "Apple, logo Apple và iPhone là nhãn hiệu của Apple Inc., đã được đăng ký tại Hoa Kỳ và các quốc gia khác. App Store là nhãn hiệu dịch vụ của Apple Inc."
+  trademark: "Apple, logo Apple, iPhone, iPad và Mac là nhãn hiệu của Apple Inc., đã được đăng ký tại Hoa Kỳ và các quốc gia khác. App Store là nhãn hiệu dịch vụ của Apple Inc. Google Play và logo Google Play là nhãn hiệu của Google LLC."
 
 privacy:
   title: Chính sách quyền riêng tư
@@ -214,16 +215,16 @@ privacy:
     <p>{app} được phát triển bởi {developer}, một nhà phát triển độc lập tại Vương quốc Anh, đồng thời là bên kiểm soát dữ liệu đối với lượng dữ liệu nhỏ được mô tả tại đây.</p>
 
     <h2>Những gì chỉ lưu trên thiết bị của bạn</h2>
-    <p>Các ván đang chơi dở, tên người chơi, điểm số, số trận thắng và cài đặt của bạn chỉ được lưu trên iPhone của bạn. Chúng tôi không bao giờ thấy những dữ liệu này.</p>
+    <p>Các ván đang chơi dở, tên người chơi, điểm số, số trận thắng và cài đặt của bạn chỉ được lưu trên thiết bị của bạn. Chúng tôi không bao giờ thấy những dữ liệu này.</p>
 
     <h2>Báo cáo sự cố và lỗi</h2>
-    <p>Nếu {app} bị sự cố hoặc gặp lỗi, ứng dụng sẽ gửi báo cáo đến dịch vụ giám sát lỗi của chúng tôi là <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Báo cáo chỉ chứa thông tin kỹ thuật: lỗi xảy ra ở đâu trong mã, phiên bản ứng dụng, kiểu máy iPhone, phiên bản iOS và ngôn ngữ của bạn. Báo cáo không bao gồm tên của bạn, tên người chơi, Tài khoản Apple, vị trí của bạn hay mã nhận dạng quảng cáo. Chúng tôi chỉ dùng các báo cáo này để tìm và sửa lỗi, và lưu giữ chúng không quá 90 ngày.</p>
+    <p>Nếu {app} bị sự cố hoặc gặp lỗi, ứng dụng sẽ gửi báo cáo đến dịch vụ giám sát lỗi của chúng tôi là <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Báo cáo chỉ chứa thông tin kỹ thuật: lỗi xảy ra ở đâu trong mã, phiên bản ứng dụng, kiểu thiết bị, phiên bản hệ điều hành và ngôn ngữ của bạn. Báo cáo không bao gồm tên của bạn, tên người chơi, Tài khoản Apple hoặc Tài khoản Google, vị trí của bạn hay mã nhận dạng quảng cáo. Chúng tôi chỉ dùng các báo cáo này để tìm và sửa lỗi, và lưu giữ chúng không quá 90 ngày.</p>
 
     <h2>Thống kê sử dụng</h2>
-    <p>Để biết người chơi yêu thích những phần nào của trò chơi, {app} đếm các sự kiện ẩn danh, chẳng hạn một ván được bắt đầu hay kết thúc, chế độ chơi và số người chơi. Chúng tôi sử dụng <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Đức), một dịch vụ phân tích đặt quyền riêng tư lên hàng đầu, được thiết kế để không thể nhận dạng bất kỳ ai. Thay vì mã nhận dạng thiết bị hay người dùng, dịch vụ này nhận một giá trị ngẫu nhiên đã được thêm salt và băm (hash) ngay trên iPhone của bạn, nên không thể truy ngược về bạn, và dịch vụ không lưu địa chỉ IP. Các số liệu này không được dùng cho quảng cáo, không được kết hợp với dữ liệu khác và không được chia sẻ với bất kỳ ai khác.</p>
+    <p>Để biết người chơi yêu thích những phần nào của trò chơi, {app} đếm các sự kiện ẩn danh, chẳng hạn một ván được bắt đầu hay kết thúc, chế độ chơi và số người chơi. Chúng tôi sử dụng <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Đức), một dịch vụ phân tích đặt quyền riêng tư lên hàng đầu, được thiết kế để không thể nhận dạng bất kỳ ai. Thay vì mã nhận dạng thiết bị hay người dùng, dịch vụ này nhận một giá trị ngẫu nhiên đã được thêm salt và băm (hash) ngay trên thiết bị của bạn, nên không thể truy ngược về bạn, và dịch vụ không lưu địa chỉ IP. Các số liệu này không được dùng cho quảng cáo, không được kết hợp với dữ liệu khác và không được chia sẻ với bất kỳ ai khác.</p>
 
     <h2>Giao dịch mua</h2>
-    <p>Việc mở khóa bản đầy đủ do Apple xử lý hoàn toàn thông qua App Store. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn. Apple chỉ cho ứng dụng biết quyền mở khóa đã được mua hay chưa.</p>
+    <p>Việc mở khóa bản đầy đủ do Apple xử lý hoàn toàn thông qua App Store, hoặc do Google xử lý thông qua Google Play. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn. Cửa hàng chỉ cho ứng dụng biết quyền mở khóa đã được mua hay chưa.</p>
 
     <h2>Những điều chúng tôi không bao giờ làm</h2>
     <p>Chúng tôi không hiển thị quảng cáo, không bán dữ liệu, không sử dụng mã nhận dạng quảng cáo, không theo dõi bạn trên các ứng dụng hay trang web khác, và không yêu cầu quyền truy cập danh bạ, ảnh, vị trí, camera hay micrô của bạn.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Trợ giúp về {app}: cách chơi Yatzy và chế độ Cầu vồng, khôi phục giao dịch mua và cách liên hệ với chúng tôi."
   intro: "Có gì đó không hoạt động, hay bạn thắc mắc về luật chơi? Phần lớn câu trả lời nằm ngay bên dưới. Nếu chưa tìm thấy, hãy liên hệ và chúng tôi sẽ trả lời sớm nhất có thể."
   contact_title: Liên hệ
-  contact_body: "Hãy gửi email cho chúng tôi và cho biết bạn đang dùng iPhone nào, phiên bản iOS nào. Kèm ảnh chụp màn hình thì càng tốt."
+  contact_body: "Hãy gửi email cho chúng tôi và cho biết bạn đang dùng thiết bị nào, phiên bản hệ điều hành nào, chẳng hạn iOS, macOS hoặc Android. Kèm ảnh chụp màn hình thì càng tốt."
   contact_cta: Gửi email hỗ trợ
   contact_pending: "Địa chỉ email hỗ trợ sẽ được bổ sung tại đây trước khi ra mắt."
   restore_title: Khôi phục giao dịch mua
-  restore_body: "Trên iPhone mới hoặc vừa đặt lại, hãy mở {app}, mở menu và chạm Khôi phục giao dịch mua. Hãy đảm bảo bạn đã đăng nhập bằng Tài khoản Apple đã dùng để mua."
+  restore_body: "Trên thiết bị mới hoặc vừa đặt lại, hãy mở {app}, mở menu và chạm Khôi phục giao dịch mua. Hãy đảm bảo bạn đã đăng nhập bằng Tài khoản Apple hoặc Tài khoản Google đã dùng để mua."
   rules_title: Luật chơi
   rules_body: "Mỗi lượt, tung tối đa ba lần. Giữa các lần tung, giữ lại những viên bạn muốn và tung các viên còn lại. Sau đó ghi điểm vào một ô trống, kể cả khi phải nhận điểm 0. Khi mọi ô đã đầy, ai có tổng điểm cao nhất sẽ thắng. Đạt từ 63 điểm trở lên ở hàng trên để được thưởng 35 điểm, và mỗi Yatzy thêm sau Yatzy 50 điểm đầu tiên được cộng thêm 100 điểm."
   rules_rainbow: "Chế độ Cầu vồng thêm các ô Đỏ, Lục, Lam, Cù lũ màu và Yatzy màu. Trong ứng dụng, nhấn giữ ô bất kỳ để xem luật của ô đó."

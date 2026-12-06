@@ -2,10 +2,10 @@
 
 meta:
   locale: id_ID
-  title: "{app}: Game Dadu Yatzy Gratis untuk iPhone"
-  description: "Main game dadu Yatzy di iPhone dengan dadu 3D realistis. Aturan klasik plus mode Pelangi tiga warna. Lawan komputer atau teman. Gratis, offline, tanpa iklan."
+  title: "{app}: Yatzy Gratis untuk iPhone, Mac, dan Android"
+  description: "Main game dadu Yatzy dengan dadu 3D realistis di iPhone, iPad, Mac, dan Android. Aturan klasik plus mode Pelangi tiga warna. Gratis, offline, tanpa iklan."
   og_title: "{app} · Lima dadu. Tiga warna. Satu lemparan sempurna."
-  og_description: "Permainan dadu Yatzy klasik di atas meja permainan mewah, dengan sentuhan penuh warna. Gratis di iPhone, tanpa iklan, sekali bayar untuk membuka semuanya."
+  og_description: "Permainan dadu Yatzy klasik di atas meja permainan mewah, dengan sentuhan penuh warna. Gratis di iPhone, iPad, Mac, dan Android. Tanpa iklan, sekali bayar untuk membuka semuanya."
   og_image_alt: "Dadu merah, hijau, dan biru di atas meja permainan dari kayu walnut berlapis kain felt, di samping buku skor bersampul kulit"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: Download di App Store
-  platform: Untuk iPhone
+  badge_alt_play: Dapatkan di Google Play
+  platform: "Untuk iPhone, iPad, Mac, dan Android"
   language: Bahasa
 
 hero:
   eyebrow: Permainan dadu Yatzy, kini tampil memukau
   tagline: Lima dadu. Tiga warna. Satu lemparan sempurna.
-  lede: "Yatzy untuk iPhone, dimainkan di atas meja permainan mewah. Dadu berlapis pernis mengilap bergulir di atas kayu walnut dan kain felt, dan skormu ditulis dengan tinta emas di buku skor bersampul kulit. Main Yatzy klasik, atau beralih ke mode <em>Pelangi</em>, di mana setiap dadu juga jatuh berwarna merah, hijau, atau biru."
+  lede: "Yatzy untuk iPhone, iPad, Mac, dan Android, dimainkan di atas meja permainan mewah. Dadu berlapis pernis mengilap bergulir di atas kayu walnut dan kain felt, dan skormu ditulis dengan tinta emas di buku skor bersampul kulit. Main Yatzy klasik, atau beralih ke mode <em>Pelangi</em>, di mana setiap dadu juga jatuh berwarna merah, hijau, atau biru."
   free_note: "Gratis dimainkan · Sekali beli, semua terbuka"
   screenshot_alt: "Permainan yang sedang berlangsung: buku skor di atas, dadu di atas kain felt di tengah, dan dua dadu disimpan di rak"
   scroll: Coba satu giliran
@@ -128,7 +129,7 @@ features:
       body: "Komputer menghitung peluang di setiap lemparan dan setiap kotak, dan kamu bisa melihatnya menyimpan dadu dan memilih skor saat bermain. Lawan yang benar-benar tangguh."
     - icon: friends
       title: Main bergiliran
-      body: "Hingga empat pemain di satu ponsel, campuran manusia dan komputer sesukamu. {app} mengingat nama kalian dan terus mencatat jumlah kemenangan."
+      body: "Hingga empat pemain di satu perangkat, campuran manusia dan komputer sesukamu. {app} mengingat nama kalian dan terus mencatat jumlah kemenangan."
     - icon: offline
       title: Main di mana saja
       body: "Tanpa akun, tanpa login, dan tanpa koneksi internet. Permainanmu tersimpan otomatis, jadi kamu bisa melanjutkannya nanti."
@@ -139,7 +140,7 @@ features:
 pricing:
   eyebrow: Harga
   title: Gratis dimainkan. Buka sekali, milikmu selamanya.
-  intro: "Coba semua bagian game ini secara gratis. Kalau sudah ketagihan, buka dengan sekali pembelian dan game ini jadi milikmu selamanya, di semua perangkatmu."
+  intro: "Coba semua bagian game ini secara gratis. Kalau sudah ketagihan, buka dengan sekali pembelian dan game ini jadi milikmu selamanya, di setiap perangkat yang masuk dengan akun toko yang sama."
   free_name: Gratis
   free_price: "Gratis"
   free_caption: Untuk mencoba
@@ -162,7 +163,7 @@ pricing:
     - Tanpa iklan. Tidak sekarang, tidak selamanya.
     - Tanpa langganan atau paket tahunan.
     - Tanpa koin, permata, energi, atau loot box.
-  price_note: "App Store menampilkan harga dalam mata uangmu sebelum kamu membeli."
+  price_note: "App Store dan Google Play menampilkan harga dalam mata uangmu sebelum kamu membeli."
 
 faq:
   eyebrow: Pertanyaan
@@ -171,13 +172,13 @@ faq:
     - q: Apakah benar-benar gratis?
       a: "Ya. Versi gratis punya kedua mode permainan dan semua fitur. Batasnya {free_players} pemain dan {free_games} permainan per hari. Tidak ada iklan di versi mana pun."
     - q: Apa saja yang terbuka di game lengkap?
-      a: "Permainan tanpa batas dan hingga empat pemain, selama aplikasinya masih kamu miliki. Ini satu kali pembelian dalam aplikasi, bukan langganan, dan pembaruan mendatang sudah termasuk. App Store menampilkan harga dalam mata uangmu."
+      a: "Permainan tanpa batas dan hingga empat pemain, selama aplikasinya masih kamu miliki. Ini satu kali pembelian dalam aplikasi, bukan langganan, dan pembaruan mendatang sudah termasuk. Toko aplikasi menampilkan harga dalam mata uangmu."
     - q: Bagaimana cara main Yatzy?
       a: "Di setiap giliran, kamu melempar lima dadu hingga tiga kali, dan boleh menyimpan dadu mana pun di antara lemparan. Lalu catat dadumu di satu kotak kosong pada kartu skor, misalnya full house, straight, atau Yatzy (lima dadu kembar). Setelah semua kotak terisi, total tertinggi yang menang."
     - q: Apa bedanya Yatzy klasik dan Pelangi?
       a: "Klasik adalah permainan 13 ronde yang sudah akrab dengan lima dadu gading. Di mode Pelangi, setiap dadu juga jatuh berwarna merah, hijau, atau biru, dan ada lima kotak tambahan untuk skor warna: Merah, Hijau, Biru, Color Full House, dan Color Yatzy. Satu permainan berlangsung 18 ronde."
-    - q: Saya sudah membelinya di iPhone lain. Apakah harus bayar lagi?
-      a: "Tidak. Buka {app} saat masuk dengan Akun Apple yang sama, lalu ketuk Pulihkan pembelian. Akses penuhmu langsung kembali."
+    - q: "Saya sudah membelinya di perangkat lain. Apakah harus bayar lagi?"
+      a: "Tidak. Buka {app} di iPhone, iPad, atau Mac mana pun dengan Akun Apple yang sama, atau di perangkat Android mana pun dengan Akun Google yang sama, lalu ketuk Pulihkan pembelian. Akses penuhmu langsung kembali. Pembelian tidak bisa dipindahkan antara Apple dan Android."
     - q: Bagaimana cara kerja dadu pelangi?
       a: "Di mode Pelangi, setiap dadu jatuh berwarna merah, hijau, atau biru secara acak di setiap lemparan, dengan peluang yang sama untuk tiap warna. Warna tidak ada hubungannya dengan angka, jadi 6 merah sama mungkinnya dengan 6 biru."
     - q: Bisakah main melawan komputer?
@@ -185,7 +186,7 @@ faq:
     - q: Bisakah dimainkan offline?
       a: "Bisa. {app} bisa dimainkan sepenuhnya offline, dan kamu tidak perlu akun."
     - q: Bisa dipakai di perangkat apa saja?
-      a: "iPhone dengan iOS 18 atau yang lebih baru. Tidak ada versi Android."
+      a: "iPhone dan iPad dengan iOS 18 atau yang lebih baru, Mac dengan macOS 15 Sequoia atau yang lebih baru, serta ponsel dan tablet Android dengan Android 8.0 atau yang lebih baru."
     - q: Data apa yang dikumpulkan?
       a: "Sangat sedikit, dan tidak ada yang bisa mengidentifikasi kamu: laporan crash anonim agar kami bisa memperbaiki bug, dan hitungan anonim seperti jumlah permainan yang dimainkan agar kami bisa menyempurnakan game ini. Tidak ada iklan dan tidak ada pelacakan."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Silakan duduk
-  body: "Mejamu sudah siap. Unduh {app} gratis di iPhone dan lihat berapa lama waktu yang kamu butuhkan untuk melempar Color Yatzy pertamamu."
+  body: "Mejamu sudah siap. Unduh {app} gratis dan lihat berapa lama waktu yang kamu butuhkan untuk melempar Color Yatzy pertamamu."
 
 footer:
   privacy: Privasi
@@ -201,7 +202,7 @@ footer:
   more_by: "Lainnya dari {developer}"
   language: Bahasa
   copyright: "Hak cipta © {year} {developer}"
-  trademark: "Apple, logo Apple, dan iPhone adalah merek dagang Apple Inc., yang terdaftar di AS dan negara lain. App Store adalah merek layanan Apple Inc."
+  trademark: "Apple, logo Apple, iPhone, iPad, dan Mac adalah merek dagang Apple Inc., yang terdaftar di AS dan negara lain. App Store adalah merek layanan Apple Inc. Google Play dan logo Google Play adalah merek dagang Google LLC."
 
 privacy:
   title: Kebijakan privasi
@@ -214,16 +215,16 @@ privacy:
     <p>{app} dibuat oleh {developer}, pengembang independen di Britania Raya, yang merupakan pengendali data atas sedikit data yang dijelaskan di sini.</p>
 
     <h2>Yang tetap berada di perangkatmu</h2>
-    <p>Permainan yang sedang berlangsung, nama pemain, skor, jumlah kemenangan, dan pengaturanmu hanya disimpan di iPhone-mu. Kami tidak pernah melihatnya.</p>
+    <p>Permainan yang sedang berlangsung, nama pemain, skor, jumlah kemenangan, dan pengaturanmu hanya disimpan di perangkatmu. Kami tidak pernah melihatnya.</p>
 
     <h2>Laporan crash dan error</h2>
-    <p>Jika {app} mengalami crash atau error, aplikasi akan mengirim laporan ke layanan pemantauan error kami, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Laporan hanya berisi detail teknis: apa yang salah di dalam kode, versi aplikasi, model iPhone, versi iOS, dan bahasamu. Laporan tidak mencakup namamu, nama pemain, Akun Apple-mu, lokasimu, atau pengenal iklan. Kami menggunakan laporan ini hanya untuk menemukan dan memperbaiki bug, dan laporan disimpan paling lama 90 hari.</p>
+    <p>Jika {app} mengalami crash atau error, aplikasi akan mengirim laporan ke layanan pemantauan error kami, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Laporan hanya berisi detail teknis: apa yang salah di dalam kode, versi aplikasi, model perangkat, versi sistem operasi, dan bahasamu. Laporan tidak mencakup namamu, nama pemain, Akun Apple atau Akun Google-mu, lokasimu, atau pengenal iklan. Kami menggunakan laporan ini hanya untuk menemukan dan memperbaiki bug, dan laporan disimpan paling lama 90 hari.</p>
 
     <h2>Statistik penggunaan</h2>
-    <p>Untuk mengetahui bagian game mana yang disukai pemain, {app} menghitung peristiwa anonim, seperti permainan yang dimulai atau diselesaikan, mode permainan, dan jumlah pemain. Kami menggunakan <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Jerman), layanan analitik yang mengutamakan privasi dan dirancang agar tidak dapat mengidentifikasi siapa pun. Alih-alih ID perangkat atau ID pengguna, layanan ini menerima nilai acak yang diberi salt dan di-hash di iPhone-mu, sehingga tidak dapat dilacak kembali kepadamu, dan layanan ini tidak menyimpan alamat IP. Hitungan ini tidak digunakan untuk iklan, tidak digabungkan dengan data lain, dan tidak dibagikan kepada pihak lain.</p>
+    <p>Untuk mengetahui bagian game mana yang disukai pemain, {app} menghitung peristiwa anonim, seperti permainan yang dimulai atau diselesaikan, mode permainan, dan jumlah pemain. Kami menggunakan <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Jerman), layanan analitik yang mengutamakan privasi dan dirancang agar tidak dapat mengidentifikasi siapa pun. Alih-alih ID perangkat atau ID pengguna, layanan ini menerima nilai acak yang diberi salt dan di-hash di perangkatmu, sehingga tidak dapat dilacak kembali kepadamu, dan layanan ini tidak menyimpan alamat IP. Hitungan ini tidak digunakan untuk iklan, tidak digabungkan dengan data lain, dan tidak dibagikan kepada pihak lain.</p>
 
     <h2>Pembelian</h2>
-    <p>Pembukaan game lengkap ditangani sepenuhnya oleh Apple melalui App Store. Kami tidak pernah melihat detail pembayaranmu. Apple hanya memberi tahu aplikasi apakah pembukaan tersebut sudah dibeli atau belum.</p>
+    <p>Pembukaan game lengkap ditangani sepenuhnya oleh Apple melalui App Store, atau oleh Google melalui Google Play. Kami tidak pernah melihat detail pembayaranmu. Toko aplikasi hanya memberi tahu aplikasi apakah pembukaan tersebut sudah dibeli atau belum.</p>
 
     <h2>Yang tidak pernah kami lakukan</h2>
     <p>Kami tidak menampilkan iklan, tidak menjual data, tidak menggunakan pengenal iklan, tidak melacakmu di aplikasi atau situs web lain, dan tidak meminta akses ke kontak, foto, lokasi, kamera, atau mikrofonmu.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Bantuan untuk {app}: cara main Yatzy dan mode Pelangi, memulihkan pembelian, dan cara menghubungi kami."
   intro: "Ada yang tidak berfungsi, atau punya pertanyaan soal aturan? Sebagian besar jawabannya ada di bawah. Kalau jawabanmu tidak ada, hubungi kami dan kami akan membalas secepatnya."
   contact_title: Hubungi kami
-  contact_body: "Kirim email kepada kami dan sebutkan iPhone serta versi iOS yang kamu gunakan. Tangkapan layar juga sangat membantu."
+  contact_body: "Kirim email kepada kami dan sebutkan perangkat serta versi sistem yang kamu gunakan, misalnya iOS, macOS, atau Android. Tangkapan layar juga sangat membantu."
   contact_cta: Email dukungan
   contact_pending: "Alamat email dukungan akan ditambahkan di sini sebelum peluncuran."
   restore_title: Memulihkan pembelianmu
-  restore_body: "Di iPhone baru atau yang telah direset, buka {app}, buka menu, lalu ketuk Pulihkan pembelian. Pastikan kamu sudah masuk dengan Akun Apple yang dipakai untuk membelinya."
+  restore_body: "Di perangkat baru atau yang telah direset, buka {app}, buka menu, lalu ketuk Pulihkan pembelian. Pastikan kamu sudah masuk dengan Akun Apple atau Akun Google yang dipakai untuk membelinya."
   rules_title: Aturan main
   rules_body: "Di setiap giliran, lempar hingga tiga kali. Di antara lemparan, simpan dadu yang kamu mau dan lempar sisanya. Lalu catat dadumu di satu kotak kosong, meski hasilnya nol. Setelah semua kotak terisi, total tertinggi yang menang. Kumpulkan 63 atau lebih di baris atas untuk bonus 35 poin, dan setiap Yatzy tambahan setelah Yatzy pertamamu yang bernilai 50 memberi 100 poin lagi."
   rules_rainbow: "Mode Pelangi menambahkan Merah, Hijau, Biru, Color Full House, dan Color Yatzy. Di aplikasi, tekan lama kotak mana pun untuk melihat aturannya."

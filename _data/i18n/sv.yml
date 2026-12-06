@@ -2,10 +2,10 @@
 
 meta:
   locale: sv_SE
-  title: "{app}: Gratis Yatzy-tärningsspel för iPhone"
-  description: "Tärningsspelet Yatzy på iPhone med riktiga 3D-tärningar: klassiskt eller i rött, grönt och blått. Mot datorn eller vänner. Gratis, offline och utan reklam."
+  title: "{app}: Gratis Yatzy för iPhone, Mac och Android"
+  description: "Tärningsspelet Yatzy med riktiga 3D-tärningar på iPhone, iPad, Mac och Android: klassiskt eller i rött, grönt och blått. Gratis, offline och utan reklam."
   og_title: "{app} · Fem tärningar. Tre färger. Ett perfekt slag."
-  og_description: "Det klassiska tärningsspelet Yatzy på ett lyxigt spelbord, med en färgstark twist. Gratis på iPhone, utan reklam, och ett enda köp låser upp allt."
+  og_description: "Det klassiska tärningsspelet Yatzy på ett lyxigt spelbord, med en färgstark twist. Gratis på iPhone, iPad, Mac och Android. Ingen reklam, och ett enda köp låser upp allt."
   og_image_alt: "Röda, gröna och blå tärningar på ett spelbord i valnöt och filt, bredvid ett protokoll i skinnpärm"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: "Hämta i App Store"
-  platform: "För iPhone"
+  badge_alt_play: "Ladda ned på Google Play"
+  platform: "För iPhone, iPad, Mac och Android"
   language: "Språk"
 
 hero:
   eyebrow: "Tärningsspelet Yatzy, vackrare än någonsin"
   tagline: "Fem tärningar. Tre färger. Ett perfekt slag."
-  lede: "Yatzy för iPhone, spelat på ett lyxigt spelbord. Blanka, lackade tärningar rullar över valnöt och filt, och dina poäng skrivs i guld i ett protokoll i skinnpärm. Spela klassisk Yatzy eller byt till <em>Regnbåge</em>, där varje tärning dessutom landar röd, grön eller blå."
+  lede: "Yatzy för iPhone, iPad, Mac och Android, spelat på ett lyxigt spelbord. Blanka, lackade tärningar rullar över valnöt och filt, och dina poäng skrivs i guld i ett protokoll i skinnpärm. Spela klassisk Yatzy eller byt till <em>Regnbåge</em>, där varje tärning dessutom landar röd, grön eller blå."
   free_note: "Gratis att spela · Ett köp låser upp allt"
   screenshot_alt: "Ett pågående spel: protokollet högst upp, tärningarna på filten i mitten och två sparade tärningar i hållaren"
   scroll: "Testa en tur"
@@ -128,7 +129,7 @@ features:
       body: "Datorn räknar ut oddsen för varje kast och varje ruta, och du kan se hur den sparar tärningar och väljer rutor medan den spelar. En värdig rival."
     - icon: friends
       title: "Skicka runt"
-      body: "Upp till fyra spelare på en telefon, med valfri blandning av människor och datorspelare. {app} kommer ihåg era namn och håller räkningen på vinsterna."
+      body: "Upp till fyra spelare på en enhet, med valfri blandning av människor och datorspelare. {app} kommer ihåg era namn och håller räkningen på vinsterna."
     - icon: offline
       title: "Spela var som helst"
       body: "Inget konto, ingen inloggning och ingen uppkoppling behövs. Spelet sparas medan du spelar, så du kan fortsätta senare."
@@ -139,7 +140,7 @@ features:
 pricing:
   eyebrow: "Pris"
   title: "Gratis att spela. Lås upp en gång, behåll för alltid."
-  intro: "Testa alla delar av spelet gratis. Blir det en vana låser du upp det med ett enda köp, och sedan är det ditt, på alla dina enheter, för gott."
+  intro: "Testa alla delar av spelet gratis. Blir det en vana låser du upp det med ett enda köp, och sedan är det ditt för gott, på alla enheter som är inloggade med samma butikskonto."
   free_name: "Gratis"
   free_price: "Gratis"
   free_caption: "För att testa"
@@ -162,7 +163,7 @@ pricing:
     - "Ingen reklam. Inte nu, inte någonsin."
     - "Inga prenumerationer eller årsplaner."
     - "Inga mynt, ädelstenar, energi eller lootlådor."
-  price_note: "App Store visar priset i din egen valuta innan du köper."
+  price_note: "App Store och Google Play visar priset i din egen valuta innan du köper."
 
 faq:
   eyebrow: "Frågor"
@@ -171,13 +172,13 @@ faq:
     - q: "Är spelet verkligen gratis?"
       a: "Ja. Gratisversionen har båda spellägena och alla funktioner. Den är begränsad till {free_players} spelare och {free_games} spel om dagen. Det finns ingen reklam i någon av versionerna."
     - q: "Vad låser hela spelet upp?"
-      a: "Obegränsat antal spel och upp till fyra spelare, så länge du har appen. Det är ett enda köp i appen, inte en prenumeration, och framtida uppdateringar ingår. App Store visar priset i din valuta."
+      a: "Obegränsat antal spel och upp till fyra spelare, så länge du har appen. Det är ett enda köp i appen, inte en prenumeration, och framtida uppdateringar ingår. Butiken visar priset i din valuta."
     - q: "Hur spelar man Yatzy?"
       a: "Varje tur slår du fem tärningar upp till tre gånger och sparar de du vill mellan slagen. Sedan för du in tärningarna i en tom ruta i protokollet, till exempel kåk, en straight eller Yatzy (fem lika). När alla rutor är fyllda vinner den högsta summan."
     - q: "Vad är skillnaden mellan klassisk Yatzy och Regnbåge?"
       a: "Klassisk är det välkända spelet på 13 rundor med fem elfenbensvita tärningar. I Regnbåge landar varje tärning dessutom röd, grön eller blå, och fem extra rutor ger poäng för färger: Röd, Grön, Blå, Färgkåk och Färgyatzy. Ett spel varar i 18 rundor."
-    - q: "Köpt på en annan iPhone – måste jag betala igen?"
-      a: "Nej. Öppna {app} när du är inloggad med samma Apple-konto och tryck på Återställ köp. Då är hela spelet upplåst igen direkt."
+    - q: "Köpt på en annan enhet – måste jag betala igen?"
+      a: "Nej. Öppna {app} på en iPhone, iPad eller Mac med samma Apple-konto, eller på en Android-enhet med samma Google-konto, och tryck på Återställ köp. Då är hela spelet upplåst igen direkt. Köp kan inte flyttas mellan Apple och Android."
     - q: "Hur fungerar regnbågstärningarna?"
       a: "I Regnbågsläget landar varje tärning slumpmässigt röd, grön eller blå vid varje kast, med lika stor chans för varje färg. Färgen har inget med talet att göra, så en röd sexa är precis lika trolig som en blå sexa."
     - q: "Kan jag spela mot datorn?"
@@ -185,7 +186,7 @@ faq:
     - q: "Kan jag spela offline?"
       a: "Ja. {app} fungerar helt offline, och du behöver inget konto."
     - q: "Vilka enheter fungerar spelet på?"
-      a: "iPhone med iOS 18 eller senare. Det finns ingen Android-version."
+      a: "iPhone och iPad med iOS 18 eller senare, Mac med macOS 15 Sequoia eller senare och Android-telefoner och -surfplattor med Android 8.0 eller senare."
     - q: "Vilka data samlar ni in?"
       a: "Väldigt lite, och inget som identifierar dig: anonyma kraschrapporter så att vi kan rätta buggar, och anonyma räkningar av till exempel antal spelade spel så att vi kan göra spelet bättre. Det finns ingen reklam och ingen spårning."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: "Slå dig ner"
-  body: "Ditt bord är dukat. Hämta {app} gratis till iPhone och se hur lång tid det tar innan du slår din första Färgyatzy."
+  body: "Ditt bord är dukat. Hämta {app} gratis och se hur lång tid det tar innan du slår din första Färgyatzy."
 
 footer:
   privacy: "Integritet"
@@ -201,7 +202,7 @@ footer:
   more_by: "Mer från {developer}"
   language: "Språk"
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple-logotypen och iPhone är varumärken som tillhör Apple Inc. och är registrerade i USA och andra länder. App Store är ett tjänstemärke som tillhör Apple Inc."
+  trademark: "Apple, Apple-logotypen, iPhone, iPad och Mac är varumärken som tillhör Apple Inc. och är registrerade i USA och andra länder. App Store är ett tjänstemärke som tillhör Apple Inc. Google Play och Google Play-logotypen är varumärken som tillhör Google LLC."
 
 privacy:
   title: "Integritetspolicy"
@@ -214,16 +215,16 @@ privacy:
     <p>{app} är utvecklat av {developer}, en oberoende utvecklare i Storbritannien, som är personuppgiftsansvarig för de få uppgifter som beskrivs här.</p>
 
     <h2>Det som stannar på din enhet</h2>
-    <p>Dina pågående spel, spelarnamn, poäng, vinster och inställningar lagras bara på din iPhone. Vi ser dem aldrig.</p>
+    <p>Dina pågående spel, spelarnamn, poäng, vinster och inställningar lagras bara på din enhet. Vi ser dem aldrig.</p>
 
     <h2>Krasch- och felrapporter</h2>
-    <p>Om {app} kraschar eller stöter på ett fel skickar appen en rapport till vår tjänst för felövervakning, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). En rapport innehåller bara tekniska uppgifter: vad som gick fel i koden, appversionen, din iPhone-modell, iOS-version och språk. Den innehåller inte ditt namn, spelarnamn, ditt Apple-konto, din plats eller något annons-id. Vi använder rapporterna bara för att hitta och rätta buggar, och de sparas i högst 90 dagar.</p>
+    <p>Om {app} kraschar eller stöter på ett fel skickar appen en rapport till vår tjänst för felövervakning, <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). En rapport innehåller bara tekniska uppgifter: vad som gick fel i koden, appversionen, din enhetsmodell, operativsystemets version och språk. Den innehåller inte ditt namn, spelarnamn, ditt Apple-konto eller Google-konto, din plats eller något annons-id. Vi använder rapporterna bara för att hitta och rätta buggar, och de sparas i högst 90 dagar.</p>
 
     <h2>Användningsstatistik</h2>
-    <p>För att ta reda på vilka delar av spelet folk gillar räknar {app} anonyma händelser, till exempel att ett spel startas eller avslutas, spelläget och antalet spelare. Vi använder <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Tyskland), en integritetsvänlig analystjänst som är byggd så att den inte kan identifiera någon. I stället för ett enhets- eller användar-id får den ett slumpmässigt värde som saltas och hashas på din iPhone, så att det inte kan spåras tillbaka till dig, och den lagrar inga IP-adresser. Räkningarna används inte för reklam, kombineras inte med andra uppgifter och delas inte med någon annan.</p>
+    <p>För att ta reda på vilka delar av spelet folk gillar räknar {app} anonyma händelser, till exempel att ett spel startas eller avslutas, spelläget och antalet spelare. Vi använder <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Tyskland), en integritetsvänlig analystjänst som är byggd så att den inte kan identifiera någon. I stället för ett enhets- eller användar-id får den ett slumpmässigt värde som saltas och hashas på din enhet, så att det inte kan spåras tillbaka till dig, och den lagrar inga IP-adresser. Räkningarna används inte för reklam, kombineras inte med andra uppgifter och delas inte med någon annan.</p>
 
     <h2>Köp</h2>
-    <p>Upplåsningen av hela spelet hanteras helt av Apple via App Store. Vi ser aldrig dina betalningsuppgifter. Apple meddelar bara appen om upplåsningen har köpts.</p>
+    <p>Upplåsningen av hela spelet hanteras helt av Apple via App Store eller av Google via Google Play. Vi ser aldrig dina betalningsuppgifter. Butiken meddelar bara appen om upplåsningen har köpts.</p>
 
     <h2>Det här gör vi aldrig</h2>
     <p>Vi visar ingen reklam, säljer inga data, använder inga annons-id:n, spårar dig inte i andra appar eller på andra webbplatser och ber inte om åtkomst till dina kontakter, bilder, din plats, kamera eller mikrofon.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Hjälp med {app}: så spelar du Yatzy och Regnbågsläget, så återställer du ditt köp och så når du oss."
   intro: "Är det något som inte fungerar, eller har du en fråga om reglerna? De flesta svaren finns nedan. Om ditt inte gör det, hör av dig så svarar vi så snart vi kan."
   contact_title: "Kontakta oss"
-  contact_body: "Mejla oss och berätta vilken iPhone och vilken iOS-version du använder. En skärmbild hjälper också."
+  contact_body: "Mejla oss och berätta vilken enhet och vilken systemversion du använder, till exempel iOS, macOS eller Android. En skärmbild hjälper också."
   contact_cta: "Mejla supporten"
   contact_pending: "En mejladress till supporten läggs till här före lanseringen."
   restore_title: "Återställa ditt köp"
-  restore_body: "På en ny eller återställd iPhone öppnar du {app}, öppnar menyn och trycker på Återställ köp. Se till att du är inloggad med det Apple-konto som du köpte spelet med."
+  restore_body: "På en ny eller återställd enhet öppnar du {app}, öppnar menyn och trycker på Återställ köp. Se till att du är inloggad med det Apple-konto eller Google-konto som du köpte spelet med."
   rules_title: "Reglerna"
   rules_body: "Varje tur slår du upp till tre gånger. Mellan slagen sparar du de tärningar du vill och slår om resten. Sedan för du in tärningarna i en tom ruta, även om det blir en nolla. När alla rutor är fyllda vinner den högsta summan. Får du 63 eller mer i övre raden blir det 35 poäng i bonus, och varje extra Yatzy efter din första på 50 ger 100 poäng till."
   rules_rainbow: "Regnbågsläget lägger till Röd, Grön, Blå, Färgkåk och Färgyatzy. I appen kan du hålla fingret på en ruta för att se regeln."

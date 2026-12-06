@@ -2,10 +2,10 @@
 
 meta:
   locale: lv_LV
-  title: "{app}: bezmaksas Yatzy kauliņu spēle iPhone tālrunim"
-  description: "Spēlējiet Yatzy iPhone ar īstiem 3D kauliņiem: klasiskie noteikumi un Varavīksnes režīms. Pret datoru vai draugiem. Bezmaksas, bezsaistē, bez reklāmām."
+  title: "{app}: bezmaksas Yatzy – iPhone, Mac un Android"
+  description: "Spēlējiet Yatzy ar īstiem 3D kauliņiem iPhone, iPad, Mac un Android ierīcēs: klasiskie noteikumi un Varavīksnes režīms. Bezmaksas, bezsaistē, bez reklāmām."
   og_title: "{app} · Pieci kauliņi. Trīs krāsas. Viens ideāls metiens."
-  og_description: "Klasiskā Yatzy kauliņu spēle uz grezna spēļu galda – ar krāsainu pavērsienu. Bez maksas iPhone tālrunim, bez reklāmām, un viens maksājums atbloķē visu."
+  og_description: "Klasiskā Yatzy kauliņu spēle uz grezna spēļu galda – ar krāsainu pavērsienu. Bez maksas iPhone, iPad, Mac un Android ierīcēm. Bez reklāmām, un viens maksājums atbloķē visu."
   og_image_alt: "Sarkani, zaļi un zili kauliņi uz riekstkoka spēļu galda ar filca virsmu blakus ādas iesējuma punktu grāmatai"
 
 nav:
@@ -23,13 +23,14 @@ nav:
 
 store:
   badge_alt: Lejupielādējiet App Store
-  platform: iPhone tālrunim
+  badge_alt_play: Iegūt pakalpojumā Google Play
+  platform: "iPhone, iPad, Mac un Android ierīcēm"
   language: Valoda
 
 hero:
   eyebrow: Yatzy kauliņu spēle tās skaistākajā veidolā
   tagline: Pieci kauliņi. Trīs krāsas. Viens ideāls metiens.
-  lede: "Yatzy jūsu iPhone tālrunī uz grezna spēļu galda. Spīdīgi lakoti kauliņi ripo pāri riekstkokam un filcam, bet jūsu punkti tiek ierakstīti zeltā ādas iesējuma punktu grāmatā. Spēlējiet klasisko Yatzy vai pārslēdzieties uz <em>Varavīksni</em>, kur katrs kauliņš turklāt nokrīt sarkans, zaļš vai zils."
+  lede: "Yatzy jūsu iPhone, iPad, Mac vai Android ierīcē uz grezna spēļu galda. Spīdīgi lakoti kauliņi ripo pāri riekstkokam un filcam, bet jūsu punkti tiek ierakstīti zeltā ādas iesējuma punktu grāmatā. Spēlējiet klasisko Yatzy vai pārslēdzieties uz <em>Varavīksni</em>, kur katrs kauliņš turklāt nokrīt sarkans, zaļš vai zils."
   free_note: "Spēlējiet bez maksas · Viens pirkums atbloķē visu"
   screenshot_alt: "Spēle norisē: augšā punktu grāmata, vidū kauliņi uz filca un divi paturēti kauliņi statīvā"
   scroll: Izmēģiniet gājienu
@@ -128,7 +129,7 @@ features:
       body: "Dators aprēķina varbūtības katram metienam un katram lauciņam, un jūs varat vērot, kā tas spēles gaitā patur kauliņus un izvēlas punktus. Cienīgs pretinieks."
     - icon: friends
       title: Spēlējiet pēc kārtas
-      body: "Līdz četriem spēlētājiem uz viena tālruņa – cilvēki un datora spēlētāji jebkādā kombinācijā. {app} atceras jūsu vārdus un skaita uzvaras."
+      body: "Līdz četriem spēlētājiem uz vienas ierīces – cilvēki un datora spēlētāji jebkādā kombinācijā. {app} atceras jūsu vārdus un skaita uzvaras."
     - icon: offline
       title: Spēlējiet jebkur
       body: "Nav vajadzīgs ne konts, ne pieteikšanās, ne interneta savienojums. Spēle tiek saglabāta pa ceļam, tāpēc varat to turpināt vēlāk."
@@ -139,7 +140,7 @@ features:
 pricing:
   eyebrow: Cenas
   title: Spēlējiet bez maksas. Atbloķējiet vienreiz – uz visiem laikiem.
-  intro: "Izmēģiniet visu spēli bez maksas. Ja tā kļūst par ieradumu, atbloķējiet to ar vienu pirkumu, un tā būs jūsu – visās jūsu ierīcēs, uz visiem laikiem."
+  intro: "Izmēģiniet visu spēli bez maksas. Ja tā kļūst par ieradumu, atbloķējiet to ar vienu pirkumu, un tā būs jūsu uz visiem laikiem – katrā ierīcē, kurā esat pierakstījušies ar to pašu veikala kontu."
   free_name: Bezmaksas
   free_price: "Bez maksas"
   free_caption: Izmēģināšanai
@@ -162,7 +163,7 @@ pricing:
     - Nekādu reklāmu. Ne tagad, ne nekad.
     - Nekādu abonementu vai gada plānu.
     - Nekādu monētu, dārgakmeņu, enerģijas vai laimes kastīšu.
-  price_note: "Pirms pirkuma App Store parāda cenu jūsu valūtā."
+  price_note: "Pirms pirkuma App Store un Google Play parāda cenu jūsu valūtā."
 
 faq:
   eyebrow: Jautājumi
@@ -171,13 +172,13 @@ faq:
     - q: Vai spēle tiešām ir bez maksas?
       a: "Jā. Bezmaksas versijā ir abi spēles režīmi un visas funkcijas. Tā ir ierobežota līdz {free_players} spēlētājiem un {free_games} spēlēm dienā. Nevienā versijā nav reklāmu."
     - q: Ko atbloķē pilnā spēle?
-      a: "Neierobežoti daudz spēļu un līdz četriem spēlētājiem – tik ilgi, kamēr jums ir lietotne. Tas ir viens pirkums lietotnē, nevis abonements, un turpmākie atjauninājumi ir iekļauti. App Store parāda cenu jūsu valūtā."
+      a: "Neierobežoti daudz spēļu un līdz četriem spēlētājiem – tik ilgi, kamēr jums ir lietotne. Tas ir viens pirkums lietotnē, nevis abonements, un turpmākie atjauninājumi ir iekļauti. Veikals parāda cenu jūsu valūtā."
     - q: Kā spēlēt Yatzy?
       a: "Katrā gājienā metat piecus kauliņus līdz trim reizēm un starp metieniem varat paturēt jebkurus kauliņus. Tad ierakstāt punktus vienā tukšā punktu tabulas lauciņā, piemēram, pilnajā mājā, virknē vai Yatzy (pieci vienādi). Kad visi lauciņi ir aizpildīti, uzvar lielākā summa."
     - q: Kāda ir atšķirība starp klasisko Yatzy un Varavīksni?
       a: "Klasiskais režīms ir pazīstamā 13 kārtu spēle ar pieciem ziloņkaula krāsas kauliņiem. Varavīksnē katrs kauliņš turklāt nokrīt sarkans, zaļš vai zils, un pieci papildu lauciņi dod punktus par krāsām: Sarkans, Zaļš, Zils, Krāsu pilna māja un Krāsu Yatzy. Spēle ilgst 18 kārtas."
-    - q: Nopirku spēli citā iPhone. Vai jāmaksā vēlreiz?
-      a: "Nē. Atveriet {app}, esot pierakstījušies ar to pašu Apple kontu, un pieskarieties Atjaunot pirkumu. Pilnā spēle uzreiz būs atkal atbloķēta."
+    - q: "Nopirku spēli citā ierīcē. Vai jāmaksā vēlreiz?"
+      a: "Nē. Atveriet {app} jebkurā iPhone, iPad vai Mac ierīcē ar to pašu Apple kontu vai jebkurā Android ierīcē ar to pašu Google kontu un pieskarieties Atjaunot pirkumu. Pilnā spēle uzreiz būs atkal atbloķēta. Pirkumi netiek pārnesti starp Apple un Android."
     - q: Kā darbojas varavīksnes kauliņi?
       a: "Varavīksnes režīmā katrs kauliņš katrā metienā nejauši nokrīt sarkans, zaļš vai zils, turklāt katrai krāsai ir vienāda varbūtība. Krāsa nav saistīta ar skaitli, tāpēc sarkans sešinieks ir tikpat iespējams kā zils sešinieks."
     - q: Vai var spēlēt pret datoru?
@@ -185,7 +186,7 @@ faq:
     - q: Vai var spēlēt bezsaistē?
       a: "Jā. {app} pilnībā darbojas bezsaistē, un konts nav vajadzīgs."
     - q: Kurās ierīcēs spēle darbojas?
-      a: "iPhone ar iOS 18 vai jaunāku versiju. Android versijas nav."
+      a: "iPhone un iPad ar iOS 18 vai jaunāku versiju, Mac datori ar macOS 15 Sequoia vai jaunāku versiju un Android tālruņi un planšetdatori ar Android 8.0 vai jaunāku versiju."
     - q: Kādus datus jūs vācat?
       a: "Ļoti maz, un neko tādu, kas jūs identificētu: anonīmus avāriju ziņojumus, lai varētu labot kļūdas, un anonīmu statistiku, piemēram, par nospēlēto spēļu skaitu, lai varētu uzlabot spēli. Nav ne reklāmu, ne izsekošanas."
       link: privacy
@@ -193,7 +194,7 @@ faq:
 
 cta:
   title: Pievelciet krēslu
-  body: "Jūsu galds ir gatavs. Lejupielādējiet {app} savā iPhone bez maksas un pārbaudiet, cik ātri izmetīsiet savu pirmo krāsu Yatzy."
+  body: "Jūsu galds ir gatavs. Lejupielādējiet {app} bez maksas un pārbaudiet, cik ātri izmetīsiet savu pirmo krāsu Yatzy."
 
 footer:
   privacy: Privātums
@@ -201,7 +202,7 @@ footer:
   more_by: "Citas {developer} lietotnes"
   language: Valoda
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple logotips un iPhone ir Apple Inc. preču zīmes, kas reģistrētas ASV un citās valstīs. App Store ir Apple Inc. pakalpojuma zīme."
+  trademark: "Apple, Apple logotips, iPhone, iPad un Mac ir Apple Inc. preču zīmes, kas reģistrētas ASV un citās valstīs. App Store ir Apple Inc. pakalpojuma zīme. Google Play un Google Play logotips ir Google LLC preču zīmes."
 
 privacy:
   title: Privātuma politika
@@ -214,16 +215,16 @@ privacy:
     <p>{app} izstrādājis {developer}, neatkarīgs izstrādātājs no Apvienotās Karalistes, kurš ir šeit aprakstīto nedaudzo datu pārzinis.</p>
 
     <h2>Kas paliek jūsu ierīcē</h2>
-    <p>Jūsu iesāktās spēles, spēlētāju vārdi, rezultāti, uzvaru skaits un iestatījumi tiek glabāti tikai jūsu iPhone tālrunī. Mēs tos nekad neredzam.</p>
+    <p>Jūsu iesāktās spēles, spēlētāju vārdi, rezultāti, uzvaru skaits un iestatījumi tiek glabāti tikai jūsu ierīcē. Mēs tos nekad neredzam.</p>
 
     <h2>Avāriju un kļūdu ziņojumi</h2>
-    <p>Ja {app} avarē vai rodas kļūda, lietotne nosūta ziņojumu mūsu kļūdu uzraudzības pakalpojumam <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Ziņojumā ir tikai tehniska informācija: kas kodā nogāja greizi, lietotnes versija, jūsu iPhone modelis, iOS versija un valoda. Tajā nav jūsu vārda, spēlētāju vārdu, jūsu Apple konta, atrašanās vietas vai reklāmas identifikatora. Šos ziņojumus izmantojam tikai kļūdu atrašanai un labošanai, un tie tiek glabāti ne ilgāk kā 90 dienas.</p>
+    <p>Ja {app} avarē vai rodas kļūda, lietotne nosūta ziņojumu mūsu kļūdu uzraudzības pakalpojumam <a href="https://sentry.io">Sentry</a> (Functional Software, Inc.). Ziņojumā ir tikai tehniska informācija: kas kodā nogāja greizi, lietotnes versija, jūsu ierīces modelis, operētājsistēmas versija un valoda. Tajā nav jūsu vārda, spēlētāju vārdu, jūsu Apple vai Google konta, atrašanās vietas vai reklāmas identifikatora. Šos ziņojumus izmantojam tikai kļūdu atrašanai un labošanai, un tie tiek glabāti ne ilgāk kā 90 dienas.</p>
 
     <h2>Lietojuma statistika</h2>
-    <p>Lai uzzinātu, kuras spēles daļas cilvēkiem patīk, {app} skaita anonīmus notikumus, piemēram, spēles sākšanu vai pabeigšanu, spēles režīmu un spēlētāju skaitu. Mēs izmantojam <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Vācija) – uz privātumu vērstu analītikas pakalpojumu, kas izveidots tā, lai nevienu nevarētu identificēt. Ierīces vai lietotāja ID vietā tas saņem nejaušu vērtību, kas jūsu iPhone tālrunī tiek apstrādāta ar sāli un jaucējfunkciju, tāpēc to nav iespējams izsekot līdz jums, un pakalpojums neglabā IP adreses. Skaitījumi netiek izmantoti reklāmai, netiek apvienoti ar citiem datiem un netiek nodoti nevienam citam.</p>
+    <p>Lai uzzinātu, kuras spēles daļas cilvēkiem patīk, {app} skaita anonīmus notikumus, piemēram, spēles sākšanu vai pabeigšanu, spēles režīmu un spēlētāju skaitu. Mēs izmantojam <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> (TelemetryDeck GmbH, Vācija) – uz privātumu vērstu analītikas pakalpojumu, kas izveidots tā, lai nevienu nevarētu identificēt. Ierīces vai lietotāja ID vietā tas saņem nejaušu vērtību, kas jūsu ierīcē tiek apstrādāta ar sāli un jaucējfunkciju, tāpēc to nav iespējams izsekot līdz jums, un pakalpojums neglabā IP adreses. Skaitījumi netiek izmantoti reklāmai, netiek apvienoti ar citiem datiem un netiek nodoti nevienam citam.</p>
 
     <h2>Pirkumi</h2>
-    <p>Pilnās spēles atbloķēšanu pilnībā nodrošina Apple, izmantojot App Store. Mēs nekad neredzam jūsu maksājumu informāciju. Apple lietotnei paziņo tikai to, vai atbloķēšana ir iegādāta.</p>
+    <p>Pilnās spēles atbloķēšanu pilnībā nodrošina Apple, izmantojot App Store, vai Google, izmantojot Google Play. Mēs nekad neredzam jūsu maksājumu informāciju. Veikals lietotnei paziņo tikai to, vai atbloķēšana ir iegādāta.</p>
 
     <h2>Ko mēs nekad nedarām</h2>
     <p>Mēs nerādām reklāmas, nepārdodam datus, neizmantojam reklāmas identifikatorus, neizsekojam jūs citās lietotnēs vai tīmekļa vietnēs un neprasām piekļuvi jūsu kontaktpersonām, fotoattēliem, atrašanās vietai, kamerai vai mikrofonam.</p>
@@ -245,11 +246,11 @@ support:
   meta_description: "Palīdzība par {app}: kā spēlēt Yatzy un Varavīksnes režīmu, kā atjaunot pirkumu un kā sazināties ar mums."
   intro: "Kaut kas nedarbojas, vai jums ir jautājums par noteikumiem? Lielākā daļa atbilžu ir atrodama zemāk. Ja jūsu atbildes tur nav, sazinieties ar mums, un mēs atbildēsim, cik ātri vien iespējams."
   contact_title: Sazinieties ar mums
-  contact_body: "Rakstiet mums e-pastu un norādiet, kādu iPhone un kuru iOS versiju izmantojat. Noderēs arī ekrānuzņēmums."
+  contact_body: "Rakstiet mums e-pastu un norādiet, kādu ierīci un kuru sistēmas versiju izmantojat, piemēram, iOS, macOS vai Android. Noderēs arī ekrānuzņēmums."
   contact_cta: Rakstīt atbalstam
   contact_pending: "Atbalsta e-pasta adrese šeit tiks pievienota pirms izlaišanas."
   restore_title: Pirkuma atjaunošana
-  restore_body: "Jaunā vai atiestatītā iPhone atveriet {app}, atveriet izvēlni un pieskarieties Atjaunot pirkumu. Pārliecinieties, ka esat pierakstījušies ar to Apple kontu, ar kuru veicāt pirkumu."
+  restore_body: "Jaunā vai atiestatītā ierīcē atveriet {app}, atveriet izvēlni un pieskarieties Atjaunot pirkumu. Pārliecinieties, ka esat pierakstījušies ar to Apple vai Google kontu, ar kuru veicāt pirkumu."
   rules_title: Noteikumi
   rules_body: "Katrā gājienā metiet līdz trim reizēm. Starp metieniem paturiet jebkurus kauliņus un pārējos metiet vēlreiz. Pēc tam ierakstiet kauliņu punktus vienā tukšā lauciņā, pat ja tas nozīmē nulli. Kad visi lauciņi ir aizpildīti, uzvar lielākā summa. Savāciet augšējā daļā 63 vai vairāk punktu, lai saņemtu 35 punktu bonusu, un katrs papildu Yatzy pēc pirmā 50 punktu Yatzy dod vēl 100 punktu."
   rules_rainbow: "Varavīksnes režīms pievieno lauciņus Sarkans, Zaļš, Zils, Krāsu pilna māja un Krāsu Yatzy. Lietotnē turiet nospiestu jebkuru lauciņu, lai redzētu tā noteikumu."
