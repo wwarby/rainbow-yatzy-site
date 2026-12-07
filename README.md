@@ -63,3 +63,13 @@ Fonts: [Jost](https://github.com/indestructible-type/Jost), [Inter](https://rsms
 [Fraunces](https://github.com/undercasetype/Fraunces), all under the SIL Open Font License, self-hosted.
 App Store badge © Apple Inc., used under Apple's
 [marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/).
+
+## Local prices
+
+The pricing card shows each visitor the full-game price in their own currency. `_data/prices.json` holds the App Store price in every territory, and `assets/js/site.js` picks the visitor's country from their browser's language region (or time zone). Regenerate it after changing the price in App Store Connect:
+
+```
+node scripts/iap-prices.mjs   # needs ../rainbow-yatzy and its App Store Connect key
+```
+
+Until it has been run, or for a country it doesn't list, the card shows the default (US$4.99).
