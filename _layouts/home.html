@@ -230,7 +230,8 @@ layout: base
           </article>
           <article class="plan plan--full leather">
             <h3 class="plan__name smallcaps">{{ t.pricing.full_name }}</h3>
-            <p class="plan__price plan__price--word"><span class="gold">{{ t.pricing.full_price }}</span></p>
+            {%- assign dp = site.data.prices.default -%}
+            <p class="plan__price plan__price--fit"><span class="gold num js-price">{% if dp.currency == 'USD' %}${{ dp.amount }}{% else %}{{ dp.amount }} {{ dp.currency }}{% endif %}</span></p>
             <p class="plan__caption">{{ t.pricing.full_caption }}</p>
             <ul class="plan__list">
               {%- for i in t.pricing.full_items %}

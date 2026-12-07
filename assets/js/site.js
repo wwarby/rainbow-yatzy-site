@@ -404,10 +404,63 @@
   relayout();
 })();
 
+/* The visitor's own App Store price for the full-game unlock. _data/prices.json
+   (written from App Store Connect by scripts/iap-prices.mjs) holds the price in
+   every territory; the country comes from the browser's language region, or its
+   time zone when the language has none. Unknown countries keep the default. */
+(function () {
+  var spans = document.querySelectorAll('.js-price');
+  var data = document.getElementById('store-prices');
+  if (!spans.length || !data || !window.Intl || !Intl.NumberFormat) return;
+  var table;
+  try { table = JSON.parse(data.textContent); } catch (e) { return; }
+  if (!table || !table.prices) return;
+  var ZONES = {
+    'Europe/London': 'GB', 'Europe/Dublin': 'IE', 'Europe/Paris': 'FR', 'Europe/Berlin': 'DE', 'Europe/Madrid': 'ES',
+    'Europe/Rome': 'IT', 'Europe/Amsterdam': 'NL', 'Europe/Brussels': 'BE', 'Europe/Vienna': 'AT', 'Europe/Zurich': 'CH',
+    'Europe/Stockholm': 'SE', 'Europe/Oslo': 'NO', 'Europe/Copenhagen': 'DK', 'Europe/Helsinki': 'FI', 'Europe/Warsaw': 'PL',
+    'Europe/Prague': 'CZ', 'Europe/Bratislava': 'SK', 'Europe/Budapest': 'HU', 'Europe/Bucharest': 'RO', 'Europe/Sofia': 'BG',
+    'Europe/Athens': 'GR', 'Europe/Lisbon': 'PT', 'Europe/Istanbul': 'TR', 'Europe/Kyiv': 'UA', 'Europe/Kiev': 'UA',
+    'Europe/Moscow': 'RU', 'Europe/Zagreb': 'HR', 'Europe/Belgrade': 'RS', 'Europe/Ljubljana': 'SI', 'Europe/Tallinn': 'EE',
+    'Europe/Riga': 'LV', 'Europe/Vilnius': 'LT', 'Europe/Luxembourg': 'LU', 'Atlantic/Reykjavik': 'IS', 'Europe/Skopje': 'MK',
+    'Asia/Tokyo': 'JP', 'Asia/Seoul': 'KR', 'Asia/Shanghai': 'CN', 'Asia/Hong_Kong': 'HK', 'Asia/Taipei': 'TW',
+    'Asia/Singapore': 'SG', 'Asia/Kuala_Lumpur': 'MY', 'Asia/Bangkok': 'TH', 'Asia/Jakarta': 'ID', 'Asia/Manila': 'PH',
+    'Asia/Ho_Chi_Minh': 'VN', 'Asia/Kolkata': 'IN', 'Asia/Calcutta': 'IN', 'Asia/Karachi': 'PK', 'Asia/Dhaka': 'BD',
+    'Asia/Dubai': 'AE', 'Asia/Riyadh': 'SA', 'Asia/Jerusalem': 'IL', 'Asia/Tehran': 'IR', 'Asia/Almaty': 'KZ',
+    'Africa/Cairo': 'EG', 'Africa/Johannesburg': 'ZA', 'Africa/Lagos': 'NG', 'Africa/Nairobi': 'KE', 'Africa/Casablanca': 'MA',
+    'Africa/Addis_Ababa': 'ET', 'Australia/Sydney': 'AU', 'Australia/Melbourne': 'AU', 'Australia/Brisbane': 'AU',
+    'Australia/Perth': 'AU', 'Australia/Adelaide': 'AU', 'Pacific/Auckland': 'NZ', 'America/Toronto': 'CA',
+    'America/Vancouver': 'CA', 'America/Montreal': 'CA', 'America/Edmonton': 'CA', 'America/Mexico_City': 'MX',
+    'America/Sao_Paulo': 'BR', 'America/Argentina/Buenos_Aires': 'AR', 'America/Buenos_Aires': 'AR', 'America/Santiago': 'CL',
+    'America/Bogota': 'CO', 'America/Lima': 'PE', 'America/New_York': 'US', 'America/Chicago': 'US', 'America/Denver': 'US',
+    'America/Los_Angeles': 'US', 'America/Phoenix': 'US', 'America/Anchorage': 'US', 'Pacific/Honolulu': 'US'
+  };
+  function country() {
+    var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    for (var i = 0; i < langs.length; i++) {
+      var m = /^[a-z]{2,3}(?:-[A-Za-z]{4})?-([A-Z]{2})\b/i.exec(langs[i] || '');
+      if (m) return m[1].toUpperCase();
+    }
+    try { return ZONES[Intl.DateTimeFormat().resolvedOptions().timeZone] || null; } catch (e) { return null; }
+  }
+  var c = country();
+  var price = (c && table.prices[c]) || table['default'];
+  if (!price || !price.currency) return;
+  var locale = document.documentElement.lang || navigator.language || 'en';
+  var whole = price.amount % 1 === 0;
+  var text;
+  try {
+    text = new Intl.NumberFormat(locale, whole
+      ? { style: 'currency', currency: price.currency, minimumFractionDigits: 0, maximumFractionDigits: 0 }
+      : { style: 'currency', currency: price.currency }).format(price.amount);
+  } catch (e) { return; }
+  spans.forEach(function (el) { el.textContent = text; });
+})();
+
 /* Shrink text that must stay on one line just enough to fit, for languages with long words:
    the one-word prices ("Free", "Pay once") and the scorecard's short box labels. */
 (function () {
-  var prices = document.querySelectorAll('.plan__price--word');
+  var prices = document.querySelectorAll('.plan__price--word, .plan__price--fit');
   var labels = document.querySelectorAll('.tile__label');
   if (!prices.length && !labels.length) return;
   function textWidth(el) { var r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect().width; }
