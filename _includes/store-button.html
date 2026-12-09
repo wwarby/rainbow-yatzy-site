@@ -1,4 +1,4 @@
-{%- comment -%} The store badges, localised where Apple and Google make one (English otherwise): the App Store (iPhone, iPad, Mac) and Google Play (Android). {%- endcomment -%}
+{%- comment -%} The store badges, localised where Apple and Google make one (English otherwise): the App Store (iPhone, iPad, Mac) and Google Play (Android, shown once store.play_live is true). {%- endcomment -%}
 {%- assign badge = '/assets/img/badges/app-store-en.svg' -%}
 {%- assign localised = '/assets/img/badges/app-store-' | append: page.lang | append: '.svg' -%}
 {%- assign play = '/assets/img/badges/google-play-en.png' -%}
@@ -8,7 +8,9 @@
   <a class="store-badge" href="{{ site.store.url }}" rel="noopener" data-store-link>
     <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" height="56">
   </a>
+  {%- if site.store.play_live %}
   <a class="store-badge store-badge--play" href="{{ site.store.play_url }}" rel="noopener">
     <img src="{{ play }}" alt="{{ t.store.badge_alt_play }}" height="56">
   </a>
+  {%- endif %}
 </span>

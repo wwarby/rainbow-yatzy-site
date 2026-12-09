@@ -28,8 +28,11 @@ bundle install && bundle exec jekyll serve      # optional local preview at http
 `_config.yml`. Text uses the `{app}` placeholder, so every language follows. Then regenerate
 `assets/img/og.png` from `scripts/og.html`, and update `CNAME` if the domain changes.
 
-**Go live on the App Store.** Set `store.url` and `store.app_id` in `_config.yml`. The "coming
-soon" plaque turns into Apple's badge, and Safari on iPhone shows a Smart App Banner.
+**App Store.** Live since 2026-12-09 as Apple ID 6843219615: `store.url` and `store.app_id` in
+`_config.yml`. With `app_id` set, Safari on iPhone shows a Smart App Banner.
+
+**Go live on Google Play.** Set `store.play_live: true` in `_config.yml` to show the Google Play
+badge (it links to `store.play_url`).
 
 **Change the price or the free tier.** `store.price`, `free.players` and `free.games_per_day` in
 `_config.yml` (shown wherever the text says `{price}`, `{free_players}` or `{free_games}`).
