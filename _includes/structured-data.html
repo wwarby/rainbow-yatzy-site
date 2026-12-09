@@ -13,7 +13,7 @@
   "inLanguage": {{ enabled_langs | jsonify }},
   "author": { "@type": "Person", "name": "{{ site.app.developer }}" },
   "downloadUrl": "{{ site.store.url }}",
-  "installUrl": ["{{ site.store.url }}", "{{ site.store.play_url }}"],
+  "installUrl": ["{{ site.store.url }}"{% if site.store.play_live %}, "{{ site.store.play_url }}"{% endif %}],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{ site.store.currency }}" }
 }
 </script>

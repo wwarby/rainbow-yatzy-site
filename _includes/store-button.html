@@ -8,7 +8,9 @@
   <a class="store-badge" href="{{ site.store.url }}" rel="noopener" data-store-link>
     <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" height="56">
   </a>
+  {%- if site.store.play_live %}
   <a class="store-badge store-badge--play" href="{{ site.store.play_url }}" rel="noopener">
     <img src="{{ play }}" alt="{{ t.store.badge_alt_play }}" height="56">
   </a>
+  {%- endif %}
 </span>

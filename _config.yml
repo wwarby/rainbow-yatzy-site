@@ -15,13 +15,16 @@ app:
   support_email: rainbow-yatzy@wwarby.com
   launched: 2026
 
-# App Store details. The download buttons link to store.url: update it (and
-# app_id, which turns on Safari's Smart App Banner) once the app is live.
+# Store details. The App Store badge links to store.url (no country in the path, so
+# Apple opens the visitor's own storefront); app_id turns on Safari's Smart App Banner.
+# The Google Play badge shows only while play_live is true: switch it on once the
+# Play listing is published, because the link is a 404 until then.
 store:
-  url: https://apps.apple.com/app/id0000000000   # placeholder until release
-  app_id:                      # numeric Apple ID
+  url: https://apps.apple.com/app/id6843219615   # live since 2026-12-09
+  app_id: 6843219615           # numeric Apple ID
   currency: USD
-  play_url: https://play.google.com/store/apps/details?id=com.wwarby.rainbowyatzy   # live once the Android app is published
+  play_url: https://play.google.com/store/apps/details?id=com.wwarby.rainbowyatzy
+  play_live: false
 
 # The free tier, shown as {free_players} and {free_games}.
 free:
