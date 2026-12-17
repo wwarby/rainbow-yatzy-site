@@ -97,6 +97,7 @@ layout: null
     </div>
   </footer>
 
+  {%- include sentry.html %}
   <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- if page.key == 'home' %}
   <script type="application/json" id="store-prices">{{ site.data.prices | jsonify }}</script>
