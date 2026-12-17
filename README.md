@@ -60,6 +60,13 @@ GitHub Pages serves the `main` branch at the custom domain in `CNAME`. DNS for w
 Cloudflare: `rainbow-yatzy` is a CNAME to `wwarby.github.io`, DNS only (not proxied), so GitHub
 can issue the HTTPS certificate.
 
+The apps' support form posts to `contact-worker/`, a Cloudflare Worker at
+`rainbow-yatzy-api.wwarby.com/app` that emails the support inbox through Resend, with the
+sender's address (if given) as Reply-To, so the inbox address is never shown. Test with
+`node --test` in that folder; deploy with `npx wrangler deploy` there. Its secret
+`RESEND_API_KEY` is set once with `npx wrangler secret put`. It also has a `/contact` route for
+a future website form (needs a Turnstile widget and `TURNSTILE_SECRET`).
+
 ## Credits
 
 Fonts: [Jost](https://github.com/indestructible-type/Jost), [Inter](https://rsms.me/inter/) and
