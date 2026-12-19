@@ -98,6 +98,7 @@ layout: null
   </footer>
 
   {%- include sentry.html %}
+  <script defer src="https://i.wwarby.com/s.js" data-site="rainbow-yatzy-site"></script>
   <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- if page.key == 'home' %}
   <script type="application/json" id="store-prices">{{ site.data.prices | jsonify }}</script>

@@ -7,6 +7,7 @@ noindex: true
 permalink: /404.html
 ---
 {%- include i18n.html -%}
+<meta name="analytics-page" content="not_found">
 <div class="notfound">
   <div class="notfound__dice">{% include die.html v=4 c="red" %}{% include die.html v=0 c="green" class="die--blank" %}{% include die.html v=4 c="blue" %}</div>
   <p class="doc__lede">{{ t.notfound.body }}</p>
