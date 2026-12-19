@@ -483,3 +483,8 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
   window.addEventListener('resize', fit);
 })();
+
+// The privacy page's opt-out links are handled by the analytics script (/s.js); keep them from jumping to the top.
+document.addEventListener('click', function (e) {
+  if (e.target.closest && e.target.closest('[data-analytics-opt-out], [data-analytics-opt-in]')) e.preventDefault();
+});
