@@ -44,9 +44,3 @@ exclude:
 defaults:
   - scope: { path: "" }
     values: { lang: en }
-
-# Error reporting: Sentry project rainbow-yatzy-site. The loader key is the
-# project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
-sentry:
-  project: rainbow-yatzy-site
-  loader_key: 1799690cc017a3f3c228ed6a90a32ecc
