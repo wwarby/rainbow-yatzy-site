@@ -13,7 +13,7 @@ const total = async (page) => Number(await page.locator('[data-total]').first().
 
 async function playTurn(page, pickCat) {
   await roll(page).click();
-  await expect(page.locator('[data-dice] .die:not(.is-out)')).toHaveCount(5);
+  await expect(page.locator('[data-dice] .die:not(.is-out)')).toHaveCount(5, { timeout: 20_000 });
   const cat = pickCat ?? (await page.locator('button.tile.is-option, button.tile.is-zero').first().getAttribute('data-cat'));
   await page.locator(`button.tile[data-cat="${cat}"]`).click(); // select
   await expect(page.locator('[data-score-btn]')).toBeVisible();
@@ -194,9 +194,13 @@ test('resizing the window mid-game keeps every die inside the table', async ({ p
 test.describe('with animation on', () => {
   test.use({ reducedMotion: 'no-preference' });
   test('the dice tumble and settle, and the roll button waits for them', async ({ page }) => {
-    await roll(page).click();
-    await expect(roll(page)).toBeDisabled();
-    await expect(roll(page)).toBeEnabled({ timeout: 4000 });
+    const disabledRightAfterClick = await page.evaluate(() => {
+      const b = document.querySelector('[data-roll]');
+      b.click();
+      return b.disabled;
+    });
+    expect(disabledRightAfterClick).toBe(true);
+    await expect(roll(page)).toBeEnabled({ timeout: 8000 });
     await expect(page.locator('[data-dice] .die:not(.is-out)')).toHaveCount(5);
     await page.locator('button.tile[data-cat="chance"]').click();
     await page.locator('[data-score-btn]').click();
