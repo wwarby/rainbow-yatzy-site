@@ -1,0 +1,23 @@
+{
+  "name": "rainbow-yatzy-site",
+  "private": true,
+  "type": "module",
+  "description": "Tests and quality gates for the Rainbow Yatzy marketing site (Jekyll on GitHub Pages).",
+  "scripts": {
+    "build": "LC_ALL=C.UTF-8 LANG=C.UTF-8 bundle exec jekyll build -d _site",
+    "test:static": "node --test \"tests/static/*.test.mjs\"",
+    "test:unit": "node --test \"tests/unit/*.test.mjs\" \"contact-worker/test.mjs\"",
+    "test:e2e": "playwright test",
+    "test": "npm run test:unit && npm run test:static && npm run test:e2e",
+    "perf": "node tests/perf/lighthouse.mjs",
+    "test:live": "BASE_URL=https://rainbow-yatzy.wwarby.com playwright test smoke language --project=chromium --project=webkit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.0.0",
+    "node-html-parser": "^7.0.1",
+    "yaml": "^2.9.1"
+  }
+}

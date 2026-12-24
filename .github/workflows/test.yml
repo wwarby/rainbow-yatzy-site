@@ -1,0 +1,65 @@
+name: Test
+
+# Public repo, so these minutes are free. Every pull request and push to main is built exactly as GitHub Pages builds it
+# and tested in Chromium, Firefox and WebKit (desktop, Android and iPhone/iPad profiles). A daily run checks the live site.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - run: bundle install --jobs 4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run test:unit
+      - run: npm run test:static
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npx playwright test --trace off
+        env:
+          CI: '1'
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+
+  live:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+      - name: The live site still works
+        run: npx playwright test smoke language --project=chromium --project=webkit --project=iphone-safari --trace off
+        env:
+          BASE_URL: https://rainbow-yatzy.wwarby.com
+          CI: '1'

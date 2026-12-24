@@ -128,8 +128,13 @@
   function setup(el, i) {
     var canvas = document.createElement('canvas');
     canvas.className = 'die3d';
-    var gl = canvas.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: true });
+    // failIfMajorPerformanceCaveat: on a machine that can only draw WebGL in software the flat dice stay,
+    // instead of three tumbling dice slowing the whole page down. (Tests set RY_FORCE_WEBGL to exercise the 3D path.)
+    var gl = canvas.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: true, powerPreference: 'low-power', failIfMajorPerformanceCaveat: !window.RY_FORCE_WEBGL });
     if (!gl) return null;
+    // A computer that draws WebGL in software (no GPU) would spend the whole page's time on the tumbling dice: keep the flat dice there.
+    var info = gl.getExtension('WEBGL_debug_renderer_info');
+    if (!window.RY_FORCE_WEBGL && info && /swiftshader|llvmpipe|softpipe|software|basic render/i.test(String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)))) return null;
     function compile(type, src) {
       var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
       if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
@@ -184,29 +189,51 @@
     gl.drawElements(gl.TRIANGLES, mesh.idx.length, gl.UNSIGNED_SHORT, 0);
   }
 
-  try {
-    els.forEach(function (el, i) { var d = setup(el, i); if (d) dice.push(d); });
-  } catch (e) {
-    return;
+  /* Starting up compiles shaders and creates three WebGL contexts, which is the heaviest thing the page does.
+     It waits until the browser is idle after the page has loaded, so it never delays the first paint or input. */
+  function start() {
+    // One die per task, so no single task holds the main thread for long.
+    var i = 0;
+    (function next() {
+      try {
+        if (i < els.length) { var d = setup(els[i], i); if (d) dice.push(d); i++; setTimeout(next, 0); return; }
+      } catch (e) {
+        return;
+      }
+      run();
+    })();
   }
-  if (!dice.length) return;
 
-  var visible = true;
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; if (visible) frame(); })
-      .observe(dice[0].el.parentElement);
+  function run() {
+    if (!dice.length) return;
+
+    var visible = true;
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; if (visible) frame(); })
+        .observe(dice[0].el.parentElement);
+    }
+    var begin = performance.now(), queued = false, turn = 0;
+    function frame() {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(function (now) {
+        queued = false;
+        // One die is redrawn per frame, in turn: the tumble is slow enough that each die at a third of the
+        // frame rate looks the same, and no single frame ever does three dice's worth of work.
+        var t = reduceMotion ? 0 : (now - begin) / 1000;
+        if (reduceMotion) dice.forEach(function (d) { draw(d, t); });
+        else draw(dice[turn++ % dice.length], t);
+        if (visible && !reduceMotion) frame();
+      });
+    }
+    frame();
+    window.addEventListener('resize', function () { dice.forEach(function (d) { draw(d, reduceMotion ? 0 : (performance.now() - begin) / 1000); }); });
   }
-  var start = performance.now(), queued = false;
-  function frame() {
-    if (queued) return;
-    queued = true;
-    requestAnimationFrame(function (now) {
-      queued = false;
-      var t = reduceMotion ? 0 : (now - start) / 1000;
-      dice.forEach(function (d) { draw(d, t); });
-      if (visible && !reduceMotion) frame();
-    });
+
+  function whenIdle() {
+    if ('requestIdleCallback' in window) window.requestIdleCallback(start, { timeout: 1500 });
+    else setTimeout(start, 200);
   }
-  frame();
-  window.addEventListener('resize', function () { dice.forEach(function (d) { draw(d, reduceMotion ? 0 : (performance.now() - start) / 1000); }); });
+  if (document.readyState === 'complete') whenIdle();
+  else window.addEventListener('load', whenIdle);
 })();

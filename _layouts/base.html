@@ -50,7 +50,7 @@ layout: null
   <link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
-  {%- if page.key == 'home' %}{% include structured-data.html %}{% endif %}
+  {%- if page.key == 'home' %}{% include structured-data.html %}{% elsif page.key == 'privacy' or page.key == 'support' %}{% include breadcrumbs.html %}{% endif %}
 </head>
 <body class="page-{{ page.key }}">
   <a class="skip" href="#main">{{ t.nav.skip }}</a>
@@ -99,6 +99,9 @@ layout: null
   </footer>
 
   <script defer src="https://i.wwarby.com/s.js" data-site="rainbow-yatzy-site" data-errors data-version="{{ site.time | date: '%Y%m%d' }}"></script>
+  {%- if page.key == 'home' %}
+  <script src="/assets/js/rules.js?v={{ site.time | date: '%s' }}" defer></script>
+  {%- endif %}
   <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- if page.key == 'home' %}
   <script type="application/json" id="store-prices">{{ site.data.prices | jsonify }}</script>

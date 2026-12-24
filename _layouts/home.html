@@ -55,9 +55,10 @@ layout: base
             <div class="grid" role="group" aria-label="{{ t.demo.title }}">
               {%- assign cats = "ones,twos,threes,fours,fives,sixes" | split: "," -%}
               {%- for c in cats %}{% assign cat = t.demo.categories[c] %}
-              <button class="tile tile--upper" type="button" data-cat="{{ c }}" title="{{ cat.rule }}" aria-label="{{ cat.name }}">
+              <button class="tile tile--upper" type="button" data-cat="{{ c }}" title="{{ cat.rule }}">
                 {% include die.html v=forloop.index c="ink" class="die--glyph" %}
-                <span class="tile__score num" data-score></span>
+                <span class="tile__score num" data-score aria-hidden="true"></span>
+                <span class="visually-hidden" data-name>{{ cat.name }}</span>
               </button>
               {%- endfor %}
               <div class="bonus" aria-live="polite">
@@ -68,9 +69,10 @@ layout: base
               </div>
               {%- assign cats = "three_kind,four_kind,full_house,small_straight,large_straight,chance,yatzy,red,green,blue,colour_full,flush" | split: "," -%}
               {%- for c in cats %}{% assign cat = t.demo.categories[c] %}
-              <button class="tile tile--{{ c | replace: '_', '-' }}" type="button" data-cat="{{ c }}" title="{{ cat.rule }}" aria-label="{{ cat.name }}">
-                <span class="tile__label">{{ cat.short }}</span>
-                <span class="tile__score num" data-score></span>
+              <button class="tile tile--{{ c | replace: '_', '-' }}" type="button" data-cat="{{ c }}" title="{{ cat.rule }}">
+                <span class="tile__label" aria-hidden="true">{{ cat.short }}</span>
+                <span class="tile__score num" data-score aria-hidden="true"></span>
+                <span class="visually-hidden" data-name>{{ cat.name }}</span>
               </button>
               {%- endfor %}
             </div>

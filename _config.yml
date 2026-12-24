@@ -34,12 +34,25 @@ free:
 # Languages live in _data/languages.yml and their text in _data/i18n/<code>.yml.
 default_lang: en
 
+# The GitHub Pages gem would otherwise publish its default theme stylesheet at /assets/css/style.css.
+theme: null
+
+# Everything that is source, tooling or tests rather than site: none of it is published.
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
   - scripts
   - vendor
+  - node_modules
+  - package.json
+  - package-lock.json
+  - playwright.config.mjs
+  - tests
+  - test-results
+  - playwright-report
+  - contact-worker
+  - .github
 
 defaults:
   - scope: { path: "" }

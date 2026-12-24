@@ -11,6 +11,33 @@ dependencies to install: edit, commit, push.
 bundle install && bundle exec jekyll serve      # optional local preview at http://localhost:4000
 ```
 
+## Tests
+
+Everything that can break is covered, and the same checks run on every pull request (`.github/workflows/test.yml`) and, for the live site, every morning.
+
+```
+bundle install && npm ci
+npm run build          # builds _site/ exactly as GitHub Pages does (LANG must be UTF-8; the script sets it)
+npm run test:unit      # the demo's scoring rules (tests/unit) and the contact worker
+npm run test:static    # all 175 built pages and the translations (tests/static)
+npx playwright install --with-deps chromium firefox webkit
+npm run test:e2e       # real browsers (tests/e2e)
+npm run perf           # Lighthouse, mobile and desktop, with budgets (needs the build)
+npm run test:live      # the smoke and language tests against the live site
+```
+
+| Layer | What it checks |
+| --- | --- |
+| `tests/unit` | `assets/js/rules.js`: every scoring box, the joker rule, the bonuses, all 7,776 rolls |
+| `tests/static/structure` | the 58 languages × 3 pages exist, the sitemap lists them with every `hreflang` alternate, robots, CNAME, nothing source-only is published |
+| `tests/static/head` | titles, descriptions, canonical, `hreflang` (complete and reciprocal), Open Graph, JSON-LD, `lang` and `dir` on every page |
+| `tests/static/content` | one `h1`, heading order, unique ids, every link and anchor resolves, only known external hosts, image alt and sizes, no template leftovers, copy rules |
+| `tests/static/i18n` | every language file has English's keys, placeholders, markup and links |
+| `tests/static/assets` | fonts, images, social card sizes, price table, byte budgets |
+| `tests/e2e` | a smoke test, a whole game of the demo, language detection and saved choice, local prices, axe accessibility on all 58 languages, 14 screen sizes, every language at 320, 768 and 1280 px, the header in every language, no layout shift, loading weight, no JavaScript, no WebGL. Run in Chromium, Firefox, WebKit, Pixel 7, iPhone 14 and iPad Pro 11 profiles |
+
+After adding a store badge run `node scripts/badge-sizes.mjs` (the static tests fail until `_data/badge_sizes.json` matches the files).
+
 ## Where things are
 
 | What | Where |
@@ -19,7 +46,7 @@ bundle install && bundle exec jekyll serve      # optional local preview at http
 | Every word on the site, per language | `_data/i18n/<code>.yml` |
 | The list of languages and which are switched on | `_data/languages.yml` |
 | Page structure | `_layouts/home.html` (landing page), `_layouts/page.html` (privacy, support), `_layouts/base.html` (head, nav, footer) |
-| Styles and the playable demo | `assets/css/site.css`, `assets/js/site.js` |
+| Styles and the playable demo | `assets/css/site.css`, `assets/js/site.js` (scoring rules in `assets/js/rules.js`, the hero dice in `assets/js/dice3d.js`) |
 | Social card and icons | `assets/img/og.png`, `favicon.png`, `favicon-32.png`, `assets/img/icon-128.png`, `apple-touch-icon.png` (icons are cut from the app icon; the social card source is `scripts/og.html`) |
 
 ## Common changes
