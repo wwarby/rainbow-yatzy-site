@@ -56,7 +56,7 @@
   --blue: #2463E0;
   --text: var(--ivory);
   --text-2: rgb(243 232 208 / .68);
-  --text-3: rgb(243 232 208 / .42);
+  --text-3: rgb(243 232 208 / .56);
   --hairline: rgb(227 189 110 / .18);
 
   --gold-foil: linear-gradient(180deg, #F8E3AE 0%, #E3BD6E 48%, #B98A3E 100%);
@@ -71,7 +71,8 @@
   --wrap: 1180px;
   --radius: 22px;
   --ease: cubic-bezier(.2, .8, .2, 1);
-  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* A 240px tile of fractal noise, pre-rendered. (As an inline SVG feTurbulence filter the browser had to compute it on the main thread at load, which cost more than everything else on the page.) */
+  --noise: url(/assets/img/noise.webp);
 }
 
 /* ---------- Base ---------- */
@@ -135,7 +136,7 @@ button { font: inherit; color: inherit; }
   background: var(--gold-foil); -webkit-background-clip: text; background-clip: text; color: transparent;
   filter: drop-shadow(0 2px 0 rgb(0 0 0 / .35)) drop-shadow(0 10px 24px rgb(0 0 0 / .35));
 }
-.wordmark--hero { position: relative; font-size: clamp(2.9rem, 1.4rem + 6.2vw, 6.4rem); line-height: .98; margin-block: 22px 18px; text-wrap: balance; margin-inline-end: -.16em; }
+.wordmark--hero { position: relative; font-size: min(clamp(2.9rem, 1.4rem + 6.2vw, 6.4rem), 15vw); line-height: .98; margin-block: 22px 18px; text-wrap: balance; margin-inline-end: -.16em; }
 .wordmark--sm { font-size: 1.05rem; letter-spacing: .22em; filter: none; }
 .rainbow-rule { display: block; width: 84px; height: 3px; border-radius: 3px; background: var(--rainbow); margin-block-end: 26px; box-shadow: 0 0 18px rgb(36 99 224 / .35); }
 
@@ -143,13 +144,13 @@ button { font: inherit; color: inherit; }
 .btn {
   --h: 54px;
   position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 12px;
-  min-height: var(--h); padding: 0 26px; border: 0; border-radius: 16px;
+  min-height: var(--h); padding: 8px 26px; border: 0; border-radius: 16px;
   font-family: var(--font-body); font-size: 1.02rem; font-weight: 600; letter-spacing: .005em;
-  text-decoration: none; cursor: pointer; white-space: nowrap;
+  text-decoration: none; cursor: pointer; text-align: center; text-wrap: balance;
   transition: transform .2s var(--ease), box-shadow .2s var(--ease), filter .2s;
 }
 .btn:active { transform: translateY(1px) scale(.99); }
-.btn--sm { --h: 40px; padding: 0 16px; border-radius: 12px; font-size: .9rem; }
+.btn--sm { --h: 40px; padding: 6px 16px; border-radius: 12px; font-size: .9rem; }
 /* Matte bone inlay with a gold hairline just inside the edge. */
 .btn--bone {
   color: var(--ink); background: var(--bone-fill);
@@ -176,23 +177,24 @@ button { font: inherit; color: inherit; }
 /* ---------- Navigation ---------- */
 .nav { position: sticky; top: 0; z-index: 50; transition: background .3s, box-shadow .3s, backdrop-filter .3s; }
 .nav.is-scrolled { background: rgb(20 13 10 / .78); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); box-shadow: 0 1px 0 var(--hairline); }
-.nav__inner { display: flex; align-items: center; gap: 28px; min-height: 72px; }
+.nav__inner { display: flex; align-items: center; gap: clamp(14px, 1.6vw, 28px); min-height: 72px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ivory); text-decoration: none; }
 .brand:hover { color: var(--ivory); }
-.brand__name { font-family: var(--font-display); font-weight: 600; font-size: .95rem; letter-spacing: .24em; text-transform: uppercase; }
+.brand__name { font-family: var(--font-display); font-weight: 600; font-size: .95rem; letter-spacing: .24em; text-transform: uppercase; white-space: nowrap; }
 .mark { display: block; border-radius: 22.37%; filter: drop-shadow(0 3px 6px rgb(0 0 0 / .5)); flex: none; }
-.nav__links { display: flex; gap: 26px; margin-inline-start: auto; }
-.nav__links a { color: var(--text-2); text-decoration: none; font-size: .92rem; font-weight: 500; transition: color .2s; }
+.nav__links { display: flex; gap: clamp(12px, 1.5vw, 26px); margin-inline-start: auto; }
+.nav__links a { color: var(--text-2); text-decoration: none; font-size: .92rem; font-weight: 500; white-space: nowrap; transition: color .2s; }
 .nav__links a:hover, .nav__links a.is-active { color: var(--ivory); }
-.nav__cta { margin-inline-start: 6px; }
+.nav__cta { margin-inline-start: 6px; white-space: nowrap; flex: none; }
 .page-privacy .nav__cta, .page-support .nav__cta, .page-404 .nav__cta { margin-inline-start: auto; }
 .page-privacy .lang--nav, .page-support .lang--nav, .page-404 .lang--nav { margin-inline-start: auto; }
 .page-privacy .lang--nav + .nav__cta, .page-support .lang--nav + .nav__cta { margin-inline-start: 6px; }
-@media (max-width: 920px) { .nav__links { display: none; } .nav__cta { margin-inline-start: auto; } }
+/* The section links need about 1180px in the longest languages; below that the header keeps the language menu and the download button. */
+@media (max-width: 1280px) { .nav__links { display: none; } .nav__cta { margin-inline-start: auto; } .nav__inner { flex-wrap: wrap; row-gap: 8px; padding-block: 6px; } }
 @media (max-width: 420px) { .brand__name { font-size: .8rem; letter-spacing: .18em; } }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; padding-block: clamp(24px, 5vw, 60px) clamp(40px, 6vw, 80px); isolation: isolate; }
+.hero { position: relative; overflow-x: clip; padding-block: clamp(24px, 5vw, 60px) clamp(40px, 6vw, 80px); isolation: isolate; }
 .lamp { position: absolute; inset: -120px 0 auto; height: 900px; z-index: -1; pointer-events: none;
   background: radial-gradient(48% 46% at 72% 40%, rgb(227 189 110 / .13), transparent 70%), radial-gradient(40% 40% at 20% 20%, rgb(74 21 25 / .45), transparent 70%); }
 .lamp--soft { height: 600px; opacity: .7; }
@@ -346,7 +348,7 @@ button { font: inherit; color: inherit; }
 .tile:disabled { cursor: default; }
 @keyframes ink-in { from { opacity: 0; transform: scale(1.4); filter: blur(3px); } to { opacity: 1; transform: none; filter: none; } }
 
-.bonus { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; padding: 8px 8px 10px; color: var(--text-2); }
+.bonus { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 8px 8px 10px; color: var(--text-2); }
 .bonus .smallcaps { font-size: .62rem; white-space: nowrap; }
 .bonus__track { flex: 1; height: 6px; border-radius: 6px; background: rgb(0 0 0 / .45); box-shadow: inset 0 1px 2px rgb(0 0 0 / .6); overflow: hidden; }
 .bonus__fill { display: block; height: 100%; width: 0; border-radius: inherit; background: var(--brass-fill); transition: width .6s var(--ease); }
@@ -565,20 +567,24 @@ button { font: inherit; color: inherit; }
 .footer__links a { color: var(--text-2); text-decoration: none; font-weight: 500; }
 .footer__links a:hover { color: var(--ivory); }
 .footer__legal { grid-column: 1 / -1; color: var(--text-3); font-size: .78rem; line-height: 1.6; }
-.lang { position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 10px; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--hairline); }
+.lang { position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 10px; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--hairline); }
 .lang--nav { margin-inline-start: 6px; padding: 5px 10px; }
 .lang--nav select { max-width: 9.5em; text-overflow: ellipsis; }
-@media (max-width: 920px) { .lang--nav { margin-inline-start: auto; } .lang--nav + .nav__cta { margin-inline-start: 0; } }
+@media (max-width: 1280px) { .lang--nav { margin-inline-start: auto; } .lang--nav + .nav__cta { margin-inline-start: 0; } }
 @media (max-width: 480px) { .lang--nav select { max-width: 5.2em; } .nav__inner:has(.lang--nav) .brand__name { display: none; } }
-.lang select { appearance: none; border: 0; background: transparent; color: inherit; font: inherit; font-size: .9rem; cursor: pointer; padding-inline-end: 4px; }
-.lang option { background: var(--leather); color: var(--ivory); }
+.lang select { appearance: none; border: 0; background: transparent; color: inherit; font: inherit; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; font-size: .9rem; cursor: pointer; min-height: 40px; padding-inline-end: 4px; }
+/* Language names come in every script. A system font for the list stops the browser downloading the Cyrillic, Greek, Vietnamese and Latin-extended web fonts (about 200 KB) just to draw its options. */
+.lang option { background: var(--leather); color: var(--ivory); font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
 @media (max-width: 640px) { .footer__inner { grid-template-columns: 1fr; } }
+.footer__inner > *, .footer__links > * { min-width: 0; max-width: 100%; }
+.footer .lang select { max-width: 100%; }
 
 /* ---------- Document pages (privacy, support, 404) ---------- */
 .doc { position: relative; padding-block: clamp(40px, 7vw, 80px) 40px; isolation: isolate; }
 .doc__head { text-align: center; margin-block-end: 36px; }
 .doc__head .section__title { margin-inline: auto; }
-.doc__body { --radius: 24px; padding: clamp(28px, 5vw, 56px); }
+h1, h2, h3 { overflow-wrap: break-word; }
+.doc__body { --radius: 24px; overflow-wrap: break-word; padding: clamp(28px, 5vw, 56px); }
 .doc__body h2 { font-size: 1.4rem; margin-block: 36px 12px; color: var(--ivory); }
 .doc__body h2:first-child { margin-block-start: 0; }
 .doc__body h3 { font-size: 1.08rem; margin-block: 24px 6px; }

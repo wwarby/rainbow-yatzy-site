@@ -1,0 +1,382 @@
+{
+ "app-store-bg.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-ca.svg": {
+  "width": 177,
+  "height": 56
+ },
+ "app-store-cs.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-da.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-de.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-el.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-en.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-es-419.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-es.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-et.svg": {
+  "width": 199,
+  "height": 56
+ },
+ "app-store-fi.svg": {
+  "width": 200,
+  "height": 56
+ },
+ "app-store-fr-CA.svg": {
+  "width": 177,
+  "height": 56
+ },
+ "app-store-fr.svg": {
+  "width": 177,
+  "height": 56
+ },
+ "app-store-he.svg": {
+  "width": 162,
+  "height": 56
+ },
+ "app-store-hu.svg": {
+  "width": 211,
+  "height": 56
+ },
+ "app-store-id.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-it.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-ja.svg": {
+  "width": 152,
+  "height": 56
+ },
+ "app-store-ko.svg": {
+  "width": 182,
+  "height": 56
+ },
+ "app-store-lt.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-lv.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-ms.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-nl.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-no.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-pl.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-pt-BR.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-pt-PT.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-ro.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-ru.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-sk.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-sl.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-sv.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-th.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-tr.svg": {
+  "width": 212,
+  "height": 56
+ },
+ "app-store-vi.svg": {
+  "width": 168,
+  "height": 56
+ },
+ "app-store-zh-HK.svg": {
+  "width": 152,
+  "height": 56
+ },
+ "app-store-zh-Hans.svg": {
+  "width": 152,
+  "height": 56
+ },
+ "app-store-zh-Hant.svg": {
+  "width": 152,
+  "height": 56
+ },
+ "google-play-af.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-am.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ar.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-bg.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-bn.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ca.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-cs.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-da.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-de.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-el.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-en.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-es-419.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-es.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-et.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-fa.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-fi.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-fr-CA.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-fr.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-gu.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-he.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-hi.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-hr.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-hu.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-id.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-is.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-it.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ja.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-kk.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-kn.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ko.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-lt.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-lv.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-mk.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ml.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-mr.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ms.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-nl.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-no.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-pa.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-pl.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-pt-BR.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-pt-PT.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ro.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ru.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-sk.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-sl.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-sr.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-sv.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ta.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-te.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-th.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-tr.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-ur.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-vi.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-zh-HK.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-zh-Hans.png": {
+  "width": 188,
+  "height": 56
+ },
+ "google-play-zh-Hant.png": {
+  "width": 188,
+  "height": 56
+ }
+}

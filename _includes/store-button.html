@@ -5,13 +5,16 @@
 {%- assign play = '/assets/img/badges/google-play-en.png' -%}
 {%- assign play_localised = '/assets/img/badges/google-play-' | append: page.lang | append: '.png' -%}
 {%- for f in site.static_files -%}{%- if f.path == localised -%}{%- assign badge = localised -%}{%- endif -%}{%- if f.path == play_localised -%}{%- assign play = play_localised -%}{%- endif -%}{%- endfor -%}
+{%- assign pt = site.store.pt | strip -%}
+{%- assign badge_file = badge | split: '/' | last -%}{%- assign badge_size = site.data.badge_sizes[badge_file] -%}
+{%- assign play_file = play | split: '/' | last -%}{%- assign play_size = site.data.badge_sizes[play_file] -%}
 <span class="store-badges">
-  <a class="store-badge" href="{{ site.store.url }}?{% if site.store.pt != blank %}pt={{ site.store.pt }}&amp;{% endif %}ct=site-{{ placement }}&amp;mt=8" rel="noopener" data-store-link data-placement="{{ placement }}">
-    <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" height="56">
+  <a class="store-badge" href="{{ site.store.url }}?{% if pt.size > 0 %}pt={{ pt }}&amp;{% endif %}ct=site-{{ placement }}&amp;mt=8" rel="noopener" data-store-link data-placement="{{ placement }}">
+    <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" width="{{ badge_size.width }}" height="{{ badge_size.height }}">
   </a>
   {%- if site.store.play_live %}
   <a class="store-badge store-badge--play" href="{{ site.store.play_url }}&amp;utm_source=rainbow-yatzy-site&amp;utm_medium=website&amp;utm_campaign={{ placement }}" rel="noopener" data-placement="{{ placement }}">
-    <img src="{{ play }}" alt="{{ t.store.badge_alt_play }}" height="56">
+    <img src="{{ play }}" alt="{{ t.store.badge_alt_play }}" width="{{ play_size.width }}" height="{{ play_size.height }}">
   </a>
   {%- endif %}
 </span>

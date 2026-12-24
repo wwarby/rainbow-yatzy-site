@@ -10,8 +10,10 @@
   "operatingSystem": "iOS 18, iPadOS 18, macOS 15, Android 8.0",
   "url": "{{ site.url }}{{ base }}/",
   "image": "{{ site.url }}/assets/img/og.png",
+  "screenshot": "{{ site.url }}/assets/img/screens/game-en.jpg",
+  "isAccessibleForFree": true,
   "inLanguage": {{ enabled_langs | jsonify }},
-  "author": { "@type": "Person", "name": "{{ site.app.developer }}" },
+  "author": { "@type": "Person", "name": "{{ site.app.developer }}", "url": "{{ site.app.developer_url }}" },
   "downloadUrl": "{{ site.store.url }}",
   "installUrl": ["{{ site.store.url }}"{% if site.store.play_live %}, "{{ site.store.play_url }}"{% endif %}],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{ site.store.currency }}" }

@@ -1,0 +1,11 @@
+{%- comment -%} Search-result breadcrumbs for the privacy and support pages: Rainbow Yatzy > this page. {%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "{app}", "item": "{{ site.url }}{{ base }}/" },
+    { "@type": "ListItem", "position": 2, "name": {{ page_title | jsonify }}, "item": "{{ site.url }}{{ base }}/{{ page.path_suffix }}" }
+  ]
+}
+</script>

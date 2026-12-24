@@ -73,8 +73,7 @@
 
   var PIPS = { 1: ['c'], 2: ['tl', 'br'], 3: ['tl', 'c', 'br'], 4: ['tl', 'tr', 'bl', 'br'], 5: ['tl', 'tr', 'c', 'bl', 'br'], 6: ['tl', 'tr', 'ml', 'mr', 'bl', 'br'] };
   var COLOURS = ['red', 'green', 'blue'];
-  var UPPER = ['ones', 'twos', 'threes', 'fours', 'fives', 'sixes'];
-  var ALL = UPPER.concat(['three_kind', 'four_kind', 'full_house', 'small_straight', 'large_straight', 'chance', 'yatzy', 'red', 'green', 'blue', 'colour_full', 'flush']);
+  var Rules = window.RYRules, ALL = Rules.ALL;
 
   var tray = board.querySelector('.tray');
   var felt = board.querySelector('[data-felt]');
@@ -229,64 +228,11 @@
     render();
   }
 
-  /* Scoring, as in RainbowGameEngine.possibleScores. */
-  function potentials() {
-    var values = dice.map(function (d) { return d.v; });
-    var total = values.reduce(function (a, b) { return a + b; }, 0);
-    var vc = {}, cc = {};
-    dice.forEach(function (d) { vc[d.v] = (vc[d.v] || 0) + 1; cc[d.c] = (cc[d.c] || 0) + 1; });
-    var counts = Object.keys(vc).map(function (k) { return vc[k]; });
-    var ccounts = Object.keys(cc).map(function (k) { return cc[k]; });
-    var has = function (n) { return values.indexOf(n) >= 0; };
-    var run = function (a) { return a.every(has); };
-    function normal(cat) {
-      switch (cat) {
-        case 'ones': return (vc[1] || 0) * 1;
-        case 'twos': return (vc[2] || 0) * 2;
-        case 'threes': return (vc[3] || 0) * 3;
-        case 'fours': return (vc[4] || 0) * 4;
-        case 'fives': return (vc[5] || 0) * 5;
-        case 'sixes': return (vc[6] || 0) * 6;
-        case 'three_kind': return counts.some(function (c) { return c >= 3; }) ? total : 0;
-        case 'four_kind': return counts.some(function (c) { return c >= 4; }) ? total : 0;
-        case 'full_house': return counts.indexOf(3) >= 0 && counts.indexOf(2) >= 0 ? 25 : 0;
-        case 'small_straight': return run([1, 2, 3, 4]) || run([2, 3, 4, 5]) || run([3, 4, 5, 6]) ? 30 : 0;
-        case 'large_straight': return run([1, 2, 3, 4, 5]) || run([2, 3, 4, 5, 6]) ? 40 : 0;
-        case 'chance': return total;
-        case 'yatzy': return counts.indexOf(5) >= 0 ? 50 : 0;
-        case 'red': case 'green': case 'blue':
-          return dice.filter(function (d) { return d.c === cat; }).reduce(function (a, d) { return a + d.v; }, 0);
-        case 'colour_full': return ccounts.indexOf(3) >= 0 && ccounts.indexOf(2) >= 0 ? 15 : 0;
-        case 'flush': return ccounts.indexOf(5) >= 0 ? 35 : 0;
-      }
-      return 0;
-    }
-    var out = {};
-    var isYatzy = counts.indexOf(5) >= 0;
-    var joker = isYatzy && state.scores.yatzy === 50;
-    var upperCat = UPPER[values[0] - 1];
-    ALL.forEach(function (cat) {
-      if (state.scores[cat] != null) return;
-      if (!joker) { out[cat] = normal(cat); return; }
-      if (state.scores[upperCat] == null) { out[cat] = cat === upperCat ? values[0] * 5 : 0; return; }
-      switch (cat) {
-        case 'full_house': out[cat] = 25; break;
-        case 'small_straight': out[cat] = 30; break;
-        case 'large_straight': out[cat] = 40; break;
-        case 'three_kind': case 'four_kind': case 'chance': out[cat] = total; break;
-        case 'red': case 'green': case 'blue': case 'colour_full': case 'flush': out[cat] = normal(cat); break;
-        default: out[cat] = 0;
-      }
-    });
-    return { scores: out, joker: joker };
-  }
-
-  function upperSum() { return UPPER.reduce(function (a, c) { return a + (state.scores[c] || 0); }, 0); }
-  function grandTotal() {
-    var s = ALL.reduce(function (a, c) { return a + (state.scores[c] || 0); }, 0);
-    return s + (upperSum() >= 63 ? 35 : 0) + state.yatzyBonus * 100;
-  }
-  function scoredCount() { return ALL.filter(function (c) { return state.scores[c] != null; }).length; }
+  /* Scoring lives in rules.js (pure, unit-tested). */
+  function potentials() { return Rules.potentials(dice, state.scores); }
+  function upperSum() { return Rules.upperSum(state.scores); }
+  function grandTotal() { return Rules.grandTotal(state.scores, state.yatzyBonus); }
+  function scoredCount() { return Rules.scoredCount(state.scores); }
 
   function selectTile(cat) {
     if (state.scores[cat] != null || state.rolling) return;
@@ -354,7 +300,8 @@
       t.disabled = scored;
       scoreEl.textContent = scored ? state.scores[cat] : (opt ? p[cat] : '');
       var name = T.categories[cat].name;
-      t.setAttribute('aria-label', scored ? fmt(T.scored_label, { name: name, score: state.scores[cat] }) : (opt ? fmt(T.score_label, { name: name, score: p[cat] }) : name));
+      // The spoken name is hidden text inside the button (the printed label and score are aria-hidden), so it always says what is printed.
+      t.querySelector('[data-name]').textContent = scored ? fmt(T.scored_label, { name: name, score: state.scores[cat] }) : (opt ? fmt(T.score_label, { name: name, score: p[cat] }) : name);
       t.setAttribute('aria-pressed', state.selected === cat ? 'true' : 'false');
     });
 
