@@ -8,11 +8,9 @@ import { SITE, enabled, expectedPages, page, bodyText, exists, config } from '..
 const pages = expectedPages().map((e) => ({ ...e, ...page(e.path) }));
 const all = [...pages, { ...page('/404.html'), suffix: '404' }];
 const each = (list, fn) => { for (const p of list) fn(p); };
-// sentry.io is only named in the privacy policy text (it still describes Sentry crash reports; the app moved
-// to our own collector in 1.0.7, so that copy changes when 1.0.7 is live). Nothing else may call out.
 const ALLOWED_HOSTS = new Set(['rainbow-yatzy.wwarby.com', 'apps.apple.com', 'play.google.com', 'wwarby.com', 'i.wwarby.com']);
 // Named only as links inside the privacy policy text (the sub-processors and hosting it describes).
-const POLICY_ONLY_HOSTS = new Set(['sentry.io', 'docs.github.com', 'github.com', 'pages.github.com']);
+const POLICY_ONLY_HOSTS = new Set(['docs.github.com', 'github.com', 'pages.github.com']);
 
 test('every page has exactly one <h1> and headings never skip a level', () => {
   each(all, (p) => {
